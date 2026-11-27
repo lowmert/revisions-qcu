@@ -1,0 +1,3134 @@
+{
+ "format": "qcu-deck-v1",
+ "matiere": "Introduction au droit",
+ "cartes": [
+  {
+   "id": "droit-c1-001",
+   "cours": "Cours 1",
+   "question": "Léa et Karim n'ont rien prévu sur le moment du paiement du scooter. Que se passe-t-il ?",
+   "options": [
+    "Le juge fixe librement la date de paiement, en équité",
+    "L'art. 1651 C. civ. s'applique : paiement au moment de la délivrance",
+    "Le contrat est nul, faute d'accord sur un élément obligatoire",
+    "Karim paie quand il veut, puisqu'une règle supplétive n'est pas obligatoire"
+   ],
+   "bonne": 1,
+   "explication": "L'art. 1651 est une règle supplétive : un réglage par défaut qui comble le silence des parties. Elle reste obligatoire tant qu'elle n'a pas été écartée. Piège classique : « supplétive = facultative ».",
+   "tags": [
+    "Cours 1",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c1-002",
+   "cours": "Cours 1",
+   "question": "Quel caractère distingue vraiment la règle de droit des autres normes sociales (morale, courtoisie) ?",
+   "options": [
+    "Elle est générale et impersonnelle",
+    "Elle est abstraite et permanente",
+    "Elle est obligatoire",
+    "Elle est sanctionnée par l'État"
+   ],
+   "bonne": 3,
+   "explication": "Une règle morale peut aussi être générale, abstraite et se vouloir obligatoire. Seule la règle de droit est garantie par la contrainte publique (exécuter, réparer, punir).",
+   "tags": [
+    "Cours 1",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c1-003",
+   "cours": "Cours 1",
+   "question": "Une règle ne s'applique qu'aux commerçants. Elle est :",
+   "options": [
+    "particulière, donc ce n'est pas une règle de droit",
+    "générale au sein de la catégorie qu'elle vise",
+    "générale seulement si elle s'applique à tous les citoyens",
+    "individuelle, puisqu'elle vise un groupe déterminé"
+   ],
+   "bonne": 1,
+   "explication": "Générale ne veut pas dire universelle. La règle vise une catégorie (« le commerçant »), jamais des individus nommés.",
+   "tags": [
+    "Cours 1",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c1-004",
+   "cours": "Cours 1",
+   "question": "Après la vente, Léa a une créance de 800 € contre Karim. Ce droit est :",
+   "options": [
+    "un droit réel, opposable à tous",
+    "un droit personnel, opposable au seul débiteur",
+    "un droit extrapatrimonial, puisqu'il naît d'un contrat",
+    "un droit réel, puisqu'il porte sur une somme d'argent"
+   ],
+   "bonne": 1,
+   "explication": "La créance s'exerce contre une personne, le débiteur. Karim, lui, acquiert un droit réel (la propriété du scooter) : le même contrat crée les deux.",
+   "tags": [
+    "Cours 1",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c1-005",
+   "cours": "Cours 1",
+   "question": "Arrêt Frata (Cass. civ. 1re, 10 oct. 1995) : le gagnant avait promis oralement 10 % des gains à son collègue, puis refuse de payer. Quelle est la solution ?",
+   "options": [
+    "La promesse est sans valeur, faute d'écrit",
+    "C'est un simple devoir moral, sans sanction possible",
+    "L'engagement d'exécuter une obligation naturelle la transforme en obligation civile",
+    "Les gains doivent être partagés à parts égales"
+   ],
+   "bonne": 2,
+   "explication": "Le devoir de conscience (obligation naturelle) devient une obligation civile, donc contraignante, dès que son débiteur s'engage volontairement à l'exécuter.",
+   "tags": [
+    "Cours 1",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c1-006",
+   "cours": "Cours 1",
+   "question": "La prescription libère un débiteur qui doit pourtant de l'argent. De quelle configuration droit / morale s'agit-il ?",
+   "options": [
+    "Un recoupement",
+    "Une divergence par indifférence",
+    "Une divergence par contradiction apparente",
+    "Une obligation naturelle"
+   ],
+   "bonne": 2,
+   "explication": "Le droit semble contredire la morale, au nom d'une autre valeur : la sécurité juridique. L'indifférence correspond à une règle sans contenu moral (rouler à droite).",
+   "tags": [
+    "Cours 1",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c1-007",
+   "cours": "Cours 1",
+   "question": "Malik a spontanément aidé son frère dans le besoin (300 €), sans y être tenu. Brouillé avec lui, il veut récupérer la somme. Le peut-il ?",
+   "options": [
+    "Oui, puisqu'aucun texte ne l'obligeait à payer",
+    "Oui, s'il prouve le versement par écrit",
+    "Non : le droit n'oblige pas à exécuter l'obligation naturelle, mais interdit de réclamer ce qui a été versé spontanément",
+    "Non, car il s'agit d'un contrat de prêt"
+   ],
+   "bonne": 2,
+   "explication": "C'est l'obligation naturelle : on ne peut pas forcer à l'exécuter, mais celui qui l'a exécutée volontairement ne peut pas se faire rembourser.",
+   "tags": [
+    "Cours 1",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c1-008",
+   "cours": "Cours 1",
+   "question": "Le loyer de Malik, dû le 5, est payé le 12. Le bailleur change la serrure pour le forcer à partir. Que faut-il en penser ?",
+   "options": [
+    "C'est légitime, puisque le bail prévoyait un paiement le 5",
+    "C'est illicite : nul ne peut se faire justice à soi-même, il doit saisir le juge",
+    "C'est légitime si le retard dépasse une semaine",
+    "Le délai de paiement relève de la courtoisie : il n'y a aucune sanction"
+   ],
+   "bonne": 1,
+   "explication": "L'obligation de payer est juridique (art. 1103 : le contrat tient lieu de loi), mais la sanction passe par le juge et l'exécution forcée. Le monopole de la contrainte appartient à l'État.",
+   "tags": [
+    "Cours 1",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c1-009",
+   "cours": "Cours 1",
+   "question": "Dans quelle phrase le mot « droit » est-il employé au sens de droit objectif ?",
+   "options": [
+    "« J'ai le droit de voter. »",
+    "« Le droit du travail limite la durée du travail. »",
+    "« Elle fait valoir ses droits. »",
+    "« Il a un droit sur ce scooter. »"
+   ],
+   "bonne": 1,
+   "explication": "Le droit objectif désigne l'ensemble des règles. Les autres phrases désignent des prérogatives individuelles : des droits subjectifs.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-010",
+   "cours": "Cours 1",
+   "question": "Que signifie l'adage « Ubi societas, ibi jus » ?",
+   "options": [
+    "Nul n'est censé ignorer la loi",
+    "Là où il y a une société, il y a du droit",
+    "Les règles spéciales dérogent aux règles générales",
+    "La loi ne dispose que pour l'avenir"
+   ],
+   "bonne": 1,
+   "explication": "Robinson seul n'a pas besoin de droit ; tout change quand Vendredi arrive.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-011",
+   "cours": "Cours 1",
+   "question": "« Tous les citoyens majeurs peuvent voter, donc je peux voter. » Ce raisonnement illustre :",
+   "options": [
+    "l'opposition entre droit objectif et droits subjectifs",
+    "le fait que le droit objectif est la source des droits subjectifs",
+    "une règle supplétive",
+    "une obligation naturelle"
+   ],
+   "bonne": 1,
+   "explication": "Les deux notions s'emboîtent : la règle générale crée et protège la prérogative individuelle.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-012",
+   "cours": "Cours 1",
+   "question": "Lequel de ces droits est extrapatrimonial ?",
+   "options": [
+    "Le droit de propriété sur un appartement",
+    "Une créance de salaire",
+    "L'autorité parentale",
+    "Le droit d'agir en garantie des vices cachés"
+   ],
+   "bonne": 2,
+   "explication": "Hors commerce, non évaluable en argent, en principe incessible et imprescriptible.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-013",
+   "cours": "Cours 1",
+   "question": "Qu'est-ce qui distingue une règle de droit d'un jugement ?",
+   "options": [
+    "Le jugement est général, la règle est individuelle",
+    "La règle est permanente et ne s'épuise pas ; le jugement tranche un cas et s'épuise",
+    "Le jugement n'est pas obligatoire",
+    "Rien : un jugement est une règle de droit"
+   ],
+   "bonne": 1,
+   "explication": "La règle survit à tous les cas qu'elle régit ; le jugement règle un litige précis.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-014",
+   "cours": "Cours 1",
+   "question": "Laquelle de ces règles est impérative ?",
+   "options": [
+    "Le paiement au moment de la délivrance (art. 1651)",
+    "La délivrance là où se trouvait la chose (art. 1610)",
+    "L'interdiction de vendre un organe",
+    "Le paiement en une seule fois"
+   ],
+   "bonne": 2,
+   "explication": "D'ordre public : aucun contrat ne peut y déroger. Les art. 1651 et 1610 sont supplétifs.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-015",
+   "cours": "Cours 1",
+   "question": "Vous achetez un canapé à un particulier, sans rien prévoir sur la livraison. Qui doit se déplacer ?",
+   "options": [
+    "Le vendeur, qui doit livrer chez l'acheteur",
+    "L'acheteur, qui doit aller chercher le canapé chez le vendeur",
+    "Personne : le contrat est incomplet, donc nul",
+    "Le juge doit fixer le lieu de livraison"
+   ],
+   "bonne": 1,
+   "explication": "Art. 1610 (supplétif) : délivrance là où se trouvait la chose. Une clause contraire aurait suffi.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-016",
+   "cours": "Cours 1",
+   "question": "Pourquoi le droit du travail et le droit de la consommation sont-ils largement impératifs, contrairement au droit des contrats ?",
+   "options": [
+    "Parce qu'ils sont plus récents",
+    "Parce qu'une partie est réputée faible et doit être protégée, même contre sa propre volonté",
+    "Parce qu'ils relèvent du droit public",
+    "Parce qu'ils ne concernent que les commerçants"
+   ],
+   "bonne": 1,
+   "explication": "Le droit des contrats repose sur la liberté contractuelle (art. 1102) : arbitrage liberté / protection.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-017",
+   "cours": "Cours 1",
+   "question": "De quelle fonction de la sanction relève la nullité d'un contrat ?",
+   "options": [
+    "Exécuter",
+    "Réparer",
+    "Punir",
+    "Sanction sociale"
+   ],
+   "bonne": 1,
+   "explication": "Comme les dommages-intérêts, elle remet les choses en l'état.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-018",
+   "cours": "Cours 1",
+   "question": "Le droit international est cité comme exemple :",
+   "options": [
+    "de règles sans aucune valeur juridique",
+    "de droit à sanction faible, faute de « police du monde »",
+    "de norme purement morale",
+    "de sanction forte sans droit"
+   ],
+   "bonne": 1,
+   "explication": "Il nuance le critère de la sanction étatique sans l'abandonner.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-019",
+   "cours": "Cours 1",
+   "question": "La fidélité entre époux (art. 212 C. civ.) illustre quelle configuration entre droit et morale ?",
+   "options": [
+    "Un recoupement",
+    "Une divergence par indifférence",
+    "Une divergence par contradiction apparente",
+    "Une obligation naturelle"
+   ],
+   "bonne": 0,
+   "explication": "Devoir moral et obligation juridique à la fois.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-020",
+   "cours": "Cours 1",
+   "question": "De quoi relèvent les chartes RSE, les normes ISO et les recommandations ?",
+   "options": [
+    "Du droit impératif",
+    "Du droit souple (soft law) : pas de sanction étatique directe, mais des effets réels",
+    "De la morale pure, sans aucun effet",
+    "De la coutume contra legem"
+   ],
+   "bonne": 1,
+   "explication": "Réputation, notation, accès aux marchés : la frontière du juridique est un gradient.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-021",
+   "cours": "Cours 1",
+   "question": "Que vaut un code de conduite d'entreprise annexé au règlement intérieur ?",
+   "options": [
+    "Il n'a aucune valeur pour les salariés",
+    "Il devient opposable aux salariés",
+    "Il a valeur de loi",
+    "Il ne vaut que s'il est approuvé par le Conseil d'État"
+   ],
+   "bonne": 1,
+   "explication": "La loi Sapin II (2016) impose même un code anticorruption dans les grandes entreprises.",
+   "tags": [
+    "Cours 1",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c1-022",
+   "cours": "Cours 1",
+   "question": "La définition du droit objectif réunit trois éléments. Lequel n'en fait PAS partie ?",
+   "options": [
+    "Des règles de conduite",
+    "La vie en société",
+    "La garantie par l'autorité publique",
+    "L'adhésion de la conscience de chacun"
+   ],
+   "bonne": 3,
+   "explication": "Conduite, société, autorité publique. L'adhésion intérieure relève de la morale.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-023",
+   "cours": "Cours 1",
+   "question": "Que signifie qu'un droit extrapatrimonial est en principe « incessible et imprescriptible » ?",
+   "options": [
+    "Il ne peut être invoqué que devant un juge",
+    "Il ne se vend pas et ne s'éteint pas avec le temps",
+    "Il s'éteint au bout de cinq ans",
+    "Il est évaluable en argent mais ne peut pas être transmis"
+   ],
+   "bonne": 1,
+   "explication": "Incessible : on ne peut pas le céder. Imprescriptible : il ne se perd pas par le temps.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-024",
+   "cours": "Cours 1",
+   "question": "Pourquoi dit-on qu'une règle de droit est « abstraite » ?",
+   "options": [
+    "Parce qu'elle est difficile à comprendre",
+    "Parce qu'elle ne prévoit pas de sanction",
+    "Parce qu'elle est formulée comme une hypothèse, hors de tout cas particulier (si… alors…)",
+    "Parce qu'elle vise des catégories et non des individus"
+   ],
+   "bonne": 2,
+   "explication": "La dernière réponse définit le caractère général et impersonnel, voisin mais distinct.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-025",
+   "cours": "Cours 1",
+   "question": "Selon le cours, quelle est la contrepartie du monopole étatique de la contrainte ?",
+   "options": [
+    "Le droit de grève",
+    "La liberté contractuelle",
+    "L'accès au juge",
+    "Le droit souple"
+   ],
+   "bonne": 2,
+   "explication": "Puisque nul ne peut se faire justice à soi-même, l'État doit offrir un juge.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-026",
+   "cours": "Cours 1",
+   "question": "Selon le tableau droit / morale, quelle est la finalité de la règle morale ?",
+   "options": [
+    "Le perfectionnement intérieur de la personne",
+    "Organiser la vie en société",
+    "Garantir l'ordre et la sécurité",
+    "Assurer la sécurité juridique"
+   ],
+   "bonne": 0,
+   "explication": "Les autres réponses décrivent la finalité de la règle de droit.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-027",
+   "cours": "Cours 1",
+   "question": "Que pose l'art. 1103 C. civ., cité dans le cas d'Inès ?",
+   "options": [
+    "La loi ne dispose que pour l'avenir",
+    "Tout fait de l'homme qui cause un dommage oblige à le réparer",
+    "Les règles spéciales dérogent aux règles générales",
+    "Le contrat tient lieu de loi à ceux qui l'ont fait"
+   ],
+   "bonne": 3,
+   "explication": "Art. 2 : avenir. Art. 1240 : réparation du dommage.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-028",
+   "cours": "Cours 1",
+   "question": "Dans le rapport entre droit et religion, qu'illustre le repos dominical ?",
+   "options": [
+    "Une règle religieuse ayant force juridique en tant que telle",
+    "Une coïncidence historique de contenu",
+    "Une obligation naturelle",
+    "Une règle de courtoisie"
+   ],
+   "bonne": 1,
+   "explication": "D'origine religieuse, devenu règle du droit du travail. La République ne reconnaît aucun culte (1905).",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-029",
+   "cours": "Cours 1",
+   "question": "Selon le tableau droit / morale, qu'est-ce qui peut caractériser le contenu d'une règle de droit ?",
+   "options": [
+    "Elle vise toujours le bien et le juste",
+    "Elle est toujours plus sévère que la morale",
+    "Elle peut être indifférente à la morale (sens de circulation, délais)",
+    "Elle reprend les commandements religieux"
+   ],
+   "bonne": 2,
+   "explication": "Rouler à droite : divergence par indifférence.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-030",
+   "cours": "Cours 1",
+   "question": "Dans le cours, les « engagements d'honneur » sont cités comme :",
+   "options": [
+    "des contrats solennels",
+    "des règles impératives",
+    "des sanctions pénales",
+    "des exemples de droit à sanction faible"
+   ],
+   "bonne": 3,
+   "explication": "Avec le droit international et les obligations naturelles.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-031",
+   "cours": "Cours 1",
+   "question": "De quelle branche relève le droit de se rétracter pendant 14 jours après une commande en ligne ?",
+   "options": [
+    "Du droit du travail",
+    "Du droit de la consommation",
+    "Du droit pénal",
+    "De la courtoisie commerciale"
+   ],
+   "bonne": 1,
+   "explication": "Une branche largement impérative, qui protège la partie faible.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-032",
+   "cours": "Cours 1",
+   "question": "Quand une règle supplétive cesse-t-elle de s'appliquer ?",
+   "options": [
+    "Quand le juge l'estime injuste",
+    "Quand elle n'a pas été appliquée depuis longtemps",
+    "Quand les parties l'écartent par une clause contraire",
+    "Quand l'une des parties l'ignore"
+   ],
+   "bonne": 2,
+   "explication": "Sans clause contraire, elle s'impose au juge comme aux parties.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-033",
+   "cours": "Cours 1",
+   "question": "Que risque-t-on si l'on ne salue pas son voisin ou si l'on ne cède pas sa place ?",
+   "options": [
+    "Une amende",
+    "Des dommages-intérêts",
+    "Une sanction sociale seulement, jamais étatique",
+    "La nullité d'un contrat"
+   ],
+   "bonne": 2,
+   "explication": "Courtoisie. La frontière est mobile : le pourboire est un usage saisi par le droit.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-034",
+   "cours": "Cours 1",
+   "question": "Malgré ses nuances, comment le cours présente-t-il le critère de la sanction étatique ?",
+   "options": [
+    "Comme un critère abandonné",
+    "Comme le critère le plus opératoire pour reconnaître le droit",
+    "Comme un critère réservé au droit pénal",
+    "Comme un critère incompatible avec le droit souple"
+   ],
+   "bonne": 1,
+   "explication": "Éviter une vision naïve du critère, sans l'abandonner.",
+   "tags": [
+    "Cours 1",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c1-035",
+   "cours": "Cours 1",
+   "question": "Trois jours après la vente, le moteur du scooter casse à cause d'un vice antérieur. Sur quel article Karim peut-il agir contre Léa ?",
+   "options": [
+    "L'art. 1240 C. civ.",
+    "L'art. 1651 C. civ.",
+    "L'art. 1641 C. civ. (garantie des vices cachés)",
+    "L'art. 212 C. civ."
+   ],
+   "bonne": 2,
+   "explication": "« La bascule » : le droit objectif donne à Karim un droit d'agir en garantie.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-036",
+   "cours": "Cours 1",
+   "question": "Karim est condamné à payer et ne s'exécute pas. Un commissaire de justice saisit son compte. Quelle fonction de la sanction est en jeu ?",
+   "options": [
+    "Exécuter",
+    "Réparer",
+    "Punir",
+    "Une sanction sociale"
+   ],
+   "bonne": 0,
+   "explication": "Exécution forcée : saisie, expulsion.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-037",
+   "cours": "Cours 1",
+   "question": "Vous achetez un sandwich à midi, sans aucun écrit. Y a-t-il un contrat ?",
+   "options": [
+    "Non, faute d'écrit",
+    "Oui : un contrat de vente instantané, sans écrit",
+    "Non, c'est un simple usage",
+    "Oui, mais seulement au-delà de 1 500 €"
+   ],
+   "bonne": 1,
+   "explication": "Le seuil de 1 500 € concerne la preuve, pas l'existence du contrat.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-038",
+   "cours": "Cours 1",
+   "question": "Inès a promis oralement 50 € à son petit frère pour son anniversaire, puis ne les donne pas. Selon le corrigé du cours, le frère peut-il l'y contraindre ?",
+   "options": [
+    "Oui, sur le fondement de l'art. 1103",
+    "Oui, en application de l'arrêt Frata",
+    "Oui, si un témoin était présent",
+    "Non : c'est un devoir moral, et une promesse de don non formalisée n'est pas exécutoire"
+   ],
+   "bonne": 3,
+   "explication": "Dans Frata, il s'agissait de partager des gains obtenus ensemble : un devoir de conscience transformé en obligation civile.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-039",
+   "cours": "Cours 1",
+   "question": "Laquelle de ces règles illustre une divergence par indifférence entre droit et morale ?",
+   "options": [
+    "« Tu ne tueras point »",
+    "La prescription qui libère un débiteur",
+    "Les formalités de la lettre de change",
+    "La fidélité entre époux"
+   ],
+   "bonne": 2,
+   "explication": "Prescription : contradiction apparente. Les deux autres : recoupements.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-040",
+   "cours": "Cours 1",
+   "question": "Un expert-comptable viole le code de déontologie de sa profession. Que risque-t-il ?",
+   "options": [
+    "Une sanction disciplinaire de son ordre, dont le pouvoir est reconnu par l'État",
+    "Rien, puisque ce n'est pas une loi",
+    "Seulement la réprobation sociale",
+    "Un procès devant la cour d'assises"
+   ],
+   "bonne": 0,
+   "explication": "Pas des lois, mais pas juridiquement inertes.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-041",
+   "cours": "Cours 1",
+   "question": "Comment le cours qualifie-t-il le pourboire ?",
+   "options": [
+    "Une obligation légale",
+    "Une libéralité d'usage : un usage saisi par le droit",
+    "Une règle impérative",
+    "Un délit"
+   ],
+   "bonne": 1,
+   "explication": "Frontière mobile entre normes sociales et droit.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-042",
+   "cours": "Cours 1",
+   "question": "La règle ne dit pas « Inès paie M. Dupont », mais « le locataire paie le loyer au bailleur ». Quel caractère cela illustre-t-il ?",
+   "options": [
+    "Le caractère permanent",
+    "Le caractère sanctionné",
+    "Le caractère supplétif",
+    "Le caractère général et impersonnel"
+   ],
+   "bonne": 3,
+   "explication": "Des catégories, jamais des individus nommés : une garantie contre l'arbitraire.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-043",
+   "cours": "Cours 1",
+   "question": "La voisine d'Inès, vexée de ne jamais être saluée, exige des excuses écrites. Peut-elle les obtenir en justice ?",
+   "options": [
+    "Non : c'est une règle de courtoisie, sanctionnée seulement socialement",
+    "Oui, sur le fondement de l'art. 1240",
+    "Oui, c'est une obligation naturelle",
+    "Oui, c'est un trouble anormal du voisinage"
+   ],
+   "bonne": 0,
+   "explication": "Un trouble anormal suppose une nuisance (bruit, fumée, odeurs), pas une impolitesse.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-044",
+   "cours": "Cours 1",
+   "question": "Dans une journée ordinaire, lequel de ces gestes ne crée PAS de droits et d'obligations juridiques ?",
+   "options": [
+    "Valider sa carte dans le bus",
+    "Payer le loyer de son studio",
+    "Céder sa place dans le bus",
+    "Acheter un sandwich"
+   ],
+   "bonne": 2,
+   "explication": "Courtoisie. Les autres : contrat de transport, bail, vente.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-045",
+   "cours": "Cours 1",
+   "question": "L'art. 1651 prévoit le paiement à la délivrance, mais Léa et Karim ont convenu d'un paiement en trois fois. Qu'est-ce qui s'applique ?",
+   "options": [
+    "L'art. 1651, qui est obligatoire",
+    "La solution que le juge choisit",
+    "Rien : le contrat est nul",
+    "La clause : un paiement en trois fois"
+   ],
+   "bonne": 3,
+   "explication": "Règle supplétive : elle s'efface devant la clause contraire.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-046",
+   "cours": "Cours 1",
+   "question": "Une entreprise ne respecte pas la charte RSE qu'elle a adoptée. Quelle est la conséquence la plus probable ?",
+   "options": [
+    "Une amende pénale",
+    "Des effets sur sa réputation, sa notation et son accès aux marchés",
+    "La nullité automatique de ses contrats",
+    "Sa dissolution"
+   ],
+   "bonne": 1,
+   "explication": "Droit souple : pas de sanction étatique directe, mais des effets réels.",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c1-047",
+   "cours": "Cours 1",
+   "question": "Que crée un même contrat de vente ?",
+   "options": [
+    "Un droit réel pour l'acheteur et un droit personnel (une créance) pour le vendeur",
+    "Seulement un droit réel",
+    "Seulement un droit personnel",
+    "Aucun droit subjectif"
+   ],
+   "bonne": 0,
+   "explication": "Karim : propriété (opposable à tous). Léa : créance (opposable au seul Karim).",
+   "tags": [
+    "Cours 1",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-001",
+   "cours": "Cours 2",
+   "question": "Deux sociétés privées se disputent l'exécution d'un contrat de livraison. Le litige relève :",
+   "options": [
+    "du droit public, car l'économie est d'intérêt général",
+    "du droit privé : des personnes privées, juridiquement égales",
+    "du droit public, car les sociétés sont des personnes morales",
+    "d'une branche mixte, donc du juge administratif"
+   ],
+   "bonne": 1,
+   "explication": "Personnes privées entre elles, à égalité. Une personne morale (société, association) peut être privée : ne pas confondre « morale » et « publique ».",
+   "tags": [
+    "Cours 2",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c2-002",
+   "cours": "Cours 2",
+   "question": "Pourquoi dit-on que le droit pénal est « inclassable » ?",
+   "options": [
+    "Il est public par ses juges, mais privé par sa finalité",
+    "Il est public par sa finalité, mais jugé par les juridictions judiciaires",
+    "Il n'a pas de code propre",
+    "Il relève à la fois du juge administratif et du juge constitutionnel"
+   ],
+   "bonne": 1,
+   "explication": "Il défend la société (le ministère public poursuit), mais il est jugé par l'ordre judiciaire. La summa divisio est une boussole, pas une cloison.",
+   "tags": [
+    "Cours 2",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c2-003",
+   "cours": "Cours 2",
+   "question": "Contrat entre deux commerçants : le Code de commerce ne dit rien sur la question posée. Que fait-on ?",
+   "options": [
+    "Le juge doit refuser de statuer",
+    "On applique le droit civil, qui est le droit commun",
+    "On applique par analogie le Code du travail",
+    "Le contrat est réputé inexistant sur ce point"
+   ],
+   "bonne": 1,
+   "explication": "Specialia generalibus derogant : quand la règle spéciale se tait, le droit civil s'applique. Refuser de juger serait un déni de justice (art. 4 C. civ.).",
+   "tags": [
+    "Cours 2",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c2-004",
+   "cours": "Cours 2",
+   "question": "Deux commerçants doivent ensemble 10 000 € à un fournisseur ; rien n'est prévu. L'un devient insolvable. Le fournisseur peut :",
+   "options": [
+    "réclamer seulement 5 000 € à chacun",
+    "réclamer les 10 000 € au débiteur solvable",
+    "ne rien réclamer avant une procédure collective",
+    "réclamer 10 000 € à chacun des deux"
+   ],
+   "bonne": 1,
+   "explication": "Entre commerçants, la solidarité est présumée : chacun doit le tout. En droit civil, l'obligation est conjointe (chacun sa part).",
+   "tags": [
+    "Cours 2",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c2-005",
+   "cours": "Cours 2",
+   "question": "Comment prouver un contrat de 3 000 € conclu entre deux commerçants ?",
+   "options": [
+    "Uniquement par écrit, puisqu'on dépasse 1 500 €",
+    "Par tout moyen : factures, courriels, témoins",
+    "Uniquement par acte notarié",
+    "Par écrit, sauf si le montant est inférieur à 5 000 €"
+   ],
+   "bonne": 1,
+   "explication": "La preuve est libre entre commerçants. L'écrit au-delà de 1 500 € est la règle du droit civil.",
+   "tags": [
+    "Cours 2",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c2-006",
+   "cours": "Cours 2",
+   "question": "Laquelle de ces clauses d'un contrat de travail est valable au regard de l'ordre public social ?",
+   "options": [
+    "Une durée de travail supérieure au maximum légal, acceptée par le salarié",
+    "Un salaire supérieur au minimum légal",
+    "Une renonciation au salaire minimum en échange d'un logement",
+    "Aucune : on ne peut jamais déroger au Code du travail"
+   ],
+   "bonne": 1,
+   "explication": "Principe de faveur : on ne déroge qu'en faveur du salarié. Son consentement ne rend pas valable une clause moins favorable.",
+   "tags": [
+    "Cours 2",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c2-007",
+   "cours": "Cours 2",
+   "question": "Un dirigeant est poursuivi pour abus de biens sociaux. Qualification et juridiction ?",
+   "options": [
+    "Contravention, tribunal de police",
+    "Délit, tribunal correctionnel",
+    "Crime, cour d'assises",
+    "Délit, tribunal de commerce"
+   ],
+   "bonne": 1,
+   "explication": "C'est un délit, jugé par le tribunal correctionnel. Le tribunal de commerce ne juge pas les infractions pénales.",
+   "tags": [
+    "Cours 2",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c2-008",
+   "cours": "Cours 2",
+   "question": "La mairie refuse de renouveler l'autorisation de terrasse de Sofia. Devant quel juge Sofia peut-elle contester ?",
+   "options": [
+    "Le tribunal judiciaire",
+    "Le tribunal de commerce",
+    "Le tribunal administratif",
+    "Le conseil de prud'hommes"
+   ],
+   "bonne": 2,
+   "explication": "Décision unilatérale d'une personne publique : droit administratif, ordre administratif. Que Sofia soit commerçante n'y change rien.",
+   "tags": [
+    "Cours 2",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c2-009",
+   "cours": "Cours 2",
+   "question": "Dans quel livre du Code civil se trouvent les contrats et la responsabilité ?",
+   "options": [
+    "Livre I",
+    "Livre II",
+    "Livre III",
+    "Aucun : ils sont dans le Code de commerce"
+   ],
+   "bonne": 2,
+   "explication": "Livre III : successions, donations, contrats, responsabilité, prescription. Livre II : biens. Livre I : personnes.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-010",
+   "cours": "Cours 2",
+   "question": "D'après le cours, le droit public regroupe les règles relatives :",
+   "options": [
+    "aux rapports entre personnes morales",
+    "à l'organisation de l'État et des personnes publiques, et à leurs rapports avec les particuliers",
+    "à toute activité d'intérêt économique",
+    "aux infractions et aux peines"
+   ],
+   "bonne": 1,
+   "explication": "Une personne morale n'est pas forcément publique. Le droit pénal reste une branche à part.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-011",
+   "cours": "Cours 2",
+   "question": "Laquelle de ces situations illustre une prérogative exorbitante du droit commun ?",
+   "options": [
+    "Une société impose une clause à son client dans un contrat signé",
+    "L'administration modifie unilatéralement les horaires d'un contrat de transport public pour les besoins des usagers",
+    "Un employeur licencie un salarié",
+    "Un voisin refuse de vendre son local"
+   ],
+   "bonne": 1,
+   "explication": "Pouvoir exceptionnel de puissance publique, exercé sans l'accord du cocontractant, au nom de l'intérêt général.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-012",
+   "cours": "Cours 2",
+   "question": "En contrepartie de ses prérogatives, l'administration est soumise à des sujétions. Lesquelles ?",
+   "options": [
+    "L'égalité avec les particuliers et la liberté contractuelle",
+    "La légalité, la transparence et le contrôle du juge administratif",
+    "Le contrôle du conseil de prud'hommes",
+    "Aucune : l'intérêt général justifie tout"
+   ],
+   "bonne": 1,
+   "explication": "Les pouvoirs exceptionnels vont de pair avec des contraintes.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-013",
+   "cours": "Cours 2",
+   "question": "Laquelle de ces branches est qualifiée de mixte ?",
+   "options": [
+    "Le droit civil",
+    "Le droit fiscal",
+    "Le droit constitutionnel",
+    "Le droit administratif"
+   ],
+   "bonne": 1,
+   "explication": "L'État prélève sur des activités privées. Consommation et concurrence sont aussi mixtes.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-014",
+   "cours": "Cours 2",
+   "question": "Une clinique privée ou une fédération sportive qui assure une mission de service public illustre :",
+   "options": [
+    "l'interpénétration croissante du public et du privé",
+    "le droit pénal des affaires",
+    "la solidarité présumée",
+    "le principe de faveur"
+   ],
+   "bonne": 0,
+   "explication": "La summa divisio est une boussole, pas une cloison.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-015",
+   "cours": "Cours 2",
+   "question": "À quel critère reconnaît-on un contrat de travail ?",
+   "options": [
+    "Au versement d'une rémunération",
+    "Au lien de subordination",
+    "À l'existence d'un écrit",
+    "À la durée du contrat"
+   ],
+   "bonne": 1,
+   "explication": "Le salarié travaille sous l'autorité de l'employeur.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-016",
+   "cours": "Cours 2",
+   "question": "Le conseil de prud'hommes est une juridiction :",
+   "options": [
+    "composée uniquement de magistrats professionnels",
+    "paritaire, avec des juges élus, employeurs et salariés",
+    "de l'ordre administratif",
+    "composée de commerçants élus"
+   ],
+   "bonne": 1,
+   "explication": "Les commerçants élus siègent au tribunal de commerce.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-017",
+   "cours": "Cours 2",
+   "question": "Pour du tapage nocturne, quelles sont la qualification et la juridiction ?",
+   "options": [
+    "Contravention, tribunal de police",
+    "Délit, tribunal correctionnel",
+    "Crime, cour d'assises",
+    "Contravention, tribunal judiciaire"
+   ],
+   "bonne": 0,
+   "explication": "Infraction la moins grave, punie d'une amende.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-018",
+   "cours": "Cours 2",
+   "question": "La victime d'un vol retire sa plainte. En principe, que deviennent les poursuites ?",
+   "options": [
+    "Elles s'arrêtent nécessairement",
+    "Elles peuvent continuer : le ministère public poursuit, et la victime n'est pas maîtresse du procès pénal",
+    "Elles sont transférées au juge civil",
+    "Elles deviennent une procédure administrative"
+   ],
+   "bonne": 1,
+   "explication": "Nul ne transige sur l'action publique.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-019",
+   "cours": "Cours 2",
+   "question": "Une société est condamnée pénalement pour des faits commis par son dirigeant. Qu'en est-il du dirigeant ?",
+   "options": [
+    "Il est automatiquement exonéré",
+    "Il peut aussi être poursuivi : la responsabilité de la personne morale n'exclut pas la sienne",
+    "Il ne peut être poursuivi que devant le tribunal de commerce",
+    "Il ne risque qu'une amende administrative"
+   ],
+   "bonne": 1,
+   "explication": "Art. 121-2 C. pén.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-020",
+   "cours": "Cours 2",
+   "question": "Un litige oppose Sofia à son associé sur le rachat de ses parts. Quel est le juge compétent ?",
+   "options": [
+    "Le conseil de prud'hommes",
+    "Le tribunal administratif",
+    "Le tribunal de commerce",
+    "Le tribunal correctionnel"
+   ],
+   "bonne": 2,
+   "explication": "Droit des sociétés, branche du droit des affaires.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-021",
+   "cours": "Cours 2",
+   "question": "Pourquoi le droit civil est-il qualifié de « droit commun » ?",
+   "options": [
+    "Parce qu'il ne s'applique qu'aux particuliers",
+    "Parce qu'il s'applique chaque fois qu'aucune règle spéciale n'y déroge",
+    "Parce qu'il est supérieur aux autres codes dans la hiérarchie des normes",
+    "Parce qu'il est le plus ancien"
+   ],
+   "bonne": 1,
+   "explication": "Specialia generalibus derogant.",
+   "tags": [
+    "Cours 2",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c2-022",
+   "cours": "Cours 2",
+   "question": "De quoi traite le livre I du Code civil ?",
+   "options": [
+    "Des personnes : état civil, nom, mariage, filiation, autorité parentale",
+    "Des biens et de la propriété",
+    "Des contrats et de la responsabilité",
+    "Des sociétés commerciales"
+   ],
+   "bonne": 0,
+   "explication": "Livre II : biens. Livre III : contrats, responsabilité, successions.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-023",
+   "cours": "Cours 2",
+   "question": "Quelle est la logique dominante du droit des affaires ?",
+   "options": [
+    "La protection de la partie faible",
+    "L'équilibre entre parties égales",
+    "La rapidité, la souplesse et la sécurité du crédit",
+    "La défense de l'intérêt général"
+   ],
+   "bonne": 2,
+   "explication": "Protection : droit social. Équilibre : droit civil. Intérêt général : droit public.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-024",
+   "cours": "Cours 2",
+   "question": "Quelle peine encourt l'auteur d'un délit, selon le cours ?",
+   "options": [
+    "Une peine d'emprisonnement allant jusqu'à 10 ans, et une amende",
+    "Une amende seulement",
+    "La réclusion criminelle à perpétuité",
+    "Une peine d'emprisonnement allant jusqu'à 30 ans"
+   ],
+   "bonne": 0,
+   "explication": "Amende seule : contravention. Réclusion criminelle : crime.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-025",
+   "cours": "Cours 2",
+   "question": "Par qui le droit administratif a-t-il été largement construit ?",
+   "options": [
+    "Par la jurisprudence du Conseil d'État",
+    "Par la Cour de cassation",
+    "Par le Code civil de 1804",
+    "Par le Conseil constitutionnel"
+   ],
+   "bonne": 0,
+   "explication": "Il est en grande partie d'origine jurisprudentielle.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-026",
+   "cours": "Cours 2",
+   "question": "Selon le cours, qu'est-ce qui aménage aujourd'hui le principe de faveur ?",
+   "options": [
+    "La jurisprudence du Conseil d'État",
+    "Le droit de l'Union",
+    "La place croissante de l'accord d'entreprise",
+    "Le Code civil"
+   ],
+   "bonne": 2,
+   "explication": "On ne déroge en principe qu'en faveur du salarié, mais l'accord d'entreprise prend une place croissante.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-027",
+   "cours": "Cours 2",
+   "question": "Quel est le périmètre du droit des affaires selon le cours ?",
+   "options": [
+    "Le travail salarié et la protection sociale",
+    "Le droit commercial, des sociétés, de la concurrence, bancaire et financier, des entreprises en difficulté",
+    "La famille et les successions",
+    "Le droit fiscal et les finances publiques"
+   ],
+   "bonne": 1,
+   "explication": "La branche que vous retrouverez en L2-L3.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-028",
+   "cours": "Cours 2",
+   "question": "Que contient notamment le livre II du Code civil ?",
+   "options": [
+    "Le mariage et le divorce",
+    "Les successions et les donations",
+    "Les contrats et la responsabilité",
+    "Les meubles et immeubles, la propriété, l'usufruit, les servitudes"
+   ],
+   "bonne": 3,
+   "explication": "Le livre II traite des biens.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-029",
+   "cours": "Cours 2",
+   "question": "Quelles sanctions une personne morale peut-elle encourir au pénal, selon le cours ?",
+   "options": [
+    "L'amende, la dissolution, l'exclusion des marchés publics",
+    "La réclusion criminelle",
+    "Uniquement des dommages-intérêts",
+    "Aucune : seule une personne physique peut être punie"
+   ],
+   "bonne": 0,
+   "explication": "Art. 121-2 C. pén., sans exclure la responsabilité du dirigeant.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-030",
+   "cours": "Cours 2",
+   "question": "Laquelle de ces infractions relève du droit pénal du travail ?",
+   "options": [
+    "L'abus de biens sociaux",
+    "Le délit d'initié",
+    "Le travail dissimulé",
+    "La banqueroute"
+   ],
+   "bonne": 2,
+   "explication": "Les autres relèvent du pénal des affaires.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-031",
+   "cours": "Cours 2",
+   "question": "Sofia a servi des produits périmés à ses clients. Que risque-t-elle, selon le corrigé ?",
+   "options": [
+    "Seulement un litige commercial",
+    "Seulement une fermeture administrative",
+    "Une procédure devant les prud'hommes",
+    "Des poursuites devant le tribunal correctionnel, et une fermeture administrative possible"
+   ],
+   "bonne": 3,
+   "explication": "Pénal et mesure administrative peuvent se cumuler : deux logiques, deux juges.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-032",
+   "cours": "Cours 2",
+   "question": "En France, qu'est-ce que la summa divisio public / privé commande ?",
+   "options": [
+    "La séparation de l'Église et de l'État",
+    "La dualité des ordres de juridiction",
+    "Le bicamérisme",
+    "La hiérarchie des normes"
+   ],
+   "bonne": 1,
+   "explication": "Juge judiciaire pour le privé, juge administratif pour le public.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-033",
+   "cours": "Cours 2",
+   "question": "Quel est le juge naturel du droit civil ?",
+   "options": [
+    "Le tribunal de commerce",
+    "Le tribunal judiciaire",
+    "Le tribunal administratif",
+    "Le conseil de prud'hommes"
+   ],
+   "bonne": 1,
+   "explication": "Commerce : droit des affaires. Prud'hommes : droit social.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-034",
+   "cours": "Cours 2",
+   "question": "Selon le zoom gestion, quelle est la compétence utile pour un gestionnaire ?",
+   "options": [
+    "Choisir une seule branche et s'y spécialiser",
+    "Connaître le Code civil par cœur",
+    "Plaider lui-même devant les juridictions",
+    "Identifier la branche en jeu pour savoir quel réflexe adopter et quel spécialiste consulter"
+   ],
+   "bonne": 3,
+   "explication": "Un gestionnaire travaille aux intersections.",
+   "tags": [
+    "Cours 2",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c2-035",
+   "cours": "Cours 2",
+   "question": "Sofia signe un bail pour installer son restaurant. De quelle branche s'agit-il ?",
+   "options": [
+    "Du droit des affaires (bail commercial)",
+    "Du droit administratif",
+    "Du droit du travail",
+    "Du droit pénal"
+   ],
+   "bonne": 0,
+   "explication": "Premier exemple du fil rouge : six mois, six branches.",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-036",
+   "cours": "Cours 2",
+   "question": "Le salarié d'une entreprise privée conteste une sanction disciplinaire. Ordre et juge ?",
+   "options": [
+    "Ordre administratif, tribunal administratif",
+    "Ordre judiciaire, tribunal de commerce",
+    "Ordre judiciaire, conseil de prud'hommes",
+    "Ordre judiciaire, tribunal correctionnel"
+   ],
+   "bonne": 2,
+   "explication": "Droit du travail, juridiction paritaire.",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-037",
+   "cours": "Cours 2",
+   "question": "Un particulier prête 3 000 € à un ami sans rien écrire. Selon la règle civile vue en cours, comment doit-il prouver ce prêt ?",
+   "options": [
+    "Par tout moyen",
+    "Par témoins uniquement",
+    "C'est impossible dans tous les cas",
+    "Par écrit, puisqu'on dépasse 1 500 €"
+   ],
+   "bonne": 3,
+   "explication": "La preuve libre ne vaut qu'entre commerçants.",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-038",
+   "cours": "Cours 2",
+   "question": "Le fournisseur de légumes de Sofia cesse de livrer. Elle demande la rupture du contrat et des dommages-intérêts. Devant quel juge ?",
+   "options": [
+    "Le tribunal judiciaire",
+    "Le tribunal de commerce",
+    "Le tribunal administratif",
+    "Le conseil de prud'hommes"
+   ],
+   "bonne": 1,
+   "explication": "Deux commerçants : droit commercial.",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-039",
+   "cours": "Cours 2",
+   "question": "Sofia, commerçante, divorce. De quelle branche s'agit-il ?",
+   "options": [
+    "Du droit des affaires, puisqu'elle est commerçante",
+    "Du droit administratif",
+    "Du droit pénal",
+    "Du droit civil"
+   ],
+   "bonne": 3,
+   "explication": "C'est l'objet du litige (la famille) qui compte. Livre I du Code civil.",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-040",
+   "cours": "Cours 2",
+   "question": "La commune veut le local de Sofia pour élargir la rue, mais Sofia refuse de vendre. Que peut faire la commune ?",
+   "options": [
+    "Elle doit renoncer",
+    "Elle doit saisir le tribunal de commerce",
+    "Elle ne peut l'acheter qu'avec l'accord de Sofia",
+    "Elle peut l'exproprier moyennant indemnité, au nom de l'intérêt général"
+   ],
+   "bonne": 3,
+   "explication": "Prérogative de puissance publique. Le voisin, lui, aurait besoin du « oui » de Sofia.",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-041",
+   "cours": "Cours 2",
+   "question": "Une société insolvable est placée en liquidation judiciaire. De quoi cela relève-t-il ?",
+   "options": [
+    "Du droit pénal",
+    "Des saisies individuelles du droit civil",
+    "Des procédures collectives du droit des affaires",
+    "Du droit administratif"
+   ],
+   "bonne": 2,
+   "explication": "Organiser la faillite plutôt que la subir.",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-042",
+   "cours": "Cours 2",
+   "question": "Un consommateur conteste une clause imposée par un vendeur professionnel. Comment le cours classe-t-il le droit de la consommation ?",
+   "options": [
+    "Comme une branche mixte : l'ordre public économique encadre des rapports privés",
+    "Comme du droit public pur",
+    "Comme du droit pénal",
+    "Comme de la coutume"
+   ],
+   "bonne": 0,
+   "explication": "Parties privées, mais règles impératives protégeant la partie faible.",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-043",
+   "cours": "Cours 2",
+   "question": "Un contrôle d'hygiène vaut une amende à Sofia. Que dit le cours sur l'amende pénale et l'amende administrative ?",
+   "options": [
+    "C'est la même chose",
+    "Ce sont deux logiques et deux juges, et elles peuvent parfois se cumuler",
+    "L'amende administrative est prononcée par le tribunal correctionnel",
+    "Elles ne peuvent jamais se cumuler"
+   ],
+   "bonne": 1,
+   "explication": "Le cumul est encadré (QPC sur les poursuites boursières, cours 3).",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-044",
+   "cours": "Cours 2",
+   "question": "Un employeur fait travailler un salarié sans le déclarer. Branche et juridiction ?",
+   "options": [
+    "Le droit social, devant les prud'hommes uniquement",
+    "Le droit administratif, devant le tribunal administratif",
+    "Le droit commercial, devant le tribunal de commerce",
+    "Le droit pénal du travail (travail dissimulé), devant le tribunal correctionnel"
+   ],
+   "bonne": 3,
+   "explication": "Délit : l'employeur répond pénalement. Le salarié peut aussi saisir les prud'hommes, d'où le piège du « uniquement ».",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-045",
+   "cours": "Cours 2",
+   "question": "Pourquoi le droit des affaires présume-t-il la solidarité entre codébiteurs commerçants ?",
+   "options": [
+    "Pour protéger le débiteur",
+    "Parce que la loi de 1905 l'impose",
+    "Pour renforcer la sécurité du crédit",
+    "Parce qu'une directive européenne l'impose"
+   ],
+   "bonne": 2,
+   "explication": "Le créancier prend moins de risques, donc il prête plus facilement.",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-046",
+   "cours": "Cours 2",
+   "question": "Face à un problème de droit privé, par quoi commence la méthode « du spécial au général » ?",
+   "options": [
+    "Identifier qui sont les parties",
+    "Chercher directement dans le Code civil",
+    "Saisir le juge",
+    "Consulter la doctrine"
+   ],
+   "bonne": 0,
+   "explication": "Parties, puis règle spéciale, puis, à défaut, droit commun.",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c2-047",
+   "cours": "Cours 2",
+   "question": "Lequel de ces exemples relève du droit pénal des affaires ?",
+   "options": [
+    "Le travail dissimulé",
+    "L'entrave",
+    "Le tapage nocturne",
+    "Le délit d'initié"
+   ],
+   "bonne": 3,
+   "explication": "Travail dissimulé et entrave : pénal du travail. Tapage : contravention.",
+   "tags": [
+    "Cours 2",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-001",
+   "cours": "Cours 3",
+   "question": "Qu'apporte la décision Liberté d'association du 16 juillet 1971 ?",
+   "options": [
+    "Elle crée la QPC",
+    "Elle rend le Préambule opposable au législateur : naissance du bloc de constitutionnalité",
+    "Elle intègre dès 1971 la DDHC au bloc",
+    "Elle permet à 60 députés de saisir le Conseil"
+   ],
+   "bonne": 1,
+   "explication": "Le Conseil devient juge des libertés. La DDHC suit en 1973, la saisine par 60 parlementaires date de 1974, la QPC de 2008 (en vigueur en 2010).",
+   "tags": [
+    "Cours 3",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c3-002",
+   "cours": "Cours 3",
+   "question": "Qui ne peut PAS saisir le Conseil constitutionnel dans le cadre du contrôle a priori (art. 61) ?",
+   "options": [
+    "Le Premier ministre",
+    "60 sénateurs",
+    "Le président de l'Assemblée nationale",
+    "Un justiciable, au cours d'un procès"
+   ],
+   "bonne": 3,
+   "explication": "Le justiciable passe par la QPC, qui est un contrôle a posteriori.",
+   "tags": [
+    "Cours 3",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c3-003",
+   "cours": "Cours 3",
+   "question": "QPC : quel est le bon parcours, et quel est l'effet d'une censure ?",
+   "options": [
+    "Le justiciable saisit directement le Conseil ; la loi est annulée rétroactivement",
+    "Question soulevée devant la juridiction saisie, filtrée par le Conseil d'État ou la Cour de cassation ; abrogation avec effets modulables (art. 62)",
+    "Question filtrée par le Conseil constitutionnel ; la loi est seulement écartée du litige",
+    "Question réservée aux parlementaires, avant la promulgation"
+   ],
+   "bonne": 1,
+   "explication": "Double filtre, puis décision du Conseil constitutionnel. « Écartée du litige » correspond au contrôle de conventionnalité (cours 4).",
+   "tags": [
+    "Cours 3",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c3-004",
+   "cours": "Cours 3",
+   "question": "Selon l'art. 34, en matière de droit du travail, la loi :",
+   "options": [
+    "fixe les règles ; le règlement n'intervient que pour l'exécution",
+    "détermine les principes fondamentaux ; le règlement précise",
+    "n'intervient pas : c'est le domaine de l'art. 37",
+    "fixe les règles, comme pour la nationalité"
+   ],
+   "bonne": 1,
+   "explication": "« Fixe les règles » : matières sensibles (droits civiques, nationalité, crimes et délits, impôts). « Détermine les principes fondamentaux » : propriété, obligations, droit du travail.",
+   "tags": [
+    "Cours 3",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c3-005",
+   "cours": "Cours 3",
+   "question": "Une ordonnance (art. 38) vient d'être publiée, mais n'est pas encore ratifiée. Quelle est sa valeur ?",
+   "options": [
+    "Législative dès sa publication",
+    "Réglementaire",
+    "Aucune : elle ne s'applique pas avant ratification",
+    "Constitutionnelle, car prévue par l'art. 38"
+   ],
+   "bonne": 1,
+   "explication": "Elle s'applique dès sa publication, avec valeur réglementaire, et n'acquiert valeur législative que par une ratification expresse.",
+   "tags": [
+    "Cours 3",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c3-006",
+   "cours": "Cours 3",
+   "question": "Une loi est promulguée le lundi 2 et publiée au JO le mercredi 4, sans date d'entrée en vigueur particulière. Elle entre en vigueur :",
+   "options": [
+    "le lundi 2",
+    "le mercredi 4",
+    "le jeudi 5",
+    "15 jours après la promulgation"
+   ],
+   "bonne": 2,
+   "explication": "Art. 1er C. civ. : le lendemain de la publication. Les 15 jours sont le délai de promulgation.",
+   "tags": [
+    "Cours 3",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c3-007",
+   "cours": "Cours 3",
+   "question": "Une loi n'est plus appliquée par personne depuis 80 ans. Est-elle toujours en vigueur ?",
+   "options": [
+    "Non, elle est abrogée par désuétude",
+    "Oui, tant qu'elle n'est pas abrogée expressément ou tacitement",
+    "Non, sauf confirmation par le Conseil constitutionnel",
+    "Oui, mais seulement pour les contrats en cours"
+   ],
+   "bonne": 1,
+   "explication": "Une loi ne meurt jamais par simple désuétude : une règle non appliquée reste une règle.",
+   "tags": [
+    "Cours 3",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c3-008",
+   "cours": "Cours 3",
+   "question": "Théo est poursuivi pour avoir roulé à 30 km/h (limite : 25). Avant son jugement, un texte relève la limite à 30 km/h. Conséquence ?",
+   "options": [
+    "Il est condamné : la loi ne dispose que pour l'avenir (art. 2 C. civ.)",
+    "Il ne peut plus être condamné : la loi pénale plus douce rétroagit",
+    "Il est condamné, sauf si le nouveau texte est interprétatif",
+    "Le juge choisit librement le texte applicable"
+   ],
+   "bonne": 1,
+   "explication": "La loi pénale plus douce (in mitius) s'applique aux faits non définitivement jugés (art. 112-1 C. pén.). Une loi pénale plus sévère, elle, ne rétroagit jamais.",
+   "tags": [
+    "Cours 3",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c3-009",
+   "cours": "Cours 3",
+   "question": "Selon Kelsen (Théorie pure du droit, 1934), d'où une norme tire-t-elle sa validité ?",
+   "options": [
+    "De son ancienneté",
+    "De sa conformité à la norme supérieure",
+    "De son acceptation par la population",
+    "De son auteur, quel que soit son contenu"
+   ],
+   "bonne": 1,
+   "explication": "La hiérarchie assure la cohérence de l'ordre juridique et la sécurité juridique.",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-010",
+   "cours": "Cours 3",
+   "question": "Dans la pyramide des normes, où se situent les traités et le droit de l'Union ?",
+   "options": [
+    "Au-dessus de la Constitution",
+    "Entre la Constitution et la loi",
+    "Au même rang que la loi",
+    "Entre la loi et les règlements"
+   ],
+   "bonne": 1,
+   "explication": "L'art. 55 les place au-dessus des lois ; pour le juge français, la Constitution reste au sommet.",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-011",
+   "cours": "Cours 3",
+   "question": "Quelle composante du bloc de constitutionnalité consacre le droit de grève et le droit syndical ?",
+   "options": [
+    "La DDHC de 1789",
+    "Le Préambule de 1946",
+    "La Charte de l'environnement",
+    "L'art. 34 de la Constitution de 1958"
+   ],
+   "bonne": 1,
+   "explication": "Préambule de 1946 : droits économiques et sociaux. DDHC : libertés classiques. Charte : principe de précaution.",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-012",
+   "cours": "Cours 3",
+   "question": "Une loi de 1950 n'a jamais été contrôlée par le Conseil constitutionnel. Un justiciable pense qu'elle viole ses droits. Que peut-il faire ?",
+   "options": [
+    "Rien : seule une loi déférée avant sa promulgation peut être contrôlée",
+    "Soulever une QPC au cours d'un procès",
+    "Saisir directement le Conseil constitutionnel",
+    "Demander au juge ordinaire d'abroger lui-même la loi"
+   ],
+   "bonne": 1,
+   "explication": "Depuis 2010, la QPC vise les lois en vigueur, même antérieures à 1958 (ex. : garde à vue, 2010).",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-013",
+   "cours": "Cours 3",
+   "question": "Le Gouvernement veut réglementer une matière qui ne figure pas à l'art. 34. Quel instrument doit-il utiliser ?",
+   "options": [
+    "Une loi, obligatoirement",
+    "Un décret autonome (art. 37)",
+    "Une ordonnance, sans habilitation",
+    "Une QPC"
+   ],
+   "bonne": 1,
+   "explication": "Tout ce qui n'est pas à l'art. 34 relève du règlement.",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-014",
+   "cours": "Cours 3",
+   "question": "Un texte de loi déposé par des députés s'appelle :",
+   "options": [
+    "un projet de loi",
+    "une proposition de loi",
+    "une ordonnance",
+    "un décret"
+   ],
+   "bonne": 1,
+   "explication": "Le projet vient du Gouvernement (étude d'impact, avis du Conseil d'État).",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-015",
+   "cours": "Cours 3",
+   "question": "L'Assemblée nationale et le Sénat restent en désaccord sur un texte. Que se passe-t-il ?",
+   "options": [
+    "Le texte est abandonné",
+    "Le Conseil constitutionnel tranche",
+    "Une commission mixte paritaire est réunie ; à défaut d'accord, l'Assemblée nationale a le dernier mot",
+    "Le Sénat a le dernier mot"
+   ],
+   "bonne": 2,
+   "explication": "Navette, CMP, puis dernier mot à l'Assemblée nationale.",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-016",
+   "cours": "Cours 3",
+   "question": "Une loi est promulguée et publiée, mais renvoie à des décrets d'application jamais pris. Elle est :",
+   "options": [
+    "abrogée",
+    "en sommeil (loi « dormante »), faute de décrets d'application",
+    "inconstitutionnelle",
+    "immédiatement applicable dans toutes ses dispositions"
+   ],
+   "bonne": 1,
+   "explication": "Naissance, sommeil, mort : une loi en sommeil n'est pas abrogée.",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-017",
+   "cours": "Cours 3",
+   "question": "Une loi nouvelle modifie le régime d'un type de contrat. S'applique-t-elle aux contrats en cours ?",
+   "options": [
+    "Oui, par application immédiate à toutes les situations",
+    "Non : en principe, la loi ancienne survit, pour respecter les prévisions des parties",
+    "Oui, avec effet rétroactif à la date de conclusion",
+    "Seulement si le juge l'estime équitable"
+   ],
+   "bonne": 1,
+   "explication": "Exception à l'application immédiate : la survie de la loi ancienne pour les contrats en cours.",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-018",
+   "cours": "Cours 3",
+   "question": "Hors matière pénale, la non-rétroactivité (art. 2 C. civ.) n'a qu'une valeur législative. Quelle en est la conséquence ?",
+   "options": [
+    "Le législateur ne peut jamais y déroger",
+    "Le législateur peut y déroger expressément, sous le contrôle du Conseil constitutionnel (motif impérieux d'intérêt général)",
+    "Le juge peut l'écarter librement",
+    "Seule une ordonnance peut y déroger"
+   ],
+   "bonne": 1,
+   "explication": "Lois rétroactives et lois de validation sont admises sous conditions strictes. En pénal, la non-rétroactivité de la loi plus sévère est constitutionnelle (art. 8 DDHC).",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-019",
+   "cours": "Cours 3",
+   "question": "Une loi « interprétative » précisant le sens d'une loi ancienne ambiguë s'applique :",
+   "options": [
+    "seulement pour l'avenir",
+    "depuis la date de la loi interprétée",
+    "jamais, car elle est inconstitutionnelle",
+    "seulement en matière pénale"
+   ],
+   "bonne": 1,
+   "explication": "Elle fait corps avec la loi interprétée. Si elle ajoute une règle nouvelle, le juge la requalifie en loi rétroactive.",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-020",
+   "cours": "Cours 3",
+   "question": "Quelles sont les deux fonctions du Conseil d'État ?",
+   "options": [
+    "Législative et exécutive",
+    "Consultative (avis sur les projets de loi, ordonnances et décrets) et contentieuse (juge suprême de l'ordre administratif)",
+    "Juge constitutionnel et juge pénal",
+    "Conseiller du Parlement et juge de cassation judiciaire"
+   ],
+   "bonne": 1,
+   "explication": "Il conseille avant que la norme n'existe, puis annule décrets et arrêtés illégaux.",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-021",
+   "cours": "Cours 3",
+   "question": "Un maire interdit totalement et définitivement les trottinettes dans toute la ville. Que vaut cet arrêté ?",
+   "options": [
+    "Il est valide, puisque le maire a un pouvoir de police",
+    "Il est illégal : il contredit le décret et porte une atteinte disproportionnée à la liberté d'aller et venir",
+    "Il est inconstitutionnel, donc attaquable par QPC",
+    "Il est valide s'il est publié au JO"
+   ],
+   "bonne": 1,
+   "explication": "Annulation par le tribunal administratif. La QPC ne vise que les dispositions législatives.",
+   "tags": [
+    "Cours 3",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c3-022",
+   "cours": "Cours 3",
+   "question": "Quelle formule le Conseil constitutionnel a-t-il dégagée en 1985 ?",
+   "options": [
+    "« Le contrat tient lieu de loi. »",
+    "« La loi ne dispose que pour l'avenir. »",
+    "« La loi votée n'exprime la volonté générale que dans le respect de la Constitution. »",
+    "« Nul ne peut se faire justice à soi-même. »"
+   ],
+   "bonne": 2,
+   "explication": "Elle résume la mutation lancée en 1971 : la loi est soumise à la Constitution.",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-023",
+   "cours": "Cours 3",
+   "question": "Qui a saisi le Conseil constitutionnel dans l'affaire Liberté d'association (1971) ?",
+   "options": [
+    "Le président du Sénat, Alain Poher",
+    "60 députés de l'opposition",
+    "Le Premier ministre",
+    "L'association elle-même, par une QPC"
+   ],
+   "bonne": 0,
+   "explication": "60 parlementaires : depuis 1974. QPC : depuis 2010.",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-024",
+   "cours": "Cours 3",
+   "question": "Pourquoi a-t-on surnommé le Conseil constitutionnel le « chien de garde de l'exécutif » ?",
+   "options": [
+    "Parce qu'il contrôlait la légalité des décrets",
+    "Parce qu'il était chargé de faire respecter le partage loi / règlement, au profit du Gouvernement",
+    "Parce qu'il était présidé par le Premier ministre",
+    "Parce qu'il jugeait les ministres"
+   ],
+   "bonne": 1,
+   "explication": "Parlementarisme rationalisé. C'est en 1971 qu'il devient juge des libertés.",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-025",
+   "cours": "Cours 3",
+   "question": "D'après le cours, quelle condition une QPC doit-elle remplir pour passer le filtre ?",
+   "options": [
+    "Avoir été posée avant la promulgation",
+    "Être soutenue par 60 parlementaires",
+    "Porter sur un traité",
+    "Être nouvelle ou sérieuse"
+   ],
+   "bonne": 3,
+   "explication": "Le texte exige aussi que la disposition s'applique au litige et n'ait pas déjà été déclarée conforme.",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-026",
+   "cours": "Cours 3",
+   "question": "Qui exerce le pouvoir réglementaire de droit commun (art. 21) ?",
+   "options": [
+    "Le Président de la République",
+    "Le Premier ministre",
+    "Le Parlement",
+    "Le Conseil d'État"
+   ],
+   "bonne": 1,
+   "explication": "Le Président signe les décrets délibérés en conseil des ministres.",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-027",
+   "cours": "Cours 3",
+   "question": "Qu'est-ce que la promulgation ?",
+   "options": [
+    "Le vote final de l'Assemblée nationale",
+    "La publication au Journal officiel",
+    "Un décret du Président de la République, pris dans les 15 jours : l'acte de naissance de la loi",
+    "L'avis du Conseil d'État"
+   ],
+   "bonne": 2,
+   "explication": "La publication vient ensuite et conditionne l'opposabilité.",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-028",
+   "cours": "Cours 3",
+   "question": "Qu'est-ce qu'un PFRLR ?",
+   "options": [
+    "Une loi organique",
+    "Un principe du droit de l'Union",
+    "Un principe tiré des lois de la République et élevé par le Conseil constitutionnel au rang constitutionnel",
+    "Un article de la DDHC"
+   ],
+   "bonne": 2,
+   "explication": "Ex. : la liberté d'association (loi de 1901), consacrée en 1971.",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-029",
+   "cours": "Cours 3",
+   "question": "Depuis quand la ratification d'une ordonnance doit-elle être expresse ?",
+   "options": [
+    "1958",
+    "1974",
+    "2008",
+    "2016"
+   ],
+   "bonne": 2,
+   "explication": "Révision de 2008 (celle qui crée la QPC).",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-030",
+   "cours": "Cours 3",
+   "question": "Qu'est-ce qu'une loi de validation ne peut PAS faire ?",
+   "options": [
+    "Remettre en cause une décision de justice définitive",
+    "Intervenir rétroactivement",
+    "Valider un concours menacé d'annulation",
+    "Valider un impôt menacé d'annulation"
+   ],
+   "bonne": 0,
+   "explication": "Elle exige aussi un motif impérieux d'intérêt général et ne peut pas valider un acte inconstitutionnel.",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-031",
+   "cours": "Cours 3",
+   "question": "Quel objectif de valeur constitutionnelle a été dégagé en 1999 face à l'inflation normative ?",
+   "options": [
+    "L'accessibilité et l'intelligibilité de la loi",
+    "La sécurité juridique",
+    "Le principe de précaution",
+    "La liberté contractuelle"
+   ],
+   "bonne": 0,
+   "explication": "Sécurité juridique : Conseil d'État, 2006. Précaution : Charte de l'environnement.",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-032",
+   "cours": "Cours 3",
+   "question": "Pour laquelle de ces matières l'art. 34 dit-il que la loi « fixe les règles » ?",
+   "options": [
+    "Le régime de la propriété",
+    "Les obligations civiles et commerciales",
+    "Le droit du travail",
+    "L'assiette, le taux et les modalités de recouvrement des impôts"
+   ],
+   "bonne": 3,
+   "explication": "Pour les autres, la loi « détermine les principes fondamentaux ».",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-033",
+   "cours": "Cours 3",
+   "question": "Comment appelle-t-on un décret qui précise les modalités d'application d'une loi ?",
+   "options": [
+    "Un décret autonome",
+    "Une ordonnance",
+    "Un arrêté",
+    "Un décret d'application"
+   ],
+   "bonne": 3,
+   "explication": "Le décret autonome intervient dans le domaine de l'art. 37, sans loi préalable.",
+   "tags": [
+    "Cours 3",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c3-034",
+   "cours": "Cours 3",
+   "question": "Quel texte a fixé la vitesse maximale de 25 km/h des trottinettes ?",
+   "options": [
+    "La Constitution",
+    "La loi d'orientation des mobilités (2019)",
+    "Un arrêté municipal",
+    "Un décret de 2019"
+   ],
+   "bonne": 3,
+   "explication": "La loi crée la catégorie ; le décret fixe vitesse, âge minimal, interdiction des trottoirs.",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-035",
+   "cours": "Cours 3",
+   "question": "Une loi vient d'être votée. 60 sénateurs saisissent le Conseil constitutionnel, qui censure une disposition. Effet ?",
+   "options": [
+    "La disposition est abrogée, avec des effets modulables",
+    "La disposition censurée ne naît pas : elle ne sera pas promulguée",
+    "La loi est seulement écartée du litige",
+    "Le juge administratif annule la loi"
+   ],
+   "bonne": 1,
+   "explication": "Contrôle a priori. Abrogation modulable : QPC. « Écartée » : conventionnalité.",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-036",
+   "cours": "Cours 3",
+   "question": "Le maire restreint le stationnement des trottinettes sur certaines places. À quelles normes cet arrêté doit-il être conforme ?",
+   "options": [
+    "Au décret, à la loi et à la Constitution",
+    "À la Constitution uniquement",
+    "Au règlement intérieur de la mairie uniquement",
+    "À aucune, s'il est publié"
+   ],
+   "bonne": 0,
+   "explication": "Chaque étage respecte les étages supérieurs ; contrôle de légalité par le juge administratif.",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-037",
+   "cours": "Cours 3",
+   "question": "Le Gouvernement veut réformer vite les mobilités, dans une matière qui relève de la loi, sans encombrer le Parlement. Quel instrument ?",
+   "options": [
+    "Un décret autonome",
+    "Une QPC",
+    "Une ordonnance (art. 38), après une loi d'habilitation",
+    "Une proposition de loi"
+   ],
+   "bonne": 2,
+   "explication": "Habilitation, publication (valeur réglementaire), ratification expresse.",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-038",
+   "cours": "Cours 3",
+   "question": "Une loi nouvelle aggrave la peine du vol. Un vol a été commis avant son entrée en vigueur. Quelle peine s'applique ?",
+   "options": [
+    "La peine ancienne, moins sévère",
+    "La peine nouvelle",
+    "Le juge choisit",
+    "Aucune peine"
+   ],
+   "bonne": 0,
+   "explication": "Une loi pénale plus sévère ne rétroagit jamais (art. 8 DDHC).",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-039",
+   "cours": "Cours 3",
+   "question": "Un texte abaisse la vitesse des trottinettes de 25 à 20 km/h. Théo a acheté la sienne avant. Doit-il rouler à 20 km/h ?",
+   "options": [
+    "Non, il a un droit acquis",
+    "Oui, par application immédiate de la loi nouvelle",
+    "Non, grâce à la survie de la loi ancienne",
+    "Oui, mais seulement un an plus tard"
+   ],
+   "bonne": 1,
+   "explication": "Situation légale, pas contrat en cours : c'est le principe, pas une exception.",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-040",
+   "cours": "Cours 3",
+   "question": "Le Conseil constitutionnel censure une disposition à la suite d'une QPC. Que peut-il décider ?",
+   "options": [
+    "Reporter dans le temps les effets de l'abrogation",
+    "Annuler les jugements définitifs déjà rendus",
+    "Réécrire lui-même la loi",
+    "Condamner l'État à des dommages-intérêts"
+   ],
+   "bonne": 0,
+   "explication": "Art. 62 : effets modulables dans le temps.",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-041",
+   "cours": "Cours 3",
+   "question": "Un arrêté préfectoral contredit un décret. Qui peut l'annuler ?",
+   "options": [
+    "Le Conseil constitutionnel",
+    "La Cour de cassation",
+    "Le juge administratif",
+    "La CJUE"
+   ],
+   "bonne": 2,
+   "explication": "Contrôle de légalité des actes administratifs.",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-042",
+   "cours": "Cours 3",
+   "question": "Théo estime que la loi qui fonde ses poursuites viole la Charte de l'environnement. Que doit-il faire ?",
+   "options": [
+    "Saisir la CJUE",
+    "Demander au juge d'écarter la loi (contrôle de conventionnalité)",
+    "Rien : la Charte n'a pas de valeur juridique",
+    "Soulever une QPC"
+   ],
+   "bonne": 3,
+   "explication": "La Charte fait partie du bloc de constitutionnalité, pas des traités.",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-043",
+   "cours": "Cours 3",
+   "question": "Une loi dite « interprétative » ajoute en réalité une obligation nouvelle à une loi ancienne. Comment le juge la traite-t-il ?",
+   "options": [
+    "Comme une loi rétroactive, soumise à des conditions strictes",
+    "Comme une vraie loi interprétative, rétroactive sans condition",
+    "Comme une loi automatiquement inconstitutionnelle",
+    "Comme un règlement"
+   ],
+   "bonne": 0,
+   "explication": "Requalification : il faut alors un motif impérieux d'intérêt général.",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-044",
+   "cours": "Cours 3",
+   "question": "Une loi a été promulguée, mais n'a jamais été publiée au Journal officiel. Est-elle opposable ?",
+   "options": [
+    "Oui, dès sa promulgation",
+    "Non : la publication conditionne l'opposabilité",
+    "Oui, si le Conseil constitutionnel l'a validée",
+    "Oui, au bout de 15 jours"
+   ],
+   "bonne": 1,
+   "explication": "Entrée en vigueur le lendemain de la publication (art. 1er C. civ.).",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c3-045",
+   "cours": "Cours 3",
+   "question": "Le décret fixant l'âge minimal pour conduire une trottinette serait illégal. Quel juge peut l'annuler ?",
+   "options": [
+    "Le Conseil constitutionnel",
+    "La CJUE",
+    "Le tribunal de commerce",
+    "Le Conseil d'État, juge de l'étage réglementaire"
+   ],
+   "bonne": 3,
+   "explication": "Juge suprême de l'ordre administratif.",
+   "tags": [
+    "Cours 3",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-001",
+   "cours": "Cours 4",
+   "question": "Un règlement européen crée une obligation d'information. Un collègue propose d'attendre la loi française de transposition. Il a :",
+   "options": [
+    "raison : tout acte européen doit être transposé",
+    "tort : le règlement est directement applicable, sans transposition",
+    "raison, tant que le délai de transposition n'est pas expiré",
+    "tort, mais seulement si la Commission a adopté une décision d'application"
+   ],
+   "bonne": 1,
+   "explication": "Le règlement est directement applicable (ex. : RGPD). C'est la directive qui doit être transposée.",
+   "tags": [
+    "Cours 4",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c4-002",
+   "cours": "Cours 4",
+   "question": "Un salarié s'estime victime d'une violation de la Convention EDH. Après épuisement des recours internes, il saisit :",
+   "options": [
+    "la CJUE, à Luxembourg",
+    "la CEDH, à Strasbourg",
+    "le Conseil constitutionnel, par QPC",
+    "la Commission européenne"
+   ],
+   "bonne": 1,
+   "explication": "La CEDH est la cour du Conseil de l'Europe (46 États), pas de l'Union.",
+   "tags": [
+    "Cours 4",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c4-003",
+   "cours": "Cours 4",
+   "question": "Une loi française est contraire à une directive. Qui peut l'écarter, et avec quel effet ?",
+   "options": [
+    "Le Conseil constitutionnel, qui l'abroge",
+    "Tout juge ordinaire, qui l'écarte du litige sans l'abroger",
+    "La CJUE seule, qui l'annule",
+    "Tout juge ordinaire, qui l'abroge pour tous"
+   ],
+   "bonne": 1,
+   "explication": "Contrôle de conventionnalité : tout juge ordinaire ; le Conseil constitutionnel s'y refuse (IVG, 1975). La loi reste en vigueur.",
+   "tags": [
+    "Cours 4",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c4-004",
+   "cours": "Cours 4",
+   "question": "Par quel arrêt le Conseil d'État accepte-t-il d'écarter une loi postérieure contraire à un traité ?",
+   "options": [
+    "Van Gend en Loos (1963)",
+    "Costa c/ ENEL (1964)",
+    "Jacques Vabre (1975)",
+    "Nicolo (1989)"
+   ],
+   "bonne": 3,
+   "explication": "Jacques Vabre est l'arrêt de la Cour de cassation. Van Gend en Loos (effet direct) et Costa (primauté) sont des arrêts de la Cour de justice.",
+   "tags": [
+    "Cours 4",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c4-005",
+   "cours": "Cours 4",
+   "question": "Un juge refuse de trancher un litige au motif que la loi est obscure. Il méconnaît :",
+   "options": [
+    "l'art. 5 C. civ., qui interdit les arrêts de règlement",
+    "l'art. 4 C. civ. : c'est un déni de justice",
+    "l'art. 55 de la Constitution",
+    "aucun texte : le juge n'applique que des lois claires"
+   ],
+   "bonne": 1,
+   "explication": "L'art. 4 interdit de refuser de juger ; l'art. 5 interdit de statuer par disposition générale. D'où le paradoxe : obligé de juger, le juge crée.",
+   "tags": [
+    "Cours 4",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c4-006",
+   "cours": "Cours 4",
+   "question": "Quelle trajectoire a suivie le principe des troubles anormaux du voisinage ?",
+   "options": [
+    "La loi crée, le juge applique, la doctrine commente",
+    "Le juge invente, la doctrine systématise, la loi consacre (art. 1253 C. civ., 2024)",
+    "La CJUE impose, le législateur transpose",
+    "La doctrine invente, le juge consacre, la loi abroge"
+   ],
+   "bonne": 1,
+   "explication": "C'est la trajectoire type d'une règle prétorienne.",
+   "tags": [
+    "Cours 4",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c4-007",
+   "cours": "Cours 4",
+   "question": "Lequel de ces exemples est une coutume contra legem admise ?",
+   "options": [
+    "Le port du nom du mari",
+    "Les usages locaux auxquels la loi renvoie en matière de baux",
+    "La solidarité présumée entre commerçants",
+    "Les Incoterms de la CCI"
+   ],
+   "bonne": 2,
+   "explication": "Contra legem : en principe inadmissible, sauf en matière commerciale. Nom du mari : praeter legem ; baux : secundum legem.",
+   "tags": [
+    "Cours 4",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c4-008",
+   "cours": "Cours 4",
+   "question": "Le conseil de Nadia fonde sa position sur un seul article de doctrine très cité. Est-ce suffisant ?",
+   "options": [
+    "Oui : la doctrine est une source formelle du droit",
+    "Oui, si l'auteur est professeur de droit",
+    "Non : la doctrine a une autorité persuasive ; il faut rattacher la solution à une source formelle",
+    "Non, car la doctrine n'a aucune influence sur le droit"
+   ],
+   "bonne": 2,
+   "explication": "La doctrine étaye, elle ne fonde pas. Mais elle a une influence réelle (réforme des contrats de 2016).",
+   "tags": [
+    "Cours 4",
+    "QCU cours"
+   ]
+  },
+  {
+   "id": "droit-c4-009",
+   "cours": "Cours 4",
+   "question": "Laquelle n'est PAS une condition posée par l'art. 55 pour qu'un traité l'emporte sur la loi ?",
+   "options": [
+    "Une ratification ou approbation régulière",
+    "La publication",
+    "La réciprocité",
+    "L'adoption par référendum"
+   ],
+   "bonne": 3,
+   "explication": "Conditions : ratification régulière, publication, réciprocité. Le traité l'emporte alors même sur une loi postérieure.",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-010",
+   "cours": "Cours 4",
+   "question": "Pourquoi la réserve de réciprocité de l'art. 55 est-elle neutralisée pour le droit de l'Union et la Convention EDH ?",
+   "options": [
+    "Parce que la France ne les a jamais ratifiés",
+    "Parce qu'ils créent des ordres objectifs, et non de simples échanges d'obligations",
+    "Parce que la CJUE a abrogé l'art. 55",
+    "Parce qu'ils font partie du bloc de constitutionnalité"
+   ],
+   "bonne": 1,
+   "explication": "On ne suspend pas le respect des droits de l'homme ou du droit de l'Union parce qu'un autre État ne les respecte pas.",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-011",
+   "cours": "Cours 4",
+   "question": "La Commission inflige une amende à une entreprise pour abus de position dominante. Cette décision est obligatoire :",
+   "options": [
+    "pour tous les États membres",
+    "pour ses seuls destinataires",
+    "seulement après transposition",
+    "pour personne : c'est du droit souple"
+   ],
+   "bonne": 1,
+   "explication": "Une décision ne lie que ses destinataires. Recommandations et avis n'ont pas de force obligatoire.",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-012",
+   "cours": "Cours 4",
+   "question": "Pour le juge français, quelle norme reste au sommet de la hiérarchie ?",
+   "options": [
+    "Les traités",
+    "La Constitution",
+    "Le droit de l'Union",
+    "La jurisprudence de la CJUE"
+   ],
+   "bonne": 1,
+   "explication": "L'art. 55 place les traités au-dessus des lois, pas de la Constitution.",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-013",
+   "cours": "Cours 4",
+   "question": "Quelle est la différence entre règlement et directive quant à leur objectif ?",
+   "options": [
+    "Le règlement harmonise, la directive uniformise",
+    "Le règlement uniformise ; la directive harmonise en laissant aux États le choix des moyens",
+    "Les deux uniformisent",
+    "Seule la directive est obligatoire"
+   ],
+   "bonne": 1,
+   "explication": "Le règlement s'applique tel quel ; la directive lie quant au résultat et est transposée.",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-014",
+   "cours": "Cours 4",
+   "question": "Que consacre l'arrêt Van Gend en Loos (1963) ?",
+   "options": [
+    "La primauté du droit de l'Union",
+    "L'effet direct : les particuliers peuvent invoquer le droit de l'Union devant leur juge national",
+    "Le contrôle de conventionnalité par le Conseil d'État",
+    "Le refus du Conseil constitutionnel de contrôler la conformité des lois aux traités"
+   ],
+   "bonne": 1,
+   "explication": "Primauté : Costa c/ ENEL (1964). Conseil d'État : Nicolo (1989). Refus du CC : IVG (1975).",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-015",
+   "cours": "Cours 4",
+   "question": "Quelle juridiction a rendu l'arrêt Jacques Vabre (1975) ?",
+   "options": [
+    "Le Conseil d'État",
+    "La Cour de cassation",
+    "La CJUE",
+    "Le Conseil constitutionnel"
+   ],
+   "bonne": 1,
+   "explication": "Affaire de café soluble. Le Conseil d'État suivra en 1989 (Nicolo).",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-016",
+   "cours": "Cours 4",
+   "question": "Le 13 septembre 2023, sur quel fondement la Cour de cassation a-t-elle reconnu l'acquisition de congés payés pendant un arrêt maladie ?",
+   "options": [
+    "Une QPC",
+    "La Charte des droits fondamentaux de l'UE (art. 31 § 2), en écartant la loi française",
+    "Une loi nouvelle de 2023",
+    "Un usage professionnel"
+   ],
+   "bonne": 1,
+   "explication": "Primauté et conventionnalité : la loi a été inappliquée, pas abrogée, jusqu'à la loi d'avril 2024.",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-017",
+   "cours": "Cours 4",
+   "question": "Qu'a découvert la Cour de cassation dans l'arrêt Teffaine (1896) ?",
+   "options": [
+    "La responsabilité pour faute",
+    "Une responsabilité du fait des choses, sans faute à prouver",
+    "Le principe des troubles anormaux du voisinage",
+    "L'obligation naturelle"
+   ],
+   "bonne": 1,
+   "explication": "Tirée de l'ancien art. 1384 al. 1er (aujourd'hui 1242). Jand'heur (1930) en fait un principe général.",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-018",
+   "cours": "Cours 4",
+   "question": "Pourquoi un revirement de jurisprudence pose-t-il un problème de sécurité juridique ?",
+   "options": [
+    "Il est rétroactif par nature : il s'applique au litige en cours, donc à des faits passés",
+    "Il abroge la loi",
+    "Il ne s'applique qu'aux litiges futurs",
+    "Il doit être ratifié par le Parlement"
+   ],
+   "bonne": 0,
+   "explication": "D'où des modulations exceptionnelles dans le temps par les cours suprêmes.",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-019",
+   "cours": "Cours 4",
+   "question": "Une cour d'appel peut-elle refuser de suivre la jurisprudence de la Cour de cassation ?",
+   "options": [
+    "Non, jamais : la jurisprudence est formellement obligatoire",
+    "Oui : les juges du fond peuvent résister (hors renvoi après cassation), car la jurisprudence n'a qu'une autorité de fait",
+    "Oui, mais seulement en matière pénale",
+    "Non, sous peine de déni de justice"
+   ],
+   "bonne": 1,
+   "explication": "Le déni de justice, c'est refuser de juger (art. 4), pas juger différemment.",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-020",
+   "cours": "Cours 4",
+   "question": "Une pratique ancienne et constante, suivie sans que personne ne la croie obligatoire, est :",
+   "options": [
+    "une coutume",
+    "une simple habitude, faute d'opinio juris",
+    "une règle supplétive",
+    "une source formelle"
+   ],
+   "bonne": 1,
+   "explication": "Coutume = usus + opinio juris. Il manque ici la conviction du caractère obligatoire.",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-021",
+   "cours": "Cours 4",
+   "question": "Comment prouve-t-on classiquement l'existence d'un usage professionnel ?",
+   "options": [
+    "Par un décret",
+    "Par un parère délivré par une chambre de commerce",
+    "Uniquement par un acte notarié",
+    "Par un arrêt de la CJUE"
+   ],
+   "bonne": 1,
+   "explication": "La preuve d'un usage est libre ; le parère est le moyen classique.",
+   "tags": [
+    "Cours 4",
+    "Grand QCU"
+   ]
+  },
+  {
+   "id": "droit-c4-022",
+   "cours": "Cours 4",
+   "question": "Quel est le rôle de la CJUE ?",
+   "options": [
+    "Juger les violations de la Convention EDH",
+    "Contrôler la constitutionnalité des lois françaises",
+    "Juger en appel les arrêts de la Cour de cassation",
+    "Assurer une interprétation uniforme du droit de l'Union"
+   ],
+   "bonne": 3,
+   "explication": "La Convention EDH relève de la CEDH (Strasbourg). Aucune cour européenne n'est juge d'appel des cours françaises.",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-023",
+   "cours": "Cours 4",
+   "question": "De quoi se compose le droit primaire de l'Union ?",
+   "options": [
+    "Des règlements",
+    "Des directives",
+    "Des arrêts de la CJUE",
+    "Des traités (TUE, TFUE)"
+   ],
+   "bonne": 3,
+   "explication": "En dessous vient le droit dérivé : règlements, directives, décisions, recommandations, avis.",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-024",
+   "cours": "Cours 4",
+   "question": "Quel texte interdit au juge de statuer « par voie de disposition générale et réglementaire » ?",
+   "options": [
+    "L'art. 4 C. civ.",
+    "L'art. 55 de la Constitution",
+    "L'art. 1240 C. civ.",
+    "L'art. 5 C. civ."
+   ],
+   "bonne": 3,
+   "explication": "Héritage de la méfiance envers les parlements d'Ancien Régime. L'art. 4 interdit le déni de justice.",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-025",
+   "cours": "Cours 4",
+   "question": "Lequel de ces actes de l'Union n'a PAS de force obligatoire ?",
+   "options": [
+    "Un règlement",
+    "Une recommandation",
+    "Une décision",
+    "Une directive"
+   ],
+   "bonne": 1,
+   "explication": "Recommandations et avis : droit souple.",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-026",
+   "cours": "Cours 4",
+   "question": "Que signifie qu'une loi est « écartée » par le juge, et non « abrogée » ?",
+   "options": [
+    "Elle n'est pas appliquée dans ce litige, mais reste en vigueur",
+    "Elle disparaît pour tout le monde",
+    "Elle est suspendue jusqu'à une décision du Conseil constitutionnel",
+    "Elle est réécrite par le juge"
+   ],
+   "bonne": 0,
+   "explication": "Effet du contrôle de conventionnalité. L'abrogation est l'effet d'une QPC.",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-027",
+   "cours": "Cours 4",
+   "question": "Laquelle de ces fonctions n'est PAS celle de la doctrine ?",
+   "options": [
+    "S'imposer au juge comme une source formelle",
+    "Systématiser la jurisprudence",
+    "Préparer les réformes",
+    "Argumenter"
+   ],
+   "bonne": 0,
+   "explication": "Une autorité, pas une source : persuasive, jamais normative.",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-028",
+   "cours": "Cours 4",
+   "question": "Selon le cours, quel est le premier réflexe à avoir devant un texte européen ?",
+   "options": [
+    "Vérifier sa date de publication",
+    "Chercher sa loi de transposition",
+    "Consulter la jurisprudence de la CEDH",
+    "Se demander s'il s'agit d'un règlement ou d'une directive"
+   ],
+   "bonne": 3,
+   "explication": "Tout en découle. Chercher une transposition n'a de sens que pour une directive.",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-029",
+   "cours": "Cours 4",
+   "question": "Selon le cours, quelles conditions la doctrine a-t-elle précisées pour les troubles anormaux du voisinage ?",
+   "options": [
+    "La faute et le préjudice",
+    "L'anormalité et l'antériorité",
+    "L'usus et l'opinio juris",
+    "La nouveauté et le caractère sérieux"
+   ],
+   "bonne": 1,
+   "explication": "Responsabilité sans faute. Usus/opinio : coutume. Nouveauté/sérieux : filtre QPC.",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-030",
+   "cours": "Cours 4",
+   "question": "Quel arrêt consacre la primauté du droit de l'Union sur toute norme nationale contraire ?",
+   "options": [
+    "Nicolo (1989)",
+    "Costa c/ ENEL (1964)",
+    "Jacques Vabre (1975)",
+    "Van Gend en Loos (1963)"
+   ],
+   "bonne": 1,
+   "explication": "Van Gend en Loos : effet direct. Jacques Vabre et Nicolo : réception par les juges français.",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-031",
+   "cours": "Cours 4",
+   "question": "Dans le tableau complet des sources, quelle force est attribuée à la jurisprudence ?",
+   "options": [
+    "Le sommet de la pyramide interne",
+    "Une force subordonnée au règlement",
+    "Une force persuasive, jamais normative",
+    "Une autorité de fait, parfois décisive"
+   ],
+   "bonne": 3,
+   "explication": "« Persuasive, jamais normative » décrit la doctrine.",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-032",
+   "cours": "Cours 4",
+   "question": "Lequel de ces arguments soutient la thèse de la « garantie des droits » ?",
+   "options": [
+    "Le juge ne fait qu'appliquer une norme supérieure que la France a acceptée",
+    "Des juges non élus se substituent au législateur",
+    "Le débat politique est déplacé vers le prétoire",
+    "La règle change au gré des revirements"
+   ],
+   "bonne": 0,
+   "explication": "Les autres sont les arguments du « gouvernement des juges ».",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-033",
+   "cours": "Cours 4",
+   "question": "Comment s'appellent les règles de la CCI qui répartissent les risques et les frais dans la vente internationale ?",
+   "options": [
+    "Les Incoterms",
+    "Le RGPD",
+    "Le parère",
+    "Les PFRLR"
+   ],
+   "bonne": 0,
+   "explication": "Une codification privée et mondiale, l'œuvre d'aucun État.",
+   "tags": [
+    "Cours 4",
+    "Notions"
+   ]
+  },
+  {
+   "id": "droit-c4-034",
+   "cours": "Cours 4",
+   "question": "Quel acte a mis fin, en avril 2024, à l'écart entre le Code du travail et le standard européen sur les congés pendant la maladie ?",
+   "options": [
+    "Un arrêt de la CJUE",
+    "Une loi (22 avril 2024)",
+    "Une QPC",
+    "Un règlement européen"
+   ],
+   "bonne": 1,
+   "explication": "2 jours ouvrables par mois, plafonnés. Le législateur garde le dernier mot.",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-035",
+   "cours": "Cours 4",
+   "question": "Une entreprise française doit respecter le RGPD alors qu'aucune loi française ne l'a repris. Pourquoi ?",
+   "options": [
+    "Parce que c'est une directive à effet direct",
+    "Parce que la CEDH l'impose",
+    "Parce que le Conseil constitutionnel l'a intégré au bloc",
+    "Parce que c'est un règlement, directement applicable"
+   ],
+   "bonne": 3,
+   "explication": "Exemple type de règlement, sans transposition.",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-036",
+   "cours": "Cours 4",
+   "question": "Un contrat entre professionnels contient une clause contraire à l'usage de la profession. Laquelle l'emporte ?",
+   "options": [
+    "L'usage, car il est plus ancien",
+    "Le juge choisit librement",
+    "La clause du contrat",
+    "Aucune : le contrat est nul"
+   ],
+   "bonne": 2,
+   "explication": "Les usages s'appliquent sauf clause contraire.",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-037",
+   "cours": "Cours 4",
+   "question": "Octobre 2023 : un salarié réclame les congés acquis pendant son arrêt maladie. La DRH doit-elle attendre une loi ?",
+   "options": [
+    "Non : elle régularise, car la jurisprudence du 13 septembre 2023 écarte la loi contraire",
+    "Oui : seule une loi peut créer ce droit",
+    "Oui : la loi n'est pas abrogée, donc elle s'applique",
+    "Non, car la Cour de cassation a abrogé la loi"
+   ],
+   "bonne": 0,
+   "explication": "La loi a été inappliquée, pas abrogée.",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-038",
+   "cours": "Cours 4",
+   "question": "Qui a largement nourri la réforme du droit des contrats de 2016 ?",
+   "options": [
+    "La CJUE",
+    "La doctrine, à travers ses avant-projets",
+    "La coutume",
+    "La CEDH"
+   ],
+   "bonne": 1,
+   "explication": "La doctrine « prépare », sans être une source formelle.",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-039",
+   "cours": "Cours 4",
+   "question": "Devant le tribunal judiciaire, un justiciable soutient qu'une loi française viole la Convention EDH. Que peut faire ce juge ?",
+   "options": [
+    "Renvoyer obligatoirement la question au Conseil constitutionnel",
+    "Rien : il doit appliquer la loi",
+    "Écarter la loi dans le litige (contrôle de conventionnalité)",
+    "Abroger la loi"
+   ],
+   "bonne": 2,
+   "explication": "La QPC vise la Constitution, pas les traités.",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-040",
+   "cours": "Cours 4",
+   "question": "Un État ne transpose pas une directive dans le délai. Que dit le cours ?",
+   "options": [
+    "Il ne se passe rien",
+    "La directive devient un règlement",
+    "La Commission la transpose à sa place",
+    "Passé ce délai, le juge en tire des conséquences"
+   ],
+   "bonne": 3,
+   "explication": "L'histoire de Camille montre que le juge finit par sanctionner l'écart.",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-041",
+   "cours": "Cours 4",
+   "question": "Un salarié invoque directement, devant son juge, une disposition du droit de l'Union contre son employeur. Quel principe le lui permet ?",
+   "options": [
+    "La primauté",
+    "L'effet direct",
+    "La réciprocité",
+    "La QPC"
+   ],
+   "bonne": 1,
+   "explication": "Effet direct (Van Gend en Loos, 1963). La primauté règle le conflit avec la norme nationale.",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-042",
+   "cours": "Cours 4",
+   "question": "Un camion renverse une enfant ; les chambres réunies consacrent un principe général de responsabilité du fait des choses. Quel est cet arrêt ?",
+   "options": [
+    "Teffaine (1896)",
+    "Frata (1995)",
+    "Jand'heur (1930)",
+    "Nicolo (1989)"
+   ],
+   "bonne": 2,
+   "explication": "Teffaine avait ouvert la voie ; Jand'heur consacre le principe.",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-043",
+   "cours": "Cours 4",
+   "question": "On demande au Conseil constitutionnel de censurer une loi parce qu'elle viole un traité. Que fait-il ?",
+   "options": [
+    "Il l'abroge",
+    "Il refuse de contrôler la conformité aux traités (décision IVG, 1975)",
+    "Il saisit la CJUE",
+    "Il l'écarte du litige"
+   ],
+   "bonne": 1,
+   "explication": "Constitutionnalité oui, conventionnalité non : celle-ci revient au juge ordinaire.",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-044",
+   "cours": "Cours 4",
+   "question": "Pendant environ un siècle et demi, le principe des troubles anormaux du voisinage n'avait aucun texte. Quelle était sa source ?",
+   "options": [
+    "La jurisprudence",
+    "La coutume contra legem",
+    "Un règlement",
+    "La DDHC"
+   ],
+   "bonne": 0,
+   "explication": "Règle prétorienne, codifiée en 2024 (art. 1253).",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  },
+  {
+   "id": "droit-c4-045",
+   "cours": "Cours 4",
+   "question": "Une loi française de 2010 contredit un traité régulièrement ratifié et publié en 1990. Le traité l'emporte-t-il malgré sa date ?",
+   "options": [
+    "Non : la loi postérieure l'emporte",
+    "Seulement si la CJUE le confirme",
+    "Oui : l'art. 55 lui donne une autorité supérieure, même face à une loi postérieure",
+    "Seulement si le Conseil constitutionnel l'a validé"
+   ],
+   "bonne": 2,
+   "explication": "Apport de Jacques Vabre (1975) et de Nicolo (1989).",
+   "tags": [
+    "Cours 4",
+    "Cas pratiques"
+   ]
+  }
+ ]
+}

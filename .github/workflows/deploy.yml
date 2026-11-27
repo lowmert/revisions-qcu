@@ -1,0 +1,63 @@
+# Publie automatiquement l'app sur GitHub Pages à chaque modification de la branche main.
+# Rien à configurer : l'adresse du site est déduite du nom du dépôt.
+name: Publier sur GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # bouton « Run workflow » dans l'onglet Actions
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v7
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Installer les dépendances
+        run: npm ci
+
+      - name: Lancer les tests
+        run: npm test
+
+      - name: Construire le site
+        run: |
+          REPO="${{ github.event.repository.name }}"
+          # Dépôt « pseudo.github.io » : site à la racine ; sinon : /nom-du-dépôt/
+          if [[ "$REPO" == *.github.io ]]; then BASE_PATH="/"; else BASE_PATH="/$REPO/"; fi
+          echo "Chemin du site : $BASE_PATH"
+          BASE_PATH="$BASE_PATH" npm run build
+
+      - name: Préparer GitHub Pages
+        uses: actions/configure-pages@v6
+
+      - name: Envoyer le site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Mettre en ligne
+        id: deployment
+        uses: actions/deploy-pages@v5
