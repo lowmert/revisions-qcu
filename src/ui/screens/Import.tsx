@@ -118,6 +118,10 @@ export function ImportScreen() {
         <>
           {bundledDecks.length > 0 && (
             <Section title="Paquets fournis avec l’app">
+              <p class="muted small">
+                Ils s’importent tout seuls à l’ouverture de l’app quand ils sont nouveaux ou modifiés. Tu peux aussi
+                les réimporter ici.
+              </p>
               <ul class="list">
                 {bundledDecks.map((d) => (
                   <li key={d.name}>

@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { validateDeck } from './validate';
 import { csvToDeck, parseCsv } from './csv';
-import { mergeImport } from './merge';
+import { deckFingerprint, mergeImport } from './merge';
 import { newCardState } from './scheduler';
 import type { CardRecord } from './types';
 
@@ -109,6 +109,18 @@ describe('import CSV', () => {
 
   it('exige une matière', () => {
     expect(csvToDeck('c1;Cours 1;Q;1;2;3;4;A;x', ' ').errors[0].message).toMatch(/matière/);
+  });
+});
+
+describe('empreinte des paquets fournis (import automatique)', () => {
+  it('ne change que si le contenu change', () => {
+    const a = validateDeck(deck([card('x1'), card('x2')])).cards;
+    const same = validateDeck(deck([card('x1'), card('x2')])).cards;
+    const edited = validateDeck(deck([card('x1'), card('x2', { explication: 'Autre.' })])).cards;
+    const longer = validateDeck(deck([card('x1'), card('x2'), card('x3')])).cards;
+    expect(deckFingerprint(a)).toBe(deckFingerprint(same));
+    expect(deckFingerprint(a)).not.toBe(deckFingerprint(edited));
+    expect(deckFingerprint(a)).not.toBe(deckFingerprint(longer));
   });
 });
 

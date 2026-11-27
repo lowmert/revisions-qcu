@@ -197,10 +197,17 @@ export async function snoozeBackupReminder(now = Date.now()): Promise<void> {
   await setMeta('backupSnoozeUntil', now + 2 * DAY);
 }
 
+/**
+ * Efface tout. On garde seulement la mémoire des paquets fournis déjà importés,
+ * pour qu'ils ne se réimportent pas tout seuls au prochain démarrage
+ * (ils restent disponibles dans l'écran « Importer des cartes »).
+ */
 export async function wipeAll(): Promise<void> {
   await db.transaction('rw', db.cards, db.logs, db.meta, async () => {
+    const bundled = await db.meta.get('bundledDecks');
     await db.cards.clear();
     await db.logs.clear();
     await db.meta.clear();
+    if (bundled) await db.meta.put(bundled);
   });
 }

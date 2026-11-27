@@ -17,6 +17,20 @@ export interface MergeResult {
 const contentKey = (c: CardContent) =>
   JSON.stringify([c.matiere, c.cours, c.question, c.options, c.bonne, c.explication, c.tags]);
 
+/**
+ * Empreinte du contenu d'un paquet : elle change dès qu'une carte est ajoutée ou modifiée.
+ * Sert à n'importer automatiquement un paquet fourni que lorsqu'il a changé.
+ */
+export function deckFingerprint(cards: readonly CardContent[]): string {
+  const text = cards.map((c) => `${c.id}\u0000${contentKey(c)}`).join('\u0001');
+  let h = 2166136261; // FNV-1a 32 bits
+  for (let i = 0; i < text.length; i++) {
+    h ^= text.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return `${cards.length}-${(h >>> 0).toString(36)}`;
+}
+
 export function mergeImport(
   existing: ReadonlyMap<string, CardRecord>,
   incoming: readonly CardContent[],

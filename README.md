@@ -95,14 +95,13 @@ Ouvre l'app une première fois avec du réseau, puis active le **mode avion** et
 
 ## 3. Importer tes cartes
 
-### Le paquet de droit fourni (le plus simple)
+### Les paquets fournis : import automatique
 
-Ton fichier `droit-cours-1-a-4.json` (184 cartes) est **déjà intégré à l'app**, dans le dossier `paquets`.
+Tout paquet placé dans le dossier `paquets` du dépôt (comme `droit-cours-1-a-4.json`, 184 cartes) est **intégré à l'app et importé tout seul** à l'ouverture, dès qu'il est nouveau ou modifié. Un message indique alors combien de cartes ont été ajoutées ou mises à jour. Ton historique de révision est toujours conservé.
 
-1. Dans l'app, touche **Importer des cartes**. Tu peux aussi passer par l'onglet **Cartes**, puis l'icône ↑.
-2. Sous **Paquets fournis avec l'app**, touche **droit-cours-1-a-4**.
-3. L'app vérifie le fichier et affiche un résumé : matière, nombre de cartes valides, nouvelles cartes, mises à jour.
-4. Touche **Importer 184 cartes**.
+Tu peux aussi le réimporter à la main : touche **Importer des cartes** (ou l'onglet **Cartes**, puis ↑), puis le nom du paquet sous **Paquets fournis avec l'app**.
+
+Un paquet inchangé n'est pas réimporté : une carte que tu supprimes dans l'app ne revient donc pas, sauf si le paquet qui la contient est modifié.
 
 > Le dépôt étant public, ce paquet est lui aussi visible en ligne. Si tu préfères qu'il ne le soit pas, supprime le fichier `paquets/droit-cours-1-a-4.json` sur GitHub : ouvre le fichier, clique sur **⋯**, puis **Delete file**. Ensuite, importe-le depuis un fichier, comme expliqué ci-dessous.
 
@@ -217,12 +216,18 @@ L'app demande aussi au navigateur de **ne jamais effacer ses données** pour lib
 
 ## 6. Mettre à jour l'app ou ajouter un paquet
 
-**Ajouter un paquet intégré à l'app** (par exemple `eco-cours-1-a-3.json`) :
+**Ajouter des cartes en le demandant à Claude** : demande-lui par exemple « ajoute des cartes sur le cours 5 de droit ». Il écrit le paquet, le vérifie et le dépose dans le dossier `paquets` sur GitHub. Ensuite, ouvre l'app avec du réseau et touche **Mettre à jour** : les nouvelles cartes s'importent toutes seules.
+
+**Ajouter un paquet toi-même** (par exemple `eco-cours-1-a-3.json`) :
 
 1. Sur GitHub, ouvre le dossier `paquets` de ton dépôt.
 2. Clique sur **Add file**, puis **Upload files**, glisse ton fichier `.json` et clique sur **Commit changes**.
-3. Attends le ✓ vert dans l'onglet **Actions**.
-4. Ouvre l'app avec du réseau : un message « Une nouvelle version est disponible » apparaît. Touche **Mettre à jour**. Le paquet est alors proposé dans **Importer des cartes**.
+3. Attends le ✓ vert dans l'onglet **Actions** (1 à 3 minutes).
+4. Ouvre l'app avec du réseau : un message « Une nouvelle version est disponible » apparaît. Touche **Mettre à jour** : le paquet s'importe automatiquement.
+
+Les paquets du dossier `paquets` sont **publics**, comme le reste du dépôt. Pour des cartes que tu veux garder privées, importe-les plutôt depuis un fichier (section 3).
+
+> **Peut-on rendre le dépôt privé ?** Avec un compte gratuit, non : GitHub Pages ne publie gratuitement que depuis un dépôt public, et le site serait coupé. Avec GitHub Pro (payant), un dépôt privé peut publier un site, mais le site lui-même, avec les paquets intégrés, reste accessible à quiconque connaît l'adresse.
 
 Toute modification d'un fichier sur GitHub republie l'app de la même façon. Tes données sur le téléphone ne sont **pas touchées** par une mise à jour.
 
