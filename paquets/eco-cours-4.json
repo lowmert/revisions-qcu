@@ -1,0 +1,448 @@
+{
+  "format": "qcu-deck-v1",
+  "matiere": "Économie contemporaine",
+  "cartes": [
+    {
+      "id": "eco-c4-001",
+      "cours": "Cours 4",
+      "question": "Quelle évolution l'Indice planète vivante enregistre-t-il dans le monde entre 1970 et 2020 ?",
+      "options": [
+        "Une baisse de 95 %",
+        "Une baisse de 73 %",
+        "Une baisse de 37 %",
+        "Une baisse de 50 %"
+      ],
+      "bonne": 1,
+      "explication": "L'indice passe de 100 en 1970 à 27 en 2020 au niveau mondial (-73 %). Piège classique : -95 % est le chiffre de l'Amérique latine.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-002",
+      "cours": "Cours 4",
+      "question": "Que mesure l'Indice planète vivante ?",
+      "options": [
+        "Le nombre total d'espèces animales et végétales connues",
+        "La surface des forêts primaires restant sur la planète",
+        "Le stock mondial de ressources naturelles renouvelables",
+        "L'abondance relative des populations d'espèces vertébrées"
+      ],
+      "bonne": 3,
+      "explication": "L'Indice planète vivante mesure le déclin de la biodiversité à partir de l'abondance relative des populations de vertébrés.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-003",
+      "cours": "Cours 4",
+      "question": "Laquelle de ces ressources est une ressource renouvelable qui peut pourtant s'épuiser ?",
+      "options": [
+        "Le pétrole",
+        "Les terres arables",
+        "Le gaz naturel",
+        "Le charbon"
+      ],
+      "bonne": 1,
+      "explication": "Les ressources renouvelables (forêts, terres arables) peuvent aussi s'épuiser si on les surexploite. Pétrole et gaz sont des ressources non renouvelables.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-004",
+      "cours": "Cours 4",
+      "question": "À partir de quand les émissions mondiales de CO2 connaissent-elles une véritable explosion ?",
+      "options": [
+        "À partir de 1990, avec l'essor industriel de la Chine",
+        "À partir de 1973, avec le premier choc pétrolier",
+        "À partir de 1950, en lien avec les Trente Glorieuses",
+        "À partir de 2000, avec la mondialisation des échanges"
+      ],
+      "bonne": 2,
+      "explication": "L'explosion date de 1950, portée d'abord par l'Europe et les États-Unis. Piège classique : la Chine et l'Asie ne s'y ajoutent qu'à partir de la fin des années 1990.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-005",
+      "cours": "Cours 4",
+      "question": "Victor étudie les émissions mondiales de CO2 dans les années 1960. Quelles régions en sont alors les principales émettrices ?",
+      "options": [
+        "La Chine et les pays asiatiques",
+        "L'Europe et les États-Unis",
+        "L'Amérique latine",
+        "L'Afrique et l'Asie du Sud"
+      ],
+      "bonne": 1,
+      "explication": "Les émissions explosent après 1950, surtout en Europe et aux États-Unis. Piège classique : la Chine et l'Asie ne s'y ajoutent qu'à partir de la fin des années 1990.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-006",
+      "cours": "Cours 4",
+      "question": "Combien de décès la pollution de l'air provoque-t-elle chaque année dans le monde ?",
+      "options": [
+        "Environ 900 000",
+        "Environ 9 millions",
+        "Environ 90 millions",
+        "Environ 3 millions"
+      ],
+      "bonne": 1,
+      "explication": "La pollution de l'air cause environ 9 millions de morts par an, en plus d'effets sur la santé mentale, la productivité et l'apprentissage.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-007",
+      "cours": "Cours 4",
+      "question": "Inès vit près d'un périphérique. La pollution de l'air réduit sa concentration et ses résultats scolaires. Par quel canal l'environnement affecte-t-il son bien-être ?",
+      "options": [
+        "Par la satisfaction directe de ses besoins vitaux",
+        "Par son rôle de ressource pour produire des biens",
+        "Par ses capacités d'apprentissage et de productivité",
+        "Par une hausse des décès prématurés"
+      ],
+      "bonne": 2,
+      "explication": "La pollution de l'air agit sur les capacités des individus : productivité et apprentissage scolaire. Les autres canaux existent mais ne décrivent pas cette situation.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-008",
+      "cours": "Cours 4",
+      "question": "Pour fabriquer ses meubles, l'entreprise de Rayan exploite le bois d'une forêt voisine. Quel rôle de l'environnement cette situation illustre-t-elle ?",
+      "options": [
+        "Une ressource naturelle servant à produire des biens",
+        "La satisfaction directe de besoins vitaux",
+        "Un facteur des capacités d'apprentissage",
+        "Un déterminant de la santé mentale"
+      ],
+      "bonne": 0,
+      "explication": "L'environnement sert aussi à produire des biens et services grâce aux ressources naturelles, en plus de satisfaire directement nos besoins (eau, air).",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-009",
+      "cours": "Cours 4",
+      "question": "Qu'est-ce qu'une externalité ?",
+      "options": [
+        "L'effet d'un agent sur autrui, compensé par un paiement sur le marché",
+        "L'effet d'un agent sur le bien-être d'autrui, sans contrepartie ni compensation",
+        "Le coût supporté par une firme pour respecter une norme publique",
+        "L'effet d'une variation de prix sur les choix des consommateurs"
+      ],
+      "bonne": 1,
+      "explication": "Une externalité n'est pas prise en compte par le marché : il n'y a ni contrepartie reçue ni compensation versée.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-010",
+      "cours": "Cours 4",
+      "question": "Une externalité est-elle forcément négative ?",
+      "options": [
+        "Oui, elle désigne toujours une nuisance",
+        "Non, mais seules les négatives posent problème",
+        "Non, elle peut être positive ou négative",
+        "Oui, sauf lorsqu'il s'agit d'un bien public"
+      ],
+      "bonne": 2,
+      "explication": "Une externalité peut être positive ou négative. Piège classique : l'externalité positive pose aussi problème, car elle conduit à un usage insuffisant.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-011",
+      "cours": "Cours 4",
+      "question": "L'usine de Hugo rejette des déchets dans une rivière. En aval, les pêcheurs voient leurs prises chuter sans être indemnisés. De quoi s'agit-il ?",
+      "options": [
+        "D'une externalité négative de production",
+        "D'une externalité positive de production",
+        "D'une externalité négative de consommation",
+        "D'un effet transmis par les prix du marché"
+      ],
+      "bonne": 0,
+      "explication": "L'activité de production de l'usine dégrade le bien-être des pêcheurs sans compensation : c'est une externalité négative de production.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-012",
+      "cours": "Cours 4",
+      "question": "Léa installe des ruches dans son jardin. Les vergers voisins sont mieux pollinisés sans rien lui payer. Qu'en déduire ?",
+      "options": [
+        "Externalité positive : l'activité risque d'être excessive",
+        "Externalité négative : l'activité risque d'être insuffisante",
+        "Échange marchand : le service est rémunéré par le prix",
+        "Externalité positive : l'activité risque d'être insuffisante"
+      ],
+      "bonne": 3,
+      "explication": "Le bénéfice privé de Léa est inférieur au bénéfice pour la société : elle n'est pas incitée à développer assez cette activité.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-013",
+      "cours": "Cours 4",
+      "question": "Maxime prend sa voiture pour 2 km en ne tenant compte que du prix de l'essence. Pourquoi ce type d'usage de la voiture est-il excessif ?",
+      "options": [
+        "Il surestime le coût social de son trajet",
+        "Il ignore le coût externe de sa pollution",
+        "Son bénéfice privé est inférieur au bénéfice social",
+        "Le prix de l'essence intègre déjà la pollution"
+      ],
+      "bonne": 1,
+      "explication": "Maxime ne compare son trajet qu'à son coût privé, inférieur au coût social : il sous-estime le coût de son action polluante, d'où un usage excessif.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-014",
+      "cours": "Cours 4",
+      "question": "L'usine de Baptiste dépense 100 € d'énergie pour produire. Sa pollution cause 40 € de dommages aux riverains. Quel est le coût social de cette production ?",
+      "options": [
+        "100 €",
+        "60 €",
+        "140 €",
+        "40 €"
+      ],
+      "bonne": 2,
+      "explication": "Coût social = coût privé + coût externe = 100 + 40 = 140 €. Piège classique : 100 € n'est que le coût privé, le seul que l'usine prend en compte.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-015",
+      "cours": "Cours 4",
+      "question": "Pourquoi une action source d'externalité négative est-elle pratiquée en excès ?",
+      "options": [
+        "Son coût privé est inférieur à son coût social",
+        "Son coût privé est supérieur à son coût social",
+        "Son bénéfice privé est inférieur à son bénéfice social",
+        "Son coût social est égal à son coût privé"
+      ],
+      "bonne": 0,
+      "explication": "L'agent ne paie pas le coût externe : son coût privé est sous-estimé, d'où un usage excessif. Piège classique : le bénéfice privé inférieur concerne les externalités positives.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-016",
+      "cours": "Cours 4",
+      "question": "Pourquoi les externalités justifient-elles l'action des pouvoirs publics ?",
+      "options": [
+        "Elles constituent des défaillances de marché",
+        "Elles résultent d'une concurrence trop faible",
+        "Elles proviennent de prix de marché trop élevés",
+        "Elles traduisent un excès d'intervention publique"
+      ],
+      "bonne": 0,
+      "explication": "Le marché ne prend pas en compte les externalités : c'est une défaillance de marché, ce qui justifie l'intervention de l'État.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-017",
+      "cours": "Cours 4",
+      "question": "Pourquoi les biens environnementaux sont-ils souvent sources d'externalités ?",
+      "options": [
+        "Leur prix de marché est trop élevé",
+        "Ils sont à la fois exclusifs et rivaux",
+        "Leurs droits de propriété sont mal définis",
+        "Ils sont produits par les pouvoirs publics"
+      ],
+      "bonne": 2,
+      "explication": "Biens communs et biens publics sont non exclusifs : leurs droits de propriété sont mal définis. Piège classique : ils ne sont justement pas exclusifs.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-018",
+      "cours": "Cours 4",
+      "question": "Quelles sont les caractéristiques d'un bien commun ?",
+      "options": [
+        "Non exclusif et rival",
+        "Non exclusif et non rival",
+        "Exclusif et rival",
+        "Exclusif et non rival"
+      ],
+      "bonne": 0,
+      "explication": "Un bien commun (ex. ressources halieutiques) est accessible à tous mais sa consommation par l'un réduit celle des autres. Non exclusif et non rival = bien public.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-019",
+      "cours": "Cours 4",
+      "question": "Tom et Malik pêchent librement dans la même zone. Chacun pêche le plus possible et le stock de poissons s'effondre. Quel concept illustre cette situation ?",
+      "options": [
+        "Le comportement de passager clandestin",
+        "L'hypothèse du havre de pollution",
+        "L'effet de composition",
+        "La tragédie des communs"
+      ],
+      "bonne": 3,
+      "explication": "Les poissons sont un bien commun (non exclusif, rival) : chacun surexploite la ressource, c'est la tragédie des communs de Hardin.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-020",
+      "cours": "Cours 4",
+      "question": "Comment classer le climat parmi les biens environnementaux ?",
+      "options": [
+        "Bien commun, car non exclusif et rival",
+        "Bien public, car non exclusif et rival",
+        "Bien public, car non exclusif et non rival",
+        "Bien commun, car non exclusif et non rival"
+      ],
+      "bonne": 2,
+      "explication": "Le climat, comme la qualité de l'air, est un bien public : nul ne peut en être exclu et son usage par l'un ne le réduit pas pour les autres.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-021",
+      "cours": "Cours 4",
+      "question": "Chloé refuse de financer des actions pour le climat, en se disant qu'elle profitera de toute façon des efforts des autres. Quel comportement adopte-t-elle ?",
+      "options": [
+        "Un comportement de passager clandestin",
+        "Une tragédie des communs",
+        "Un effet d'échelle",
+        "Un dumping environnemental"
+      ],
+      "bonne": 0,
+      "explication": "Le climat est un bien public : chacun peut en profiter sans payer, d'où la tentation de laisser les autres financer sa protection.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-022",
+      "cours": "Cours 4",
+      "question": "Quelle institution définit la croissance verte comme une croissance qui préserve les ressources et services environnementaux ?",
+      "options": [
+        "La Banque mondiale",
+        "L'Union européenne",
+        "Le FMI",
+        "L'OCDE"
+      ],
+      "bonne": 3,
+      "explication": "L'OCDE définit la croissance verte : promouvoir la croissance tout en veillant à ce que les actifs naturels continuent de fournir ressources et services environnementaux.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-023",
+      "cours": "Cours 4",
+      "question": "Dans quel cadre Grossman et Krueger (1991) étudient-ils l'impact de l'activité économique sur l'environnement ?",
+      "options": [
+        "L'ALENA, entre États-Unis, Canada et Mexique",
+        "Le marché européen de quotas de CO2 de 2005",
+        "Le marché unique de l'Union européenne",
+        "Les travaux de l'OCDE sur la croissance verte"
+      ],
+      "bonne": 0,
+      "explication": "Grossman et Krueger étudient l'accord de libre-échange nord-américain (ALENA) et en tirent trois mécanismes : échelle, composition, technique.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-024",
+      "cours": "Cours 4",
+      "question": "Quels sont les trois effets de la croissance sur l'environnement identifiés par Grossman et Krueger ?",
+      "options": [
+        "Effets d'échelle, de substitution et technique",
+        "Effets de revenu, de composition et technique",
+        "Effets d'échelle, de composition et de rebond",
+        "Effets d'échelle, de composition et technique"
+      ],
+      "bonne": 3,
+      "explication": "Échelle (quelle quantité ?), composition (quoi ?) et technique (comment ?) sont les trois mécanismes de Grossman et Krueger.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-025",
+      "cours": "Cours 4",
+      "question": "À quelle question l'effet d'échelle répond-il ?",
+      "options": [
+        "Que produit-on ?",
+        "Quelle quantité produit-on ?",
+        "Comment produit-on ?",
+        "Pour qui produit-on ?"
+      ],
+      "bonne": 1,
+      "explication": "L'effet d'échelle porte sur le volume de production. « Quoi ? » renvoie à l'effet de composition et « Comment ? » à l'effet technique.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-026",
+      "cours": "Cours 4",
+      "question": "La production du pays d'Arthur augmente de 10 %, sans changement de secteurs, de techniques ni de préférences. Quel est l'effet sur l'environnement ?",
+      "options": [
+        "Une amélioration, due à l'effet technique",
+        "Aucun changement, grâce à l'effet de composition",
+        "Une amélioration, due à la prise de conscience",
+        "Une dégradation, due à l'effet d'échelle"
+      ],
+      "bonne": 3,
+      "explication": "Toutes choses égales par ailleurs, produire plus accroît les besoins en facteurs, les émissions, les déchets et les prélèvements : c'est l'effet d'échelle.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    }
+  ]
+}
