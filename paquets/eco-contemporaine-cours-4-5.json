@@ -1,0 +1,1961 @@
+{
+  "format": "qcu-deck-v1",
+  "matiere": "Économie contemporaine",
+  "cartes": [
+    {
+      "id": "eco-c4-001",
+      "cours": "Cours 4",
+      "question": "Quelle évolution l'Indice planète vivante enregistre-t-il dans le monde entre 1970 et 2020 ?",
+      "options": [
+        "Une baisse de 95 %",
+        "Une baisse de 73 %",
+        "Une baisse de 37 %",
+        "Une baisse de 50 %"
+      ],
+      "bonne": 1,
+      "explication": "L'indice passe de 100 en 1970 à 27 en 2020 au niveau mondial (-73 %). Piège classique : -95 % est le chiffre de l'Amérique latine.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-002",
+      "cours": "Cours 4",
+      "question": "Que mesure l'Indice planète vivante ?",
+      "options": [
+        "Le nombre total d'espèces animales et végétales connues",
+        "La surface des forêts primaires restant sur la planète",
+        "Le stock mondial de ressources naturelles renouvelables",
+        "L'abondance relative des populations d'espèces vertébrées"
+      ],
+      "bonne": 3,
+      "explication": "L'Indice planète vivante mesure le déclin de la biodiversité à partir de l'abondance relative des populations de vertébrés.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-003",
+      "cours": "Cours 4",
+      "question": "Laquelle de ces ressources est une ressource renouvelable qui peut pourtant s'épuiser ?",
+      "options": [
+        "Le pétrole",
+        "Les terres arables",
+        "Le gaz naturel",
+        "Le charbon"
+      ],
+      "bonne": 1,
+      "explication": "Les ressources renouvelables (forêts, terres arables) peuvent aussi s'épuiser si on les surexploite. Pétrole et gaz sont des ressources non renouvelables.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-004",
+      "cours": "Cours 4",
+      "question": "À partir de quand les émissions mondiales de CO2 connaissent-elles une véritable explosion ?",
+      "options": [
+        "À partir de 1990, avec l'essor industriel de la Chine",
+        "À partir de 1973, avec le premier choc pétrolier",
+        "À partir de 1950, en lien avec les Trente Glorieuses",
+        "À partir de 2000, avec la mondialisation des échanges"
+      ],
+      "bonne": 2,
+      "explication": "L'explosion date de 1950, portée d'abord par l'Europe et les États-Unis. Piège classique : la Chine et l'Asie ne s'y ajoutent qu'à partir de la fin des années 1990.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-005",
+      "cours": "Cours 4",
+      "question": "Victor étudie les émissions mondiales de CO2 dans les années 1960. Quelles régions en sont alors les principales émettrices ?",
+      "options": [
+        "La Chine et les pays asiatiques",
+        "L'Europe et les États-Unis",
+        "L'Amérique latine",
+        "L'Afrique et l'Asie du Sud"
+      ],
+      "bonne": 1,
+      "explication": "Les émissions explosent après 1950, surtout en Europe et aux États-Unis. Piège classique : la Chine et l'Asie ne s'y ajoutent qu'à partir de la fin des années 1990.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-006",
+      "cours": "Cours 4",
+      "question": "Combien de décès la pollution de l'air provoque-t-elle chaque année dans le monde ?",
+      "options": [
+        "Environ 900 000",
+        "Environ 9 millions",
+        "Environ 90 millions",
+        "Environ 3 millions"
+      ],
+      "bonne": 1,
+      "explication": "La pollution de l'air cause environ 9 millions de décès par an (maladies cardio-vasculaires, cancers…), en plus d'effets sur la santé mentale, la productivité et l'apprentissage.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-007",
+      "cours": "Cours 4",
+      "question": "Inès vit près d'un périphérique. La pollution de l'air réduit sa concentration et ses résultats scolaires. Par quel canal l'environnement affecte-t-il son bien-être ?",
+      "options": [
+        "Par la satisfaction directe de ses besoins vitaux",
+        "Par son rôle de ressource pour produire des biens",
+        "Par ses capacités d'apprentissage et de productivité",
+        "Par une hausse des décès prématurés"
+      ],
+      "bonne": 2,
+      "explication": "La pollution de l'air agit sur les capacités des individus : productivité et apprentissage scolaire. Les autres canaux existent mais ne décrivent pas cette situation.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-008",
+      "cours": "Cours 4",
+      "question": "Pour fabriquer ses meubles, l'entreprise de Rayan exploite le bois d'une forêt voisine. Quel rôle de l'environnement cette situation illustre-t-elle ?",
+      "options": [
+        "Une ressource naturelle servant à produire des biens",
+        "La satisfaction directe de besoins vitaux",
+        "Un facteur des capacités d'apprentissage",
+        "Un déterminant de la santé mentale"
+      ],
+      "bonne": 0,
+      "explication": "L'environnement sert aussi à produire des biens et services grâce aux ressources naturelles, en plus de satisfaire directement nos besoins (eau, air).",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-009",
+      "cours": "Cours 4",
+      "question": "Qu'est-ce qu'une externalité ?",
+      "options": [
+        "L'effet d'un agent sur autrui, compensé par un paiement sur le marché",
+        "L'effet d'un agent sur le bien-être d'autrui, sans contrepartie ni compensation",
+        "Le coût supporté par une firme pour respecter une norme publique",
+        "L'effet d'une variation de prix sur les choix des consommateurs"
+      ],
+      "bonne": 1,
+      "explication": "Une externalité n'est pas prise en compte par le marché : il n'y a ni contrepartie reçue ni compensation versée.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-010",
+      "cours": "Cours 4",
+      "question": "Une externalité est-elle forcément négative ?",
+      "options": [
+        "Oui, elle désigne toujours une nuisance",
+        "Non, mais seules les négatives posent problème",
+        "Non, elle peut être positive ou négative",
+        "Oui, sauf lorsqu'il s'agit d'un bien public"
+      ],
+      "bonne": 2,
+      "explication": "Une externalité peut être positive ou négative. Piège classique : l'externalité positive pose aussi problème, car elle conduit à un usage insuffisant.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-011",
+      "cours": "Cours 4",
+      "question": "L'usine de Hugo rejette des déchets dans une rivière. En aval, les pêcheurs voient leurs prises chuter sans être indemnisés. De quoi s'agit-il ?",
+      "options": [
+        "D'une externalité négative de production",
+        "D'une externalité positive de production",
+        "D'une externalité négative de consommation",
+        "D'un effet transmis par les prix du marché"
+      ],
+      "bonne": 0,
+      "explication": "L'activité de production de l'usine dégrade le bien-être des pêcheurs sans compensation : c'est une externalité négative de production.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-012",
+      "cours": "Cours 4",
+      "question": "Léa installe des ruches dans son jardin. Les vergers voisins sont mieux pollinisés sans rien lui payer. Qu'en déduire ?",
+      "options": [
+        "Externalité positive : l'activité risque d'être excessive",
+        "Externalité négative : l'activité risque d'être insuffisante",
+        "Échange marchand : le service est rémunéré par le prix",
+        "Externalité positive : l'activité risque d'être insuffisante"
+      ],
+      "bonne": 3,
+      "explication": "Le bénéfice privé de Léa est inférieur au bénéfice pour la société : elle n'est pas incitée à développer assez cette activité.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-013",
+      "cours": "Cours 4",
+      "question": "Maxime prend sa voiture pour 2 km en ne tenant compte que du prix de l'essence. Pourquoi ce type d'usage de la voiture est-il excessif ?",
+      "options": [
+        "Il surestime le coût social de son trajet",
+        "Il ignore le coût externe de sa pollution",
+        "Son bénéfice privé est inférieur au bénéfice social",
+        "Le prix de l'essence intègre déjà la pollution"
+      ],
+      "bonne": 1,
+      "explication": "Maxime ne compare son trajet qu'à son coût privé, inférieur au coût social : il sous-estime le coût de son action polluante, d'où un usage excessif.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-014",
+      "cours": "Cours 4",
+      "question": "L'usine de Baptiste dépense 100 € d'énergie pour produire. Sa pollution cause 40 € de dommages aux riverains. Quel est le coût social de cette production ?",
+      "options": [
+        "100 €",
+        "60 €",
+        "140 €",
+        "40 €"
+      ],
+      "bonne": 2,
+      "explication": "Coût social = coût privé + coût externe = 100 + 40 = 140 €. Piège classique : 100 € n'est que le coût privé, le seul que l'usine prend en compte.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-015",
+      "cours": "Cours 4",
+      "question": "Pourquoi une action source d'externalité négative est-elle pratiquée en excès ?",
+      "options": [
+        "Son coût privé est inférieur à son coût social",
+        "Son coût privé est supérieur à son coût social",
+        "Son bénéfice privé est inférieur à son bénéfice social",
+        "Son coût social est égal à son coût privé"
+      ],
+      "bonne": 0,
+      "explication": "L'agent ne paie pas le coût externe : son coût privé est sous-estimé, d'où un usage excessif. Piège classique : le bénéfice privé inférieur concerne les externalités positives.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-016",
+      "cours": "Cours 4",
+      "question": "Pourquoi les externalités justifient-elles l'action des pouvoirs publics ?",
+      "options": [
+        "Elles constituent des défaillances de marché",
+        "Elles résultent d'une concurrence trop faible",
+        "Elles proviennent de prix de marché trop élevés",
+        "Elles traduisent un excès d'intervention publique"
+      ],
+      "bonne": 0,
+      "explication": "Le marché ne prend pas en compte les externalités : c'est une défaillance de marché, ce qui justifie l'intervention de l'État.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-017",
+      "cours": "Cours 4",
+      "question": "Pourquoi les biens environnementaux sont-ils souvent sources d'externalités ?",
+      "options": [
+        "Leur prix de marché est trop élevé",
+        "Ils sont à la fois exclusifs et rivaux",
+        "Leurs droits de propriété sont mal définis",
+        "Ils sont produits par les pouvoirs publics"
+      ],
+      "bonne": 2,
+      "explication": "Biens communs et biens publics sont non exclusifs : leurs droits de propriété sont mal définis. Piège classique : ils ne sont justement pas exclusifs.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-018",
+      "cours": "Cours 4",
+      "question": "Quelles sont les caractéristiques d'un bien commun ?",
+      "options": [
+        "Non exclusif et rival",
+        "Non exclusif et non rival",
+        "Exclusif et rival",
+        "Exclusif et non rival"
+      ],
+      "bonne": 0,
+      "explication": "Un bien commun (ex. ressources halieutiques) est accessible à tous mais sa consommation par l'un réduit celle des autres. Non exclusif et non rival = bien public.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-019",
+      "cours": "Cours 4",
+      "question": "Tom et Malik pêchent librement dans la même zone. Chacun pêche le plus possible et le stock de poissons s'effondre. Quel concept illustre cette situation ?",
+      "options": [
+        "Le comportement de passager clandestin",
+        "L'hypothèse du havre de pollution",
+        "L'effet de composition",
+        "La tragédie des communs"
+      ],
+      "bonne": 3,
+      "explication": "Les poissons sont un bien commun (non exclusif, rival) : chacun surexploite la ressource, c'est la tragédie des communs de Hardin.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-020",
+      "cours": "Cours 4",
+      "question": "Comment classer le climat parmi les biens environnementaux ?",
+      "options": [
+        "Bien commun, car non exclusif et rival",
+        "Bien public, car non exclusif et rival",
+        "Bien public, car non exclusif et non rival",
+        "Bien commun, car non exclusif et non rival"
+      ],
+      "bonne": 2,
+      "explication": "Le climat, comme la qualité de l'air, est un bien public : nul ne peut en être exclu et son usage par l'un ne le réduit pas pour les autres.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-021",
+      "cours": "Cours 4",
+      "question": "Chloé refuse de financer des actions pour le climat, en se disant qu'elle profitera de toute façon des efforts des autres. Quel comportement adopte-t-elle ?",
+      "options": [
+        "Un comportement de passager clandestin",
+        "Une tragédie des communs",
+        "Un effet d'échelle",
+        "Un dumping environnemental"
+      ],
+      "bonne": 0,
+      "explication": "Le climat est un bien public : chacun peut en profiter sans payer, d'où la tentation de laisser les autres financer sa protection.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-022",
+      "cours": "Cours 4",
+      "question": "Quelle institution définit la croissance verte comme une croissance qui préserve les ressources et services environnementaux ?",
+      "options": [
+        "La Banque mondiale",
+        "L'Union européenne",
+        "Le FMI",
+        "L'OCDE"
+      ],
+      "bonne": 3,
+      "explication": "L'OCDE définit la croissance verte : promouvoir la croissance tout en veillant à ce que les actifs naturels continuent de fournir ressources et services environnementaux.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-023",
+      "cours": "Cours 4",
+      "question": "Dans quel cadre Grossman et Krueger (1991) étudient-ils l'impact de l'activité économique sur l'environnement ?",
+      "options": [
+        "L'ALENA, entre États-Unis, Canada et Mexique",
+        "Le marché européen de quotas de CO2 de 2005",
+        "Le marché unique de l'Union européenne",
+        "Les travaux de l'OCDE sur la croissance verte"
+      ],
+      "bonne": 0,
+      "explication": "Grossman et Krueger étudient l'accord de libre-échange nord-américain (ALENA) et en tirent trois mécanismes : échelle, composition, technique.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-024",
+      "cours": "Cours 4",
+      "question": "Quels sont les trois effets de la croissance sur l'environnement identifiés par Grossman et Krueger ?",
+      "options": [
+        "Effets d'échelle, de substitution et technique",
+        "Effets de revenu, de composition et technique",
+        "Effets d'échelle, de composition et de rebond",
+        "Effets d'échelle, de composition et technique"
+      ],
+      "bonne": 3,
+      "explication": "Échelle (quelle quantité ?), composition (quoi ?) et technique (comment ?) sont les trois mécanismes de Grossman et Krueger.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-025",
+      "cours": "Cours 4",
+      "question": "À quelle question l'effet d'échelle répond-il ?",
+      "options": [
+        "Que produit-on ?",
+        "Quelle quantité produit-on ?",
+        "Comment produit-on ?",
+        "Pour qui produit-on ?"
+      ],
+      "bonne": 1,
+      "explication": "L'effet d'échelle porte sur le volume de production. « Quoi ? » renvoie à l'effet de composition et « Comment ? » à l'effet technique.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-026",
+      "cours": "Cours 4",
+      "question": "La production du pays d'Arthur augmente de 10 %, sans changement de secteurs, de techniques ni de préférences. Quel est l'effet sur l'environnement ?",
+      "options": [
+        "Une amélioration, due à l'effet technique",
+        "Aucun changement, grâce à l'effet de composition",
+        "Une amélioration, due à la prise de conscience",
+        "Une dégradation, due à l'effet d'échelle"
+      ],
+      "bonne": 3,
+      "explication": "Toutes choses égales par ailleurs, produire plus accroît les besoins en facteurs, les émissions, les déchets et les prélèvements : c'est l'effet d'échelle.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-027",
+      "cours": "Cours 4",
+      "question": "Comment définit-on l'environnement ?",
+      "options": [
+        "L'ensemble des éléments de la nature qui nous entourent",
+        "L'ensemble des ressources naturelles exploitées par l'homme",
+        "L'ensemble des biens publics fournis par la nature",
+        "L'ensemble des écosystèmes non modifiés par l'homme"
+      ],
+      "bonne": 0,
+      "explication": "L'environnement désigne l'ensemble des éléments de la nature qui nous entourent, qu'ils soient exploités ou non par l'homme.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-028",
+      "cours": "Cours 4",
+      "question": "La région d'Hélène subit une sécheresse record, puis de graves inondations. À quelle dégradation environnementale ces événements extrêmes sont-ils rattachés ?",
+      "options": [
+        "La perte de biodiversité",
+        "La pollution des sols",
+        "L'épuisement des ressources",
+        "Le réchauffement climatique"
+      ],
+      "bonne": 3,
+      "explication": "Les événements climatiques extrêmes (sécheresses, inondations) sont associés au réchauffement climatique.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-029",
+      "cours": "Cours 4",
+      "question": "Quel site est conseillé pour construire des graphiques sur les émissions de CO2 ?",
+      "options": [
+        "Le site de l'INSEE",
+        "Le site de l'OCDE",
+        "Le site de la Banque mondiale",
+        "OurWorldinData.org"
+      ],
+      "bonne": 3,
+      "explication": "OurWorldinData.org est la source indiquée pour produire des graphiques sur l'évolution des émissions de CO2.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-030",
+      "cours": "Cours 4",
+      "question": "Jade sait que l'Indice planète vivante mondial valait 100 en 1970. Quelle valeur doit-elle trouver pour 2020 ?",
+      "options": [
+        "27",
+        "73",
+        "5",
+        "127"
+      ],
+      "bonne": 0,
+      "explication": "Une baisse de 73 % fait passer l'indice de 100 à 27. Piège classique : 73 est le pourcentage de baisse, et 5 correspondrait à la baisse de 95 % de l'Amérique latine.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-031",
+      "cours": "Cours 4",
+      "question": "À quoi correspond une baisse de 95 % de l'Indice planète vivante entre 1970 et 2020 ?",
+      "options": [
+        "Au recul observé dans le monde entier",
+        "Au recul observé en Europe",
+        "Au recul observé en Amérique latine",
+        "Au recul observé en Asie"
+      ],
+      "bonne": 2,
+      "explication": "La baisse est de 95 % en Amérique latine, contre 73 % au niveau mondial. Piège classique : confondre les deux chiffres.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-032",
+      "cours": "Cours 4",
+      "question": "Parmi ces effets de la pollution de l'air, lequel touche la santé mentale ?",
+      "options": [
+        "Une baisse de la productivité",
+        "Une hausse des dépressions",
+        "Une baisse des résultats scolaires",
+        "Une hausse des décès prématurés"
+      ],
+      "bonne": 1,
+      "explication": "La dépression relève de la santé mentale. Productivité et apprentissage relèvent des capacités, et les 9 millions de morts par an de la santé physique.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-033",
+      "cours": "Cours 4",
+      "question": "Pendant une canicule, Bastien manque d'eau potable et respire un air très chargé. Quel rôle de l'environnement est ici menacé ?",
+      "options": [
+        "Fournir des ressources pour produire",
+        "Soutenir nos capacités d'apprentissage",
+        "Subvenir directement à nos besoins vitaux",
+        "Préserver notre santé mentale"
+      ],
+      "bonne": 2,
+      "explication": "L'eau et l'air sont les exemples types de l'environnement qui contribue directement à subvenir à nos besoins.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-034",
+      "cours": "Cours 4",
+      "question": "Quel auteur a formulé la « tragédie des communs » ?",
+      "options": [
+        "Kuznets",
+        "Pigou",
+        "Grossman",
+        "Hardin"
+      ],
+      "bonne": 3,
+      "explication": "La tragédie des communs, due à Hardin, décrit la surexploitation des biens communs, non exclusifs et rivaux.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-035",
+      "cours": "Cours 4",
+      "question": "Pour illustrer un bien commun dans sa copie, Kylian doit choisir un exemple. Lequel convient ?",
+      "options": [
+        "La qualité de l'air",
+        "Le climat",
+        "Un quota d'émission de CO2",
+        "Les ressources halieutiques"
+      ],
+      "bonne": 3,
+      "explication": "Les ressources halieutiques sont non exclusives et rivales : c'est un bien commun. Qualité de l'air et climat sont des biens publics, un quota est exclusif.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-036",
+      "cours": "Cours 4",
+      "question": "Quel type d'externalités les biens communs et les biens publics génèrent-ils ?",
+      "options": [
+        "Communs : positives ; publics : négatives seulement",
+        "Communs et publics : négatives seulement",
+        "Communs : négatives ; publics : positives ou négatives",
+        "Communs : positives ou négatives ; publics : positives"
+      ],
+      "bonne": 2,
+      "explication": "Les biens communs sont source d'externalités négatives (surexploitation). Les biens publics peuvent être source d'externalités positives ou négatives.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-037",
+      "cours": "Cours 4",
+      "question": "Que tendent à sous-estimer les agents dans leurs décisions liées à l'environnement ?",
+      "options": [
+        "Le bénéfice de leurs pollutions et le coût de leurs actions vertes",
+        "Le coût de leurs pollutions et le bénéfice de leurs actions vertes",
+        "Le coût de leurs pollutions et le coût de leurs actions vertes",
+        "Le bénéfice de leurs pollutions et le bénéfice de leurs actions vertes"
+      ],
+      "bonne": 1,
+      "explication": "Les agents sous-estiment le coût de leurs actions polluantes (usage excessif) et le bénéfice de leurs actions pro-environnementales (usage insuffisant).",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-038",
+      "cours": "Cours 4",
+      "question": "En quelle année Grossman et Krueger demandent-ils si la croissance nuit encore à l'environnement ou permettra de résoudre les problèmes écologiques ?",
+      "options": [
+        "1991",
+        "1955",
+        "1995",
+        "2005"
+      ],
+      "bonne": 2,
+      "explication": "Cette question date de 1995. Piège classique : 1991 est l'année de leur étude sur l'ALENA et de la courbe de Kuznets environnementale, 1955 celle de Kuznets.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-039",
+      "cours": "Cours 4",
+      "question": "Par quels canaux la croissance économique affecte-t-elle nécessairement l'environnement ?",
+      "options": [
+        "Le volume, les prix et la façon de produire",
+        "Le volume, la nature et la façon de produire",
+        "Les prix, les salaires et la nature des produits",
+        "Le volume, la nature et le lieu de consommation"
+      ],
+      "bonne": 1,
+      "explication": "La croissance modifie le volume (effet d'échelle), la nature (effet de composition) et la façon de produire (effet technique).",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-040",
+      "cours": "Cours 4",
+      "question": "Quelles conséquences l'effet d'échelle entraîne-t-il ?",
+      "options": [
+        "Plus de déchets et de prélèvements de ressources",
+        "Moins de besoins en facteurs de production",
+        "Moins d'émissions par unité produite",
+        "Une spécialisation dans les services"
+      ],
+      "bonne": 0,
+      "explication": "Produire plus accroît les besoins en facteurs, les émissions (selon le type de biens), les déchets et les prélèvements de ressources naturelles.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-041",
+      "cours": "Cours 4",
+      "question": "À quelle condition l'effet d'échelle dégrade-t-il l'environnement ?",
+      "options": [
+        "Si la nature de l'activité économique ne change pas",
+        "Si le pays se spécialise dans les services",
+        "Si les techniques deviennent plus propres",
+        "Si la population prend conscience du problème"
+      ],
+      "bonne": 0,
+      "explication": "L'effet d'échelle dégrade l'environnement toutes choses égales par ailleurs, c'est-à-dire sans changement de la nature de l'activité économique.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-042",
+      "cours": "Cours 4",
+      "question": "Dans un exposé, Selma cite le chiffre de 9 millions de morts par an. À quelle dégradation environnementale se rapporte-t-il ?",
+      "options": [
+        "La pollution des eaux",
+        "Le réchauffement climatique",
+        "La pollution de l'air",
+        "La perte de biodiversité"
+      ],
+      "bonne": 2,
+      "explication": "La pollution de l'air cause environ 9 millions de décès chaque année dans le monde.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-043",
+      "cours": "Cours 4",
+      "question": "Les ruches de Paul lui rapportent 200 € par an, et la pollinisation apporte 80 € aux vergers voisins. Quel est le bénéfice pour la société ?",
+      "options": [
+        "200 €",
+        "120 €",
+        "80 €",
+        "280 €"
+      ],
+      "bonne": 3,
+      "explication": "Le bénéfice social ajoute au bénéfice privé (200 €) le bénéfice externe (80 €). Comme Paul n'en voit que 200 €, l'activité est insuffisante.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-044",
+      "cours": "Cours 4",
+      "question": "Depuis quand la Chine et les pays asiatiques figurent-ils parmi les principaux émetteurs de CO2 ?",
+      "options": [
+        "Depuis les années 1950",
+        "Depuis la fin des années 1990",
+        "Depuis le premier choc pétrolier",
+        "Depuis la crise de 2008"
+      ],
+      "bonne": 1,
+      "explication": "Depuis 1950, les émissions sont surtout le fait de l'Europe et des États-Unis. La Chine et les pays asiatiques s'y ajoutent à partir de la fin des années 1990.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-045",
+      "cours": "Cours 4",
+      "question": "Quel organisme publie l'Indice planète vivante (Living Planet Index) ?",
+      "options": [
+        "Le GIEC",
+        "La Banque mondiale",
+        "Le WWF",
+        "L'OCDE"
+      ],
+      "bonne": 2,
+      "explication": "L'Indice planète vivante est publié par le WWF : il suit l'abondance des populations de vertébrés sauvages. Le GIEC (IPCC) travaille, lui, sur le climat.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-046",
+      "cours": "Cours 4",
+      "question": "Lequel de ces exemples correspond à une externalité positive ?",
+      "options": [
+        "La pollution de l'eau par une usine",
+        "La pollution de l'air par le trafic routier",
+        "La surpêche dans une zone partagée",
+        "Un investissement en recherche et développement"
+      ],
+      "bonne": 3,
+      "explication": "Les investissements en R&D et les infrastructures sont des exemples types d'externalités positives. Les pollutions de l'air et de l'eau sont des externalités négatives.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-047",
+      "cours": "Cours 4",
+      "question": "La commune de Rose construit une nouvelle route qui profite aussi aux entreprises voisines, sans qu'elles paient. De quoi s'agit-il ?",
+      "options": [
+        "D'une externalité négative liée à une infrastructure",
+        "D'un bien commun surexploité par les entreprises",
+        "D'une externalité positive liée à une infrastructure",
+        "D'un échange marchand rémunéré par un prix"
+      ],
+      "bonne": 2,
+      "explication": "Les infrastructures profitent à des tiers qui ne paient pas : c'est une externalité positive, comme les investissements en R&D.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-048",
+      "cours": "Cours 4",
+      "question": "Quel autre nom donne-t-on aux externalités ?",
+      "options": [
+        "Les effets externes",
+        "Les effets d'échelle",
+        "Les effets de composition",
+        "Les coûts privés"
+      ],
+      "bonne": 0,
+      "explication": "Les externalités sont aussi appelées effets externes. Les effets d'échelle et de composition sont des effets de la croissance sur l'environnement.",
+      "tags": [
+        "Cours 4",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c4-049",
+      "cours": "Cours 4",
+      "question": "En quelle année Hardin formule-t-il la « tragédie des communs » ?",
+      "options": [
+        "1946",
+        "1968",
+        "1955",
+        "1991"
+      ],
+      "bonne": 1,
+      "explication": "Hardin, 1968. Piège classique : 1946 est la date de Pigou, 1955 celle de la courbe de Kuznets et 1991 celle de Grossman et Krueger.",
+      "tags": [
+        "Cours 4",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c4-050",
+      "cours": "Cours 4",
+      "question": "Plusieurs villages puisent librement dans la même nappe d'eau souterraine, qui s'épuise. Comment qualifier cette ressource ?",
+      "options": [
+        "Un bien commun",
+        "Un bien public",
+        "Un bien privé",
+        "Un bien exclusif et non rival"
+      ],
+      "bonne": 0,
+      "explication": "Les ressources hydriques, comme les ressources halieutiques ou forestières, sont non exclusives et rivales : ce sont des biens communs.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c4-051",
+      "cours": "Cours 4",
+      "question": "Ethan chauffe sa maison au fioul et la fumée incommode ses voisins, sans compensation. De quel type d'externalité s'agit-il ?",
+      "options": [
+        "Une externalité négative de production",
+        "Une externalité négative de consommation",
+        "Une externalité positive de consommation",
+        "Un coût privé entièrement supporté par Ethan"
+      ],
+      "bonne": 1,
+      "explication": "Une externalité peut venir de la consommation comme de la production. Ici, l'usage domestique du fioul nuit aux voisins sans compensation.",
+      "tags": [
+        "Cours 4",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-001",
+      "cours": "Cours 5",
+      "question": "Quel est l'effet de composition de la croissance sur l'environnement ?",
+      "options": [
+        "Ambigu, selon les secteurs de spécialisation",
+        "Toujours négatif, car la production augmente",
+        "Toujours positif, grâce aux technologies propres",
+        "Nul, car il ne porte que sur les quantités"
+      ],
+      "bonne": 0,
+      "explication": "Se spécialiser dans des secteurs polluants accroît les émissions, dans les services elles baissent. Piège classique : l'effet toujours négatif est l'effet d'échelle.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-002",
+      "cours": "Cours 5",
+      "question": "Avec l'ouverture commerciale, le pays de Sofia se spécialise dans la chimie et les métaux. Quel est l'effet de composition attendu ?",
+      "options": [
+        "Une baisse des émissions, grâce à la spécialisation",
+        "Une hausse des émissions, par le seul effet d'échelle",
+        "Une hausse des émissions, ces secteurs étant très polluants",
+        "Aucun effet, la composition ne concerne que les services"
+      ],
+      "bonne": 2,
+      "explication": "L'effet de composition dépend de la nature des activités : une spécialisation dans des secteurs intensifs en pollution fait augmenter les émissions.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-003",
+      "cours": "Cours 5",
+      "question": "L'entreprise de Yanis adopte un procédé qui divise par deux l'énergie utilisée par unité produite. Quel effet de la croissance cela illustre-t-il ?",
+      "options": [
+        "L'effet d'échelle",
+        "L'effet de composition",
+        "L'effet technique",
+        "L'effet de prise de conscience"
+      ],
+      "bonne": 2,
+      "explication": "L'effet technique porte sur la façon de produire : le progrès technique améliore l'efficacité environnementale. Il est positif pour l'environnement.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-004",
+      "cours": "Cours 5",
+      "question": "Que permet l'efficacité environnementale ?",
+      "options": [
+        "Réduire la production totale pour limiter les émissions",
+        "Réduire les besoins en ressources par unité produite",
+        "Déplacer les industries polluantes vers d'autres pays",
+        "Spécialiser l'économie dans les services peu polluants"
+      ],
+      "bonne": 1,
+      "explication": "L'efficacité environnementale relève de l'effet technique : on produit autant avec moins de ressources par unité.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-005",
+      "cours": "Cours 5",
+      "question": "Quelle est la place de la prise de conscience environnementale dans l'analyse de Grossman et Krueger ?",
+      "options": [
+        "Un effet complémentaire, hors de l'analyse de base",
+        "Une composante de l'effet technique",
+        "Une composante de l'effet de composition",
+        "Un quatrième effet de l'analyse de base"
+      ],
+      "bonne": 0,
+      "explication": "La prise de conscience complète les trois effets sans en faire partie : la hausse du niveau de vie accroît la demande de protection de l'environnement.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-006",
+      "cours": "Cours 5",
+      "question": "Comment la hausse du niveau de vie favorise-t-elle la protection de l'environnement ?",
+      "options": [
+        "Elle réduit les émissions par unité produite",
+        "Elle fait mieux accepter le coût des politiques vertes",
+        "Elle oriente l'économie vers l'industrie lourde",
+        "Elle diminue la demande de réglementations"
+      ],
+      "bonne": 1,
+      "explication": "Plus riches, les populations acceptent plus facilement les coûts d'une politique environnementale : la demande de protection augmente avec la croissance.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-007",
+      "cours": "Cours 5",
+      "question": "Quelle forme prend la courbe de Kuznets environnementale ?",
+      "options": [
+        "Un U entre pollution et revenu par habitant",
+        "Un U inversé entre inégalités et revenu par habitant",
+        "Une droite croissante entre pollution et revenu",
+        "Un U inversé entre pollution et revenu par habitant"
+      ],
+      "bonne": 3,
+      "explication": "La pollution augmenterait aux premiers stades du développement puis diminuerait : la courbe est en U inversé (concave).",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-008",
+      "cours": "Cours 5",
+      "question": "Sur quelle relation porte la courbe de Kuznets d'origine (1955) ?",
+      "options": [
+        "La pollution et le revenu par habitant",
+        "Les inégalités et le revenu par habitant",
+        "La croissance et les émissions de CO2",
+        "Les inégalités et la dégradation de l'environnement"
+      ],
+      "bonne": 1,
+      "explication": "Kuznets (1955) étudie les inégalités. Piège classique : la relation pollution-revenu est la version environnementale de Grossman et Krueger (1991).",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-009",
+      "cours": "Cours 5",
+      "question": "Le pays de Lucas commence à s'industrialiser. Selon la courbe de Kuznets environnementale, que devient sa pollution ?",
+      "options": [
+        "Elle augmente, sous l'effet d'échelle et de composition",
+        "Elle diminue, sous l'effet technique",
+        "Elle augmente, sous l'effet technique",
+        "Elle diminue, grâce à la prise de conscience"
+      ],
+      "bonne": 0,
+      "explication": "Aux premiers stades, la hausse de la production et l'orientation vers l'industrie polluante dominent. L'effet technique et la prise de conscience jouent plus tard.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-010",
+      "cours": "Cours 5",
+      "question": "Dans le pays de Manon, le revenu augmente : la pollution de l'air en ville baisse, mais les émissions de CO2 continuent de croître. Quel résultat empirique cela illustre-t-il ?",
+      "options": [
+        "Une courbe vérifiée pour tous les polluants",
+        "Une courbe vérifiée pour les polluants locaux seulement",
+        "Une courbe vérifiée pour les polluants globaux seulement",
+        "Une absence de courbe pour tous les polluants"
+      ],
+      "bonne": 1,
+      "explication": "Les études trouvent la courbe de Kuznets environnementale pour certains polluants locaux (air urbain), mais pas pour les polluants globaux comme le CO2.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-011",
+      "cours": "Cours 5",
+      "question": "Selon les études empiriques, à quel revenu par habitant se situerait le point d'inflexion de la courbe de Kuznets environnementale ?",
+      "options": [
+        "Environ 5 000 $",
+        "Environ 1 900 $",
+        "Environ 19 000 $",
+        "Environ 50 000 $"
+      ],
+      "bonne": 2,
+      "explication": "Le point d'inflexion serait bien plus élevé que prévu (19 000 $ contre 5 000 $) : la pollution continuerait d'augmenter dans la plupart des pays.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-012",
+      "cours": "Cours 5",
+      "question": "Quelle conclusion tirer des limites de la courbe de Kuznets environnementale ?",
+      "options": [
+        "La croissance suffira à réduire toutes les pollutions",
+        "Il faut attendre le point d'inflexion pour agir",
+        "Les dommages passés seront réparés par la croissance",
+        "Il faut des politiques environnementales contraignantes"
+      ],
+      "bonne": 3,
+      "explication": "La croissance ne règle pas seule le problème et certains dommages passés sont irréversibles : il faut modifier les comportements par des politiques contraignantes.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-013",
+      "cours": "Cours 5",
+      "question": "Que regroupent les instruments économiques des politiques environnementales ?",
+      "options": [
+        "Des taxes, subventions ou quotas qui créent des incitations",
+        "Des normes et interdictions imposées aux pollueurs",
+        "Des aides publiques réservées aux ménages pauvres",
+        "Des accords de libre-échange entre plusieurs pays"
+      ],
+      "bonne": 0,
+      "explication": "Les instruments économiques orientent les choix par des incitations. Piège classique : normes et interdictions sont des mesures réglementaires.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-014",
+      "cours": "Cours 5",
+      "question": "Pour réduire la pollution, le gouvernement de Karim impose aux usines un plafond d'émissions à ne pas dépasser. De quel type d'outil s'agit-il ?",
+      "options": [
+        "Un instrument économique",
+        "Une mesure réglementaire",
+        "Une taxe pigouvienne",
+        "Un marché de quotas d'émission"
+      ],
+      "bonne": 1,
+      "explication": "Normes et interdictions sont des mesures réglementaires. Les instruments économiques (taxes, subventions, quotas) agissent par les incitations et les prix.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-015",
+      "cours": "Cours 5",
+      "question": "Que signifie le « signal prix » envoyé par une taxe environnementale ?",
+      "options": [
+        "Le prix baisse pour encourager la consommation verte",
+        "Le prix reflète le coût réel de l'activité pour la société",
+        "Le prix est fixé librement par les entreprises polluantes",
+        "Le prix reflète seulement le coût de production privé"
+      ],
+      "bonne": 1,
+      "explication": "La taxe s'incorpore au prix des produits ou des facteurs : le prix renvoie alors au coût réel pour la société, ce qui incite les firmes à moins polluer.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-016",
+      "cours": "Cours 5",
+      "question": "Quel est le principe de la taxe pigouvienne ?",
+      "options": [
+        "Une subvention égale à l'externalité, versée au pollueur",
+        "Une taxe forfaitaire, identique pour tous les producteurs",
+        "Un plafond d'émissions fixé par l'État pour chaque firme",
+        "Une taxe égale à l'externalité, qui l'intègre au coût privé"
+      ],
+      "bonne": 3,
+      "explication": "La taxe du montant de l'externalité fait coïncider coût effectif et coût social, ce qui envoie un signal prix incitant à réduire la pollution.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-017",
+      "cours": "Cours 5",
+      "question": "Le gouvernement de Camille utilise les recettes de la taxe carbone pour aider les ménages les plus pauvres. Comment appelle-t-on cet avantage ?",
+      "options": [
+        "Le double dividende",
+        "Le signal prix",
+        "L'effet technique",
+        "Le dumping environnemental"
+      ],
+      "bonne": 0,
+      "explication": "La taxe réduit la pollution et ses recettes peuvent être réutilisées, par exemple pour aider les ménages modestes : c'est le double dividende.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-018",
+      "cours": "Cours 5",
+      "question": "Dans un système d'échange de quotas d'émission, qu'est-ce qui est fixé par l'État ?",
+      "options": [
+        "Le prix de la tonne de CO2 émise",
+        "Le prix et la quantité des émissions",
+        "La quantité totale d'émissions autorisées",
+        "Le montant de l'externalité de chaque firme"
+      ],
+      "bonne": 2,
+      "explication": "L'État fixe le volume global de quotas et les alloue ; les permis s'échangent ensuite à un prix de marché. Piège classique : fixer le prix, c'est la logique de la taxe.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-019",
+      "cours": "Cours 5",
+      "question": "Dans un marché de quotas, l'entreprise de Zoé émet plus que ce que couvrent ses permis. Que doit-elle faire ?",
+      "options": [
+        "Payer une taxe égale au montant de son externalité",
+        "Demander à l'État de relever le plafond global",
+        "Acheter des permis sur le marché pour couvrir ses émissions",
+        "Rien, les permis servent seulement à mesurer"
+      ],
+      "bonne": 2,
+      "explication": "Les firmes doivent remettre des permis couvrant leurs émissions ; ceux-ci s'échangent à un prix de marché. Celle qui en manque doit en acheter.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-020",
+      "cours": "Cours 5",
+      "question": "Que couvre le marché européen de quotas d'émission de CO2 lancé en 2005 ?",
+      "options": [
+        "30 000 installations dans 11 pays, 45 % des émissions de GES",
+        "11 000 installations dans 30 pays, 45 % des émissions de GES",
+        "11 000 installations dans 30 pays, 29 % des émissions de GES",
+        "45 000 installations dans 30 pays, 11 % des émissions de GES"
+      ],
+      "bonne": 1,
+      "explication": "Le marché européen, le plus grand marché de permis de CO2, concerne 11 000 installations dans 30 pays et couvre 45 % des émissions de GES.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-021",
+      "cours": "Cours 5",
+      "question": "En 2018, Adam constate que la tonne de CO2 s'échange entre 5 et 15 € sur le marché européen. Comment expliquer un prix aussi bas ?",
+      "options": [
+        "Des quotas trop rares face aux émissions",
+        "Une taxe carbone européenne trop élevée",
+        "Un plafond global d'émissions trop bas",
+        "Des quotas trop généreux et la crise de 2008"
+      ],
+      "bonne": 3,
+      "explication": "L'allocation trop généreuse des quotas et la crise de 2008 ont fait chuter le prix, resté faible et volatil : le marché a d'abord été jugé peu efficace.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-022",
+      "cours": "Cours 5",
+      "question": "Comment la tarification carbone est-elle le plus souvent mise en œuvre ?",
+      "options": [
+        "Par une taxe carbone mondiale unique",
+        "Par des marchés de permis sans aucune taxe",
+        "Par des normes d'émission sans prix du carbone",
+        "En combinant marché de permis et taxe carbone"
+      ],
+      "bonne": 3,
+      "explication": "La tarification carbone désigne la taxe ou le marché de permis, et les deux sont souvent combinés.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-023",
+      "cours": "Cours 5",
+      "question": "Selon la Banque mondiale, comment a évolué la part des émissions mondiales couvertes par une tarification carbone ?",
+      "options": [
+        "De 7 % en 2013 à 29 % en 2026",
+        "De 29 % en 2013 à 45 % en 2026",
+        "De 7 % en 2013 à 45 % en 2026",
+        "De 2 % en 2013 à 7 % en 2026"
+      ],
+      "bonne": 0,
+      "explication": "La tarification carbone (taxe ou marché) couvre 29 % des émissions en 2026 contre 7 % en 2013, surtout dans les pays développés.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-024",
+      "cours": "Cours 5",
+      "question": "Quelles zones dominent la tarification carbone dans le monde ?",
+      "options": [
+        "Les pays développés, comme l'Amérique du Nord et l'UE",
+        "Les pays en développement d'Asie du Sud-Est",
+        "L'Amérique latine et l'Afrique subsaharienne",
+        "Les grands pays émergents comme la Chine et l'Inde"
+      ],
+      "bonne": 0,
+      "explication": "La tarification carbone est dominée par les pays développés, notamment l'Amérique du Nord et l'Union européenne.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-025",
+      "cours": "Cours 5",
+      "question": "Quel montant atteignent les recettes de la tarification carbone dans le monde ?",
+      "options": [
+        "Plus de 10 milliards de dollars",
+        "Plus de 1 000 milliards de dollars",
+        "Plus de 100 milliards de dollars",
+        "Environ 45 milliards de dollars"
+      ],
+      "bonne": 2,
+      "explication": "Les recettes dépassent 100 milliards de dollars, ce qui permet un double dividende si elles sont réutilisées.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-026",
+      "cours": "Cours 5",
+      "question": "Face à des normes plus strictes en France, l'entreprise chimique d'Elsa transfère sa production polluante vers un pays peu réglementé. Quelle hypothèse cela illustre-t-il ?",
+      "options": [
+        "La tragédie des communs",
+        "L'effet technique",
+        "Le double dividende",
+        "L'hypothèse du havre de pollution"
+      ],
+      "bonne": 3,
+      "explication": "Les pays moins stricts ont des coûts plus faibles dans les secteurs polluants et attirent ces activités : c'est le risque de havre de pollution.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-027",
+      "cours": "Cours 5",
+      "question": "Après un durcissement des normes, l'usine de Romain ferme et la production part vers un pays moins strict. Quelle conséquence des havres de pollution cela illustre-t-il ?",
+      "options": [
+        "Des pertes d'emplois dans le pays le plus strict",
+        "Une baisse de la pollution mondiale",
+        "Un double dividende pour le pays le plus strict",
+        "Un effet technique dans le pays d'accueil"
+      ],
+      "bonne": 0,
+      "explication": "Les havres de pollution font courir un risque de fermetures d'usines et de pertes d'emplois dans les pays dont les politiques sont plus strictes.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-028",
+      "cours": "Cours 5",
+      "question": "Gabriel constate que les industries polluantes délocalisées vers des pays moins stricts font augmenter la pollution mondiale. Pourquoi ?",
+      "options": [
+        "L'effet technique est plus fort dans les pays d'accueil",
+        "Les pays d'accueil ont des règles et des technologies moins propres",
+        "Le double dividende profite aux pays d'accueil",
+        "Les pays d'origine subissent une tragédie des communs"
+      ],
+      "bonne": 1,
+      "explication": "Effet négatif des havres de pollution : la production se fait sous des politiques plus laxistes et avec des technologies moins propres.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-029",
+      "cours": "Cours 5",
+      "question": "Pour attirer des usines, le pays de Noé assouplit ses normes environnementales après que son voisin l'a fait. Quel risque cela illustre-t-il ?",
+      "options": [
+        "Une tragédie des communs",
+        "Un double dividende",
+        "Un dumping environnemental",
+        "Un effet de composition"
+      ],
+      "bonne": 2,
+      "explication": "Les pays rivalisent en abaissant leurs exigences : c'est le nivellement par le bas des politiques environnementales, ou dumping environnemental.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-030",
+      "cours": "Cours 5",
+      "question": "Que montrent les études sur le lien entre politiques environnementales strictes et délocalisations ?",
+      "options": [
+        "Elles poussent toujours à délocaliser vers les pays laxistes",
+        "Elles n'ont aucun effet sur les choix de délocalisation",
+        "Elles pèsent plus dans les coûts que le coût du travail",
+        "Elles incitent à délocaliser, mais pas forcément vers les pays laxistes"
+      ],
+      "bonne": 3,
+      "explication": "Les firmes délocalisent bien, mais pas forcément vers les pays moins stricts : ces coûts ne sont qu'une petite part de leurs coûts, loin derrière le travail.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-031",
+      "cours": "Cours 5",
+      "question": "À quelle question l'effet de composition répond-il ?",
+      "options": [
+        "Quelle quantité produit-on ?",
+        "Comment produit-on ?",
+        "Que produit-on ?",
+        "Pour qui produit-on ?"
+      ],
+      "bonne": 2,
+      "explication": "L'effet de composition porte sur la nature de l'activité. « Quelle quantité ? » renvoie à l'effet d'échelle et « Comment ? » à l'effet technique.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-032",
+      "cours": "Cours 5",
+      "question": "À quelle question l'effet technique répond-il ?",
+      "options": [
+        "Que produit-on ?",
+        "Quelle quantité produit-on ?",
+        "Comment produit-on ?",
+        "Pour qui produit-on ?"
+      ],
+      "bonne": 2,
+      "explication": "L'effet technique porte sur les méthodes de production. « Quoi ? » renvoie à l'effet de composition et « Quelle quantité ? » à l'effet d'échelle.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-033",
+      "cours": "Cours 5",
+      "question": "Avec l'ouverture commerciale, le pays de Nathan se spécialise dans les services. Quel est l'effet de composition attendu ?",
+      "options": [
+        "Une hausse des émissions, par l'effet d'échelle",
+        "Une hausse des émissions, l'ouverture étant polluante",
+        "Aucun effet, seul l'effet technique joue ici",
+        "Une baisse des émissions, ces secteurs étant peu polluants"
+      ],
+      "bonne": 3,
+      "explication": "Se spécialiser dans des secteurs peu intensifs en pollution comme les services fait baisser les émissions : c'est le côté positif de l'effet de composition.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-034",
+      "cours": "Cours 5",
+      "question": "Quel exemple illustre une technologie propre issue de l'effet technique ?",
+      "options": [
+        "Les voitures électriques",
+        "La spécialisation dans les services",
+        "La hausse de la production industrielle",
+        "La délocalisation des usines polluantes"
+      ],
+      "bonne": 0,
+      "explication": "Le progrès technique permet de développer des technologies propres qui diminuent les émissions, comme les voitures électriques.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-035",
+      "cours": "Cours 5",
+      "question": "Quel est le signe de chacun des trois effets de la croissance sur l'environnement ?",
+      "options": [
+        "Échelle ambigu, composition négatif, technique positif",
+        "Échelle négatif, composition positif, technique ambigu",
+        "Échelle négatif, composition négatif, technique positif",
+        "Échelle négatif, composition ambigu, technique positif"
+      ],
+      "bonne": 3,
+      "explication": "L'effet d'échelle dégrade l'environnement, l'effet de composition dépend de la spécialisation et l'effet technique est positif.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-036",
+      "cours": "Cours 5",
+      "question": "Par quels mécanismes la croissance renforce-t-elle la prise de conscience environnementale ?",
+      "options": [
+        "La baisse des prix et la hausse de la production",
+        "La spécialisation et l'ouverture commerciale",
+        "L'accumulation de connaissances et la hausse du niveau de vie",
+        "Le progrès technique et les technologies propres"
+      ],
+      "bonne": 2,
+      "explication": "Les connaissances font prendre conscience du rôle de l'environnement, et un niveau de vie plus élevé fait accepter le coût des politiques environnementales.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-037",
+      "cours": "Cours 5",
+      "question": "Dans le pays de Sarah, la hausse des revenus s'accompagne d'une forte demande de normes antipollution plus strictes. Quel mécanisme cela illustre-t-il ?",
+      "options": [
+        "L'effet technique",
+        "L'effet d'échelle",
+        "Le dumping environnemental",
+        "La prise de conscience environnementale"
+      ],
+      "bonne": 3,
+      "explication": "La croissance fait augmenter la demande de protection de l'environnement et favorise des réglementations plus strictes : c'est l'effet de prise de conscience.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-038",
+      "cours": "Cours 5",
+      "question": "Qui a proposé la courbe de Kuznets environnementale, et en quelle année ?",
+      "options": [
+        "Grossman et Krueger, en 1991",
+        "Kuznets, en 1955",
+        "Grossman et Krueger, en 1995",
+        "Hardin, en 1991"
+      ],
+      "bonne": 0,
+      "explication": "La courbe environnementale est due à Grossman et Krueger (1991). Kuznets (1955) portait sur les inégalités, et 1995 est la date de leur question sur la croissance.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-039",
+      "cours": "Cours 5",
+      "question": "Le pays d'Élise, déjà riche, voit sa pollution diminuer. Selon la courbe de Kuznets environnementale, quels mécanismes l'expliquent ?",
+      "options": [
+        "Effet d'échelle et spécialisation dans l'industrie lourde",
+        "Effet technique, industries plus propres et prise de conscience",
+        "Hausse de la production à techniques constantes",
+        "Baisse de la demande de protection de l'environnement"
+      ],
+      "bonne": 1,
+      "explication": "Après le sommet de la courbe, l'effet technique, la composition vers des industries plus propres et la prise de conscience font baisser la pollution.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-040",
+      "cours": "Cours 5",
+      "question": "Combien d'articles ont cherché à vérifier l'existence de la courbe de Kuznets environnementale ?",
+      "options": [
+        "Une dizaine",
+        "Plusieurs centaines",
+        "Plusieurs milliers",
+        "Quelques-uns seulement"
+      ],
+      "bonne": 1,
+      "explication": "Plusieurs centaines d'articles ont testé la courbe : elle semble vérifiée pour certains polluants locaux mais pas pour les polluants globaux comme le CO2.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-041",
+      "cours": "Cours 5",
+      "question": "Si le point d'inflexion de la courbe se situe vers 19 000 $ et non 5 000 $, que peut-on en conclure ?",
+      "options": [
+        "La pollution baisserait déjà dans la plupart des pays",
+        "La courbe serait alors vérifiée pour le CO2",
+        "La croissance suffirait à protéger l'environnement",
+        "La pollution augmenterait encore dans la plupart des pays"
+      ],
+      "bonne": 3,
+      "explication": "Un point d'inflexion beaucoup plus élevé signifie que la plupart des pays n'ont pas encore atteint le seuil : leur pollution continuerait d'augmenter.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-042",
+      "cours": "Cours 5",
+      "question": "Pour encourager l'énergie solaire, le gouvernement de Lina subventionne l'installation de panneaux. Quel type d'outil utilise-t-il ?",
+      "options": [
+        "Une mesure réglementaire",
+        "Une norme d'émission",
+        "Un instrument économique",
+        "Une interdiction ciblée"
+      ],
+      "bonne": 2,
+      "explication": "Les subventions, comme les taxes et les quotas, sont des instruments économiques : elles agissent par les incitations plutôt que par l'obligation.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-043",
+      "cours": "Cours 5",
+      "question": "La pollution de l'usine de Théo cause 30 € de dommages par tonne de CO2 émise. Quel montant de taxe pigouvienne faut-il fixer ?",
+      "options": [
+        "30 € par tonne",
+        "15 € par tonne",
+        "60 € par tonne",
+        "Aucune taxe, les dommages étant externes"
+      ],
+      "bonne": 0,
+      "explication": "La taxe pigouvienne est égale au montant de l'externalité : 30 € par tonne. Le coût effectif de l'usine devient alors son coût social.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-044",
+      "cours": "Cours 5",
+      "question": "Quel problème une externalité négative pose-t-elle, qui justifie une taxe pigouvienne ?",
+      "options": [
+        "Elle engendre une sous-production",
+        "Elle fait monter les prix du marché",
+        "Elle réduit le coût social de l'activité",
+        "Elle engendre une surproduction"
+      ],
+      "bonne": 3,
+      "explication": "Le pollueur ne paie pas le coût externe, donc il produit trop. Piège classique : la sous-production concerne les externalités positives.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-045",
+      "cours": "Cours 5",
+      "question": "Que désigne l'expression « cap and trade » ?",
+      "options": [
+        "Une taxe carbone prélevée sur chaque tonne émise",
+        "Un système d'échange de quotas d'émission",
+        "Une norme plafonnant les émissions de chaque usine",
+        "Un accord de libre-échange avec plafond de pollution"
+      ],
+      "bonne": 1,
+      "explication": "« Cap » : l'État fixe un plafond global de quotas ; « trade » : les permis s'échangent entre firmes à un prix de marché.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-046",
+      "cours": "Cours 5",
+      "question": "Dans un système de quotas d'émission, qui fixe le volume global et alloue les permis aux firmes ?",
+      "options": [
+        "Le marché",
+        "Les firmes elles-mêmes",
+        "Le gouvernement",
+        "La Banque mondiale"
+      ],
+      "bonne": 2,
+      "explication": "Le gouvernement fixe le volume global et alloue les permis ; ensuite seulement, les permis s'échangent sur le marché.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-047",
+      "cours": "Cours 5",
+      "question": "En quelle année l'Union européenne lance-t-elle son marché de quotas d'émission de CO2 ?",
+      "options": [
+        "2005",
+        "2008",
+        "2013",
+        "2018"
+      ],
+      "bonne": 0,
+      "explication": "Le marché européen date de 2005. Piège classique : 2008 est la crise, 2013 le point de départ des 7 % de tarification, 2018 l'année des prix à 5-15 €.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-048",
+      "cours": "Cours 5",
+      "question": "Quelle part des émissions de GES le marché européen de quotas couvre-t-il ?",
+      "options": [
+        "45 %",
+        "29 %",
+        "73 %",
+        "11 %"
+      ],
+      "bonne": 0,
+      "explication": "Le marché européen couvre 45 % des émissions de GES. Piège classique : 29 % est la part mondiale couverte par une tarification carbone en 2026.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-049",
+      "cours": "Cours 5",
+      "question": "En 2018, Inès veut acheter un permis d'émission d'une tonne de CO2 sur le marché européen. Quel prix doit-elle s'attendre à payer ?",
+      "options": [
+        "Entre 50 et 100 €",
+        "Entre 15 et 45 €",
+        "Entre 100 et 150 €",
+        "Entre 5 et 15 €"
+      ],
+      "bonne": 3,
+      "explication": "En 2018, le prix était très faible (5 à 15 € la tonne) et trop volatil, à cause de quotas trop généreux et de la crise de 2008.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-050",
+      "cours": "Cours 5",
+      "question": "Quelle institution chiffre à 29 % en 2026 la part des émissions mondiales couvertes par une tarification carbone ?",
+      "options": [
+        "L'OCDE",
+        "La Banque mondiale",
+        "L'Union européenne",
+        "Le FMI"
+      ],
+      "bonne": 1,
+      "explication": "Selon la Banque mondiale, cette part est passée de 7 % en 2013 à 29 % en 2026. Piège classique : l'OCDE est l'institution de la croissance verte.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-051",
+      "cours": "Cours 5",
+      "question": "Quel est le principal problème posé par les politiques environnementales ?",
+      "options": [
+        "Leur coût pour les finances publiques",
+        "Leur effet sur l'inflation",
+        "Leur impact sur la compétitivité des firmes",
+        "Leur faible acceptation par les ménages"
+      ],
+      "bonne": 2,
+      "explication": "Des règles plus strictes augmentent les coûts des firmes concernées, d'où le risque de havre de pollution.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-052",
+      "cours": "Cours 5",
+      "question": "Par quels canaux les activités polluantes se déplacent-elles vers les pays moins réglementés ?",
+      "options": [
+        "Les subventions et les quotas",
+        "Les migrations et les investissements publics",
+        "Les taxes et les normes",
+        "Les importations et les délocalisations"
+      ],
+      "bonne": 3,
+      "explication": "Les activités polluantes passent des pays développés réglementés vers les pays en développement moins réglementés, par les importations et les délocalisations.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-053",
+      "cours": "Cours 5",
+      "question": "L'entreprise chimique de Hugo compare deux pays d'implantation, dont l'un a des normes environnementales laxistes. Pourquoi y serait-elle plus compétitive ?",
+      "options": [
+        "Ses technologies y seraient plus propres",
+        "Ses coûts de production y seraient plus faibles",
+        "Ses quotas d'émission y seraient plus chers",
+        "La demande de protection y serait plus forte"
+      ],
+      "bonne": 1,
+      "explication": "Des politiques moins strictes réduisent les coûts de production, ce qui rend ces pays plus compétitifs dans les secteurs polluants : c'est le havre de pollution.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-054",
+      "cours": "Cours 5",
+      "question": "À quoi correspond le chiffre de 29 % ?",
+      "options": [
+        "À la part des GES couverts par le marché européen de quotas",
+        "À la part des émissions mondiales couvertes par une tarification carbone en 2026",
+        "À la part des émissions mondiales tarifées en 2013",
+        "À la baisse mondiale de l'Indice planète vivante"
+      ],
+      "bonne": 1,
+      "explication": "29 % est la part mondiale couverte par une tarification carbone en 2026, contre 7 % en 2013. Le marché européen couvre 45 % des GES.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-055",
+      "cours": "Cours 5",
+      "question": "Quelle particularité a le marché de quotas de CO2 lancé par l'UE en 2005 ?",
+      "options": [
+        "C'est le premier marché couvrant tous les pays du monde",
+        "C'est un marché où l'État fixe le prix des permis",
+        "C'est le plus grand marché de permis d'émission de CO2",
+        "C'est une taxe carbone appliquée dans 30 pays"
+      ],
+      "bonne": 2,
+      "explication": "L'UE lance en 2005 le plus grand marché de permis d'émission de CO2 : 11 000 installations, 30 pays, 45 % des GES.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-056",
+      "cours": "Cours 5",
+      "question": "Les dommages environnementaux passés pourront-ils tous être réparés par la croissance ?",
+      "options": [
+        "Oui, grâce à l'effet technique",
+        "Oui, une fois le point d'inflexion franchi",
+        "Non, certains sont irréversibles",
+        "Oui, grâce au double dividende"
+      ],
+      "bonne": 2,
+      "explication": "Certains dommages passés sont irréversibles : c'est une raison de ne pas attendre la croissance et de mener des politiques environnementales contraignantes.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-057",
+      "cours": "Cours 5",
+      "question": "Le pays de Malo applique à la fois une taxe carbone et un marché de permis d'émission. Comment appelle-t-on cet ensemble ?",
+      "options": [
+        "Une tarification carbone",
+        "Un double dividende",
+        "Un havre de pollution",
+        "Une mesure réglementaire"
+      ],
+      "bonne": 0,
+      "explication": "La tarification carbone désigne la taxe ou le marché de permis, souvent combinés. Les deux donnent un prix aux émissions.",
+      "tags": [
+        "Cours 5",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "eco-c5-058",
+      "cours": "Cours 5",
+      "question": "Pour quels polluants la courbe de Kuznets environnementale semble-t-elle vérifiée ?",
+      "options": [
+        "Le dioxyde de carbone (CO2) et les autres GES",
+        "Le CO2 et le dioxyde de soufre (SO2)",
+        "Le dioxyde de soufre (SO2) et l'oxyde d'azote (NOx)",
+        "Tous les polluants, locaux comme globaux"
+      ],
+      "bonne": 2,
+      "explication": "La courbe semble vérifiée pour des polluants locaux (air urbain, SO2, NOx), mais pas pour les polluants globaux comme le CO2.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-059",
+      "cours": "Cours 5",
+      "question": "Qui affirme en 1995 que la croissance ne suffit pas à améliorer l'environnement en général ?",
+      "options": [
+        "Grossman et Krueger",
+        "Kuznets",
+        "Hardin",
+        "Arrow et al."
+      ],
+      "bonne": 3,
+      "explication": "Arrow et al. (1995). Piège classique : la même année, Grossman et Krueger posent seulement la question de savoir si la croissance nuit encore à l'environnement.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-060",
+      "cours": "Cours 5",
+      "question": "Quelle conclusion Arrow et al. (1995) tirent-ils des travaux liant croissance et amélioration de certains indicateurs environnementaux ?",
+      "options": [
+        "La croissance ne suffit pas à améliorer l'environnement en général",
+        "La croissance suffit à améliorer tous les indicateurs",
+        "Les dégradations dues à la croissance peuvent être ignorées",
+        "La croissance dégrade tous les indicateurs environnementaux"
+      ],
+      "bonne": 0,
+      "explication": "La croissance peut améliorer certains indicateurs sans suffire en général, et ses dégradations ne peuvent pas être ignorées : il faut des politiques contraignantes.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-061",
+      "cours": "Cours 5",
+      "question": "Laquelle de ces mesures est un instrument économique ?",
+      "options": [
+        "Une obligation de recycler les déchets",
+        "Une interdiction d'activités en zone protégée",
+        "Une norme de qualité de l'eau",
+        "Une éco-taxe sur les carburants"
+      ],
+      "bonne": 3,
+      "explication": "Les éco-taxes s'incorporent aux prix (signal prix) : ce sont des instruments économiques. Normes, obligations et interdictions sont des mesures réglementaires.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-062",
+      "cours": "Cours 5",
+      "question": "Quel économiste a donné son nom à la taxe égale au montant de l'externalité, et en quelle année ?",
+      "options": [
+        "Pigou, en 1968",
+        "Pigou, en 1946",
+        "Hardin, en 1946",
+        "Arrow, en 1995"
+      ],
+      "bonne": 1,
+      "explication": "La taxe pigouvienne vient de Pigou (1946). Piège classique : 1968 est la date de Hardin, 1995 celle d'Arrow et al.",
+      "tags": [
+        "Cours 5",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "eco-c5-063",
+      "cours": "Cours 5",
+      "question": "Le marché européen de quotas concerne 30 pays. Comment se décompose ce chiffre ?",
+      "options": [
+        "28 pays de l'UE et 2 pays associés",
+        "Les 27 pays de l'UE et 3 pays supplémentaires",
+        "25 pays de l'UE et 5 pays associés",
+        "Les 30 plus gros émetteurs mondiaux de CO2"
+      ],
+      "bonne": 1,
+      "explication": "Le marché européen de quotas concerne 11 000 installations dans 30 pays : les 27 États membres de l'UE plus 3 pays.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    },
+    {
+      "id": "eco-c5-064",
+      "cours": "Cours 5",
+      "question": "À quoi les recettes de la tarification carbone servent-elles souvent ?",
+      "options": [
+        "Financer la transition écologique ou compenser ménages et entreprises",
+        "Rembourser la dette publique des pays concernés",
+        "Subventionner la production d'énergies fossiles",
+        "Financer les délocalisations vers les pays du Sud"
+      ],
+      "bonne": 0,
+      "explication": "Les plus de 100 milliards $ de recettes financent souvent des projets de transition écologique ou compensent ménages et entreprises.",
+      "tags": [
+        "Cours 5",
+        "Notions"
+      ]
+    }
+  ]
+}
