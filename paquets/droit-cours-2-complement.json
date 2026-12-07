@@ -1,0 +1,1111 @@
+{
+  "format": "qcu-deck-v1",
+  "matiere": "Introduction au droit",
+  "cartes": [
+    {
+      "id": "droit-c2-101",
+      "cours": "Cours 2",
+      "question": "Combien de livres comptait le Code civil de 1804 ?",
+      "options": [
+        "Deux",
+        "Quatre",
+        "Cinq",
+        "Trois"
+      ],
+      "bonne": 3,
+      "explication": "Le Code civil hérite de 1804 trois livres (personnes ; biens ; manières d'acquérir la propriété), complétés depuis.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-103",
+      "cours": "Cours 2",
+      "question": "Ludo doit passer par le terrain de son voisin pour accéder à sa maison. Dans quel livre du Code civil ce droit de passage est-il réglé ?",
+      "options": [
+        "Le livre I, consacré aux personnes",
+        "Le livre II, consacré aux biens",
+        "Le livre III, sur l'acquisition de la propriété",
+        "Le Code de commerce, consacré aux commerçants"
+      ],
+      "bonne": 1,
+      "explication": "Le droit de passage est une servitude : livre II, « Des biens et des différentes modifications de la propriété ».",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-106",
+      "cours": "Cours 2",
+      "question": "Quel rôle joue le Code civil par rapport aux autres branches du droit privé ?",
+      "options": [
+        "Il est la matrice à partir de laquelle elles se sont construites",
+        "Il est une branche spéciale qui déroge au droit commercial et social",
+        "Il ne s'applique qu'aux personnes non commerçantes",
+        "Il a été remplacé par les codes spécialisés"
+      ],
+      "bonne": 0,
+      "explication": "Le Code civil est la matrice, le socle commun à partir duquel les autres branches privées se sont construites, par dérogation.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-107",
+      "cours": "Cours 2",
+      "question": "En quelle année le droit des contrats du Code civil a-t-il été profondément réformé ?",
+      "options": [
+        "1804",
+        "2016",
+        "1958",
+        "2025"
+      ],
+      "bonne": 1,
+      "explication": "Le Code civil de 1804 a été profondément réformé ; pour le droit des contrats, en 2016.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-108",
+      "cours": "Cours 2",
+      "question": "Une vague de licenciements dans une usine fait la une de l'actualité. Quelle branche du droit est d'abord en jeu ?",
+      "options": [
+        "Le droit du travail",
+        "Le droit constitutionnel",
+        "Le droit pénal",
+        "Le droit fiscal"
+      ],
+      "bonne": 0,
+      "explication": "Grèves et licenciements relèvent du droit du travail ; la vie politique, du constitutionnel ; les faits divers, du pénal.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-109",
+      "cours": "Cours 2",
+      "question": "Un projet de réforme des institutions agite la vie politique. Quelle branche du droit est d'abord en jeu ?",
+      "options": [
+        "Le droit constitutionnel",
+        "Le droit administratif",
+        "Le droit pénal",
+        "Le droit civil"
+      ],
+      "bonne": 0,
+      "explication": "La vie politique et l'organisation des pouvoirs publics relèvent du droit constitutionnel.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-110",
+      "cours": "Cours 2",
+      "question": "Un fait divers violent fait la une de l'actualité. Quelle branche du droit est d'abord en jeu ?",
+      "options": [
+        "Le droit civil",
+        "Le droit pénal",
+        "Le droit administratif",
+        "Le droit du travail"
+      ],
+      "bonne": 1,
+      "explication": "Les faits divers relèvent du droit pénal : infractions et peines.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-112",
+      "cours": "Cours 2",
+      "question": "Sofia embauche un cuisinier pour son restaurant. Quelle branche du droit est concernée ?",
+      "options": [
+        "Le droit des affaires",
+        "Le droit administratif",
+        "Le droit du travail",
+        "Le droit civil de la famille"
+      ],
+      "bonne": 2,
+      "explication": "L'embauche d'un salarié relève du droit du travail (droit social).",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-113",
+      "cours": "Cours 2",
+      "question": "Sofia demande à la mairie une autorisation d'installer une terrasse. Quelle branche du droit est concernée ?",
+      "options": [
+        "Le droit administratif",
+        "Le droit des affaires",
+        "Le droit civil",
+        "Le droit constitutionnel"
+      ],
+      "bonne": 0,
+      "explication": "Une autorisation délivrée par la mairie est une décision administrative : droit administratif.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-114",
+      "cours": "Cours 2",
+      "question": "Un contrôle d'hygiène dans le restaurant de Sofia débouche sur une amende. Quelle branche du droit est concernée ?",
+      "options": [
+        "Le droit civil de la responsabilité pour faute",
+        "Le droit commercial",
+        "Le droit pénal ou la police administrative",
+        "Le droit du travail"
+      ],
+      "bonne": 2,
+      "explication": "Une amende après un contrôle d'hygiène relève du droit pénal ou de la police administrative.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-116",
+      "cours": "Cours 2",
+      "question": "Pourquoi établir une carte des branches du droit ?",
+      "options": [
+        "Parce que leurs logiques, leurs règles et leurs juges diffèrent",
+        "Parce que chaque branche a son propre Parlement",
+        "Parce qu'une situation ne relève jamais que d'une seule branche",
+        "Parce que seules certaines branches sont sanctionnées"
+      ],
+      "bonne": 0,
+      "explication": "Protéger, organiser, punir : selon la branche, la logique, les règles et le juge changent.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-117",
+      "cours": "Cours 2",
+      "question": "Comment appelle-t-on la grande distinction entre droit public et droit privé ?",
+      "options": [
+        "La summa divisio",
+        "Specialia generalibus derogant",
+        "Ubi societas, ibi jus",
+        "L'ordre public social"
+      ],
+      "bonne": 0,
+      "explication": "La summa divisio public / privé est la grande frontière du droit français, jusqu'aux juges eux-mêmes.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-118",
+      "cours": "Cours 2",
+      "question": "Quel est l'objet du droit privé ?",
+      "options": [
+        "L'organisation de l'État et ses rapports avec les particuliers",
+        "Les rapports entre personnes physiques, à l'exclusion des sociétés",
+        "Les rapports entre l'État et les entreprises privées",
+        "Les rapports des personnes privées entre elles, physiques ou morales"
+      ],
+      "bonne": 3,
+      "explication": "Le droit privé régit les rapports des personnes privées entre elles, personnes physiques ou morales (sociétés, associations).",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-119",
+      "cours": "Cours 2",
+      "question": "Une société commerciale ou une association relève-t-elle du droit privé ?",
+      "options": [
+        "Oui : ce sont des personnes privées, dites morales",
+        "Non : seules les personnes physiques relèvent du droit privé",
+        "Non : toute personne morale relève du droit public",
+        "Oui, mais seulement si elle poursuit un but lucratif"
+      ],
+      "bonne": 0,
+      "explication": "Le droit privé concerne les personnes physiques et morales (sociétés, associations). Piège : croire qu'une personne morale est forcément publique.",
+      "tags": [
+        "Cours 2",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c2-120",
+      "cours": "Cours 2",
+      "question": "Quelles caractéristiques présente la relation juridique en droit privé ?",
+      "options": [
+        "Une partie dispose de prérogatives de puissance publique",
+        "Les parties sont soumises au juge administratif",
+        "La volonté des parties n'y joue aucun rôle",
+        "Des parties juridiquement égales : il faut un accord"
+      ],
+      "bonne": 3,
+      "explication": "En droit privé, aucune partie ne peut imposer sa volonté à l'autre : il faut un accord.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-121",
+      "cours": "Cours 2",
+      "question": "Quel est l'instrument roi du droit privé ?",
+      "options": [
+        "La loi",
+        "L'acte administratif",
+        "Le jugement",
+        "Le contrat"
+      ],
+      "bonne": 3,
+      "explication": "Le droit privé laisse une large place à la volonté : le contrat en est l'instrument roi (d'où les règles supplétives).",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-123",
+      "cours": "Cours 2",
+      "question": "Quelle logique prime en droit public ?",
+      "options": [
+        "L'intérêt général",
+        "L'équilibre entre intérêts privés",
+        "La liberté contractuelle",
+        "La protection de la partie faible"
+      ],
+      "bonne": 0,
+      "explication": "En droit public, la logique n'est plus l'arbitrage entre intérêts privés mais le service de tous : l'intérêt général prime.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-124",
+      "cours": "Cours 2",
+      "question": "Lequel de ces pouvoirs est une prérogative de puissance publique ?",
+      "options": [
+        "Conclure un contrat d'un commun accord",
+        "Acheter un local au prix du marché",
+        "Exproprier un bien moyennant indemnité",
+        "Saisir le juge d'un litige"
+      ],
+      "bonne": 2,
+      "explication": "Exproprier, réglementer, sanctionner, modifier unilatéralement certains contrats : l'égalité est rompue au profit de l'intérêt général.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-126",
+      "cours": "Cours 2",
+      "question": "Le voisin de Sofia veut acquérir son local, mais elle refuse de vendre. Que peut-il faire ?",
+      "options": [
+        "L'exproprier moyennant une juste indemnité",
+        "Rien sans son accord : en droit privé, les volontés sont égales",
+        "Saisir le tribunal administratif pour la forcer à lui vendre le local",
+        "Lui imposer la vente au nom de l'intérêt général"
+      ],
+      "bonne": 1,
+      "explication": "Rapport privé : égalité des volontés. Sans le « oui » de Sofia, rien ne se passe.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-129",
+      "cours": "Cours 2",
+      "question": "Quels sont les quatre critères de la distinction entre droit public et droit privé ?",
+      "options": [
+        "Qualité des personnes, montant du litige, forme du contrat, juge",
+        "Qualité des personnes, finalité de la règle, régime, juge compétent",
+        "Gravité, peine encourue, juridiction, délai de prescription",
+        "Généralité, abstraction, caractère obligatoire, sanction"
+      ],
+      "bonne": 1,
+      "explication": "Qualité des personnes, finalité (intérêts privés / intérêt général), régime (égalité / prérogatives), juge (judiciaire / administratif).",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-130",
+      "cours": "Cours 2",
+      "question": "Lequel des critères de la summa divisio est le plus concret ?",
+      "options": [
+        "La qualité des personnes",
+        "La finalité de la règle",
+        "Le régime applicable",
+        "Le juge compétent"
+      ],
+      "bonne": 3,
+      "explication": "Le juge compétent est le critère le plus concret : la summa divisio commande la dualité des ordres de juridiction.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-131",
+      "cours": "Cours 2",
+      "question": "Que sont les prérogatives exorbitantes du droit commun ?",
+      "options": [
+        "Des pouvoirs exceptionnels donnés à l'administration pour l'intérêt général",
+        "Des avantages accordés aux commerçants pour accélérer les affaires",
+        "Des droits supplémentaires reconnus au salarié par le principe de faveur",
+        "Des pouvoirs reconnus au juge pour écarter les règles supplétives"
+      ],
+      "bonne": 0,
+      "explication": "Ce sont des pouvoirs exceptionnels et supérieurs, hors des règles du droit privé, accordés à l'administration dans le seul but de l'intérêt général.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-133",
+      "cours": "Cours 2",
+      "question": "Une personne publique est partie à un litige et a agi avec des prérogatives de puissance publique. Vers quel juge s'oriente-t-on ?",
+      "options": [
+        "Le juge judiciaire",
+        "Le tribunal de commerce",
+        "Le juge administratif",
+        "Le conseil de prud'hommes"
+      ],
+      "bonne": 2,
+      "explication": "Personne publique, intérêt général, prérogatives exorbitantes : on est en droit public, donc devant l'ordre administratif.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-134",
+      "cours": "Cours 2",
+      "question": "« Un litige entre deux sociétés privées relève du droit public, car l'économie est d'intérêt général. » Vrai ou faux ?",
+      "options": [
+        "Vrai : toute question économique relève de l'intérêt général",
+        "Vrai : les sociétés sont des personnes morales publiques",
+        "Faux : des personnes privées à égalité, c'est du droit privé",
+        "Faux : ce litige relève nécessairement du droit pénal"
+      ],
+      "bonne": 2,
+      "explication": "Qualité des personnes (privées) et régime (égalité) : c'est un rapport de droit privé, quel que soit l'enjeu économique.",
+      "tags": [
+        "Cours 2",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c2-136",
+      "cours": "Cours 2",
+      "question": "Quelles branches sont dites mixtes ?",
+      "options": [
+        "Le fiscal, la consommation, la concurrence",
+        "Le civil, le travail, la consommation",
+        "Le constitutionnel, l'administratif, le fiscal",
+        "Le civil, le commercial, les sociétés"
+      ],
+      "bonne": 0,
+      "explication": "Fiscal, consommation, concurrence : l'ordre public économique encadre des rapports privés.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-137",
+      "cours": "Cours 2",
+      "question": "Pourquoi le droit fiscal est-il une branche mixte ?",
+      "options": [
+        "Il est appliqué à la fois par le Parlement et par le juge",
+        "L'État y prélève des ressources sur des activités privées",
+        "Il régit seulement les rapports entre personnes publiques",
+        "Il protège le contribuable, partie faible face à l'État"
+      ],
+      "bonne": 1,
+      "explication": "Le fiscal est mixte : l'État (public) prélève sur des activités privées.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-139",
+      "cours": "Cours 2",
+      "question": "Que recouvre l'interpénétration croissante du public et du privé ?",
+      "options": [
+        "L'État est désormais jugé par les tribunaux de commerce",
+        "L'État contractualise ; des personnes privées assurent un service public",
+        "Les personnes privées obtiennent des prérogatives sur leurs contractants",
+        "Le droit civil s'applique désormais à tous les actes de l'administration"
+      ],
+      "bonne": 1,
+      "explication": "L'État contractualise (commande publique, partenariats) et des personnes privées assurent des missions de service public.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-141",
+      "cours": "Cours 2",
+      "question": "Que retenir de la summa divisio public / privé ?",
+      "options": [
+        "C'est une cloison, pas une boussole",
+        "C'est une boussole, pas une cloison",
+        "C'est une règle sans aucune exception",
+        "C'est une distinction sans conséquence pratique"
+      ],
+      "bonne": 1,
+      "explication": "Droit pénal, branches mixtes, interpénétration : la carte simplifie un territoire mouvant. Boussole, pas cloison.",
+      "tags": [
+        "Cours 2",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c2-142",
+      "cours": "Cours 2",
+      "question": "Quelle image décrit le droit privé ?",
+      "options": [
+        "Un tronc, le droit civil, et des rameaux : affaires et social",
+        "Un tronc, le droit des affaires, et des rameaux : civil et social",
+        "Trois branches indépendantes, sans droit commun",
+        "Un tronc, le droit social, et des rameaux : civil et affaires"
+      ],
+      "bonne": 0,
+      "explication": "Le droit civil est le tronc commun ; affaires et social en sont des rameaux spécialisés qui y dérogent.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-143",
+      "cours": "Cours 2",
+      "question": "Que signifie l'adage « Specialia generalibus derogant » ?",
+      "options": [
+        "Les règles générales dérogent aux règles spéciales",
+        "Les règles d'ordre public dérogent aux contrats",
+        "Les règles spéciales dérogent aux règles générales",
+        "Les règles anciennes cèdent devant les nouvelles"
+      ],
+      "bonne": 2,
+      "explication": "Specialia generalibus derogant : la règle spéciale l'emporte ; à défaut, le droit commun s'applique.",
+      "tags": [
+        "Cours 2",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c2-145",
+      "cours": "Cours 2",
+      "question": "Quel est le domaine du droit civil ?",
+      "options": [
+        "Commerçants, sociétés, fonds de commerce, concurrence",
+        "Personnes, famille, biens, contrats, responsabilité",
+        "Travail salarié et protection sociale",
+        "Organisation des pouvoirs publics"
+      ],
+      "bonne": 1,
+      "explication": "Le droit civil couvre les personnes, la famille, les biens, les contrats et la responsabilité.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-148",
+      "cours": "Cours 2",
+      "question": "« Le droit civil ne s'applique jamais aux commerçants. » Vrai ou faux ?",
+      "options": [
+        "Vrai : les commerçants relèvent uniquement du Code de commerce",
+        "Faux : il s'applique dès que le droit des affaires n'y déroge pas",
+        "Vrai : le droit civil ne concerne que les particuliers",
+        "Faux : il s'applique toujours et écarte le Code de commerce"
+      ],
+      "bonne": 1,
+      "explication": "Le droit civil reste le droit commun, applicable aux commerçants dès que le droit des affaires n'y déroge pas.",
+      "tags": [
+        "Cours 2",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c2-152",
+      "cours": "Cours 2",
+      "question": "Hélène et Marc, particuliers, doivent ensemble 10 000 €. Sans clause particulière, que peut réclamer le créancier à Hélène ?",
+      "options": [
+        "Le tout : la solidarité est présumée",
+        "Sa part seulement : l'obligation est conjointe",
+        "Rien : il doit d'abord poursuivre Marc en justice",
+        "Le tout, si Marc devient insolvable"
+      ],
+      "bonne": 1,
+      "explication": "En droit civil, la solidarité ne se présume pas : chacun paie sa part (obligation conjointe).",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-154",
+      "cours": "Cours 2",
+      "question": "Sur la solidarité entre codébiteurs, quelle est la position du droit civil ?",
+      "options": [
+        "Il présume la solidarité, comme le droit des affaires",
+        "Il présume l'inverse du droit des affaires : chacun paie sa part",
+        "Il présume la solidarité, à la différence du droit des affaires",
+        "Il interdit toute solidarité, même stipulée"
+      ],
+      "bonne": 1,
+      "explication": "Le droit des affaires présume la solidarité ; le civil présume l'inverse (obligation conjointe). Piège classique : inverser les deux.",
+      "tags": [
+        "Cours 2",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c2-155",
+      "cours": "Cours 2",
+      "question": "Qui juge au tribunal de commerce ?",
+      "options": [
+        "Des magistrats professionnels nommés",
+        "Des juges élus, employeurs et salariés",
+        "Des jurés tirés au sort",
+        "Des commerçants élus"
+      ],
+      "bonne": 3,
+      "explication": "Au tribunal de commerce, des commerçants élus jugent les commerçants. Les juges élus employeurs et salariés sont ceux des prud'hommes.",
+      "tags": [
+        "Cours 2",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c2-156",
+      "cours": "Cours 2",
+      "question": "Quel nom portent les tribunaux de commerce depuis 2025 ?",
+      "options": [
+        "Tribunaux judiciaires commerciaux",
+        "Conseils des affaires et du crédit",
+        "Tribunaux de l'entreprise",
+        "Tribunaux des activités économiques"
+      ],
+      "bonne": 3,
+      "explication": "Les tribunaux de commerce sont devenus tribunaux des activités économiques en 2025.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-157",
+      "cours": "Cours 2",
+      "question": "À quoi servent les procédures collectives ?",
+      "options": [
+        "À permettre à chaque créancier de saisir seul les biens",
+        "À organiser la faillite d'une entreprise plutôt qu'à la subir",
+        "À punir pénalement le dirigeant d'une entreprise en faillite",
+        "À transférer les dettes d'une entreprise à l'État"
+      ],
+      "bonne": 1,
+      "explication": "Les procédures collectives (sauvegarde, liquidation judiciaire) organisent la défaillance sous le contrôle du tribunal.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-159",
+      "cours": "Cours 2",
+      "question": "L'entreprise de Rayan, commerçant, est insolvable face à de nombreux créanciers. Comment ces créanciers sont-ils traités ?",
+      "options": [
+        "Par une procédure collective, sous le contrôle du tribunal",
+        "Par des saisies individuelles, chacun pour soi",
+        "Par une expropriation au profit de l'État",
+        "Par le conseil de prud'hommes, juridiction paritaire compétente"
+      ],
+      "bonne": 0,
+      "explication": "En droit des affaires, l'insolvabilité donne lieu à une procédure collective ; en droit civil, ce sont des saisies individuelles.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-161",
+      "cours": "Cours 2",
+      "question": "Quel est l'objet du droit social ?",
+      "options": [
+        "Les commerçants, les sociétés et le fonds de commerce",
+        "Le travail salarié et la protection sociale",
+        "Les personnes, la famille et les biens",
+        "Les ressources et les dépenses publiques"
+      ],
+      "bonne": 1,
+      "explication": "Le droit social a pour objet le travail salarié et la protection sociale.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-162",
+      "cours": "Cours 2",
+      "question": "Quelle est la raison d'être du droit social ?",
+      "options": [
+        "Compenser l'inégalité économique entre employeur et salarié",
+        "Assurer la rapidité et la sécurité du crédit",
+        "Garantir l'égalité juridique des parties, comme en droit civil",
+        "Organiser les rapports entre l'État et les entreprises"
+      ],
+      "bonne": 0,
+      "explication": "Le droit social compense juridiquement l'inégalité économique entre employeur et salarié : il protège la partie faible.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-164",
+      "cours": "Cours 2",
+      "question": "Comment s'appelle le principe selon lequel on ne déroge au droit du travail qu'en faveur du salarié ?",
+      "options": [
+        "Le principe de solidarité",
+        "Le principe de liberté contractuelle",
+        "Le principe de faveur",
+        "Le principe de subordination"
+      ],
+      "bonne": 2,
+      "explication": "L'ordre public social n'admet de dérogation qu'en faveur du salarié : c'est le principe de faveur.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-166",
+      "cours": "Cours 2",
+      "question": "« L'ordre public social permet de déroger aux règles dans un sens plus favorable au salarié. » Vrai ou faux ?",
+      "options": [
+        "Faux : il interdit toute dérogation",
+        "Vrai : c'est le principe de faveur",
+        "Faux : on n'y déroge qu'en faveur de l'employeur",
+        "Vrai, mais uniquement sur décision du juge"
+      ],
+      "bonne": 1,
+      "explication": "Vrai : on ne déroge qu'en faveur du salarié. Piège classique : croire qu'une règle d'ordre public interdit toute dérogation.",
+      "tags": [
+        "Cours 2",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c2-169",
+      "cours": "Cours 2",
+      "question": "Le droit social est-il plutôt un domaine de règles supplétives ?",
+      "options": [
+        "Oui : il laisse une large place à la volonté",
+        "Oui : ses règles s'écartent par simple accord",
+        "Non : c'est le royaume des règles impératives",
+        "Non : il ne comporte que des règles morales"
+      ],
+      "bonne": 2,
+      "explication": "Le droit social est le royaume des règles impératives ; le droit des contrats, celui des supplétives.",
+      "tags": [
+        "Cours 2",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c2-170",
+      "cours": "Cours 2",
+      "question": "Quelle est la logique dominante du droit civil ?",
+      "options": [
+        "Rapidité, souplesse, sécurité du crédit",
+        "Protection de la partie faible, ordre public social",
+        "Droit commun, équilibre entre parties égales",
+        "Intérêt général et puissance publique"
+      ],
+      "bonne": 2,
+      "explication": "Civil : droit commun, équilibre entre parties égales. Affaires : rapidité et crédit. Social : protection de la partie faible.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-172",
+      "cours": "Cours 2",
+      "question": "Quel est l'objet du droit constitutionnel ?",
+      "options": [
+        "L'organisation des pouvoirs publics",
+        "L'administration en action : actes, contrats",
+        "Les ressources et dépenses publiques",
+        "La définition des infractions et des peines"
+      ],
+      "bonne": 0,
+      "explication": "Le droit constitutionnel organise les pouvoirs publics : Constitution de 1958, Conseil constitutionnel, QPC.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-173",
+      "cours": "Cours 2",
+      "question": "Sur quelle Constitution repose le droit constitutionnel français actuel ?",
+      "options": [
+        "La Constitution de 1958",
+        "La Constitution de 1946",
+        "La Constitution de 1804",
+        "La Constitution de 1905"
+      ],
+      "bonne": 0,
+      "explication": "Le droit constitutionnel organise les pouvoirs publics sur la base de la Constitution de 1958, sous le contrôle du Conseil constitutionnel.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-174",
+      "cours": "Cours 2",
+      "question": "Pendant son procès, Malik estime que la loi qu'on lui applique est contraire à la Constitution. Quel outil peut-il utiliser ?",
+      "options": [
+        "Le principe de faveur",
+        "Une procédure collective",
+        "Un recours devant le conseil de prud'hommes",
+        "La question prioritaire de constitutionnalité"
+      ],
+      "bonne": 3,
+      "explication": "La QPC permet à tout justiciable de contester une loi devant le Conseil constitutionnel.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-175",
+      "cours": "Cours 2",
+      "question": "Que recouvre le droit administratif ?",
+      "options": [
+        "L'organisation des pouvoirs publics et la Constitution de 1958",
+        "L'administration en action : actes, contrats, responsabilité",
+        "Les rapports entre commerçants et le fonds de commerce",
+        "Les seules infractions commises par les fonctionnaires"
+      ],
+      "bonne": 1,
+      "explication": "Le droit administratif régit l'administration en action : ses actes, ses contrats, sa responsabilité.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-176",
+      "cours": "Cours 2",
+      "question": "Quel est l'objet des finances publiques ?",
+      "options": [
+        "L'organisation des pouvoirs publics",
+        "Les actes et contrats de l'administration",
+        "Les banques et les marchés financiers",
+        "Les ressources et les dépenses publiques"
+      ],
+      "bonne": 3,
+      "explication": "Les finances publiques portent sur les ressources et les dépenses publiques ; le fiscal en est la partie mixte.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-178",
+      "cours": "Cours 2",
+      "question": "Quelle branche du droit public les gestionnaires pratiquent-ils le plus ?",
+      "options": [
+        "Le droit constitutionnel",
+        "Le droit administratif",
+        "Le droit fiscal",
+        "Les finances publiques"
+      ],
+      "bonne": 2,
+      "explication": "Le fiscal, mixte par nature, est la branche publique que les gestionnaires pratiquent le plus.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-179",
+      "cours": "Cours 2",
+      "question": "Quelle classification commande le droit pénal ?",
+      "options": [
+        "Contraventions, délits, fautes civiles",
+        "Amendes, peines, réparations",
+        "Contraventions, délits, crimes",
+        "Infractions publiques, privées, mixtes"
+      ],
+      "bonne": 2,
+      "explication": "La classification tripartite (contravention, délit, crime) commande la gravité, la peine et le juge.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-180",
+      "cours": "Cours 2",
+      "question": "Quelle peine encourt l'auteur d'une contravention ?",
+      "options": [
+        "Une amende et jusqu'à 10 ans d'emprisonnement",
+        "Une réclusion criminelle",
+        "Des dommages-intérêts uniquement",
+        "Une amende"
+      ],
+      "bonne": 3,
+      "explication": "La contravention, infraction la moins grave, est punie d'une amende ; l'emprisonnement concerne les délits.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-182",
+      "cours": "Cours 2",
+      "question": "Nora est poursuivie pour escroquerie. Devant quelle juridiction sera-t-elle jugée ?",
+      "options": [
+        "Le tribunal de police, car c'est une contravention",
+        "Le tribunal correctionnel, car c'est un délit",
+        "La cour d'assises, car c'est un crime",
+        "Le tribunal de commerce, car l'affaire porte sur de l'argent"
+      ],
+      "bonne": 1,
+      "explication": "Vol, escroquerie, abus de biens sociaux sont des délits, jugés par le tribunal correctionnel.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-183",
+      "cours": "Cours 2",
+      "question": "Un homme est accusé d'un crime. Quelle juridiction le jugera, et quelle peine maximale encourt-il ?",
+      "options": [
+        "Le tribunal correctionnel ; l'emprisonnement jusqu'à 10 ans",
+        "La cour d'assises ; l'emprisonnement jusqu'à 10 ans",
+        "Le tribunal correctionnel ; la réclusion jusqu'à la perpétuité",
+        "La cour d'assises ; la réclusion criminelle jusqu'à la perpétuité"
+      ],
+      "bonne": 3,
+      "explication": "Les crimes (meurtre, viol) sont jugés par la cour d'assises et punis de la réclusion criminelle, jusqu'à la perpétuité.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-184",
+      "cours": "Cours 2",
+      "question": "Hors récidive, quelle peine d'emprisonnement maximale est encourue pour un délit ?",
+      "options": [
+        "5 ans",
+        "20 ans",
+        "La perpétuité",
+        "10 ans"
+      ],
+      "bonne": 3,
+      "explication": "Le délit est puni d'un emprisonnement jusqu'à 10 ans et d'une amende ; la perpétuité concerne les crimes.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-185",
+      "cours": "Cours 2",
+      "question": "Un voisin est poursuivi pour tapage. De quel type d'infraction s'agit-il ?",
+      "options": [
+        "Un délit, jugé par le tribunal correctionnel",
+        "Un simple manquement à la courtoisie",
+        "Une contravention, l'infraction la moins grave",
+        "Un crime contre la tranquillité publique"
+      ],
+      "bonne": 2,
+      "explication": "Le tapage, comme le stationnement, est une contravention : amende, tribunal de police.",
+      "tags": [
+        "Cours 2",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c2-187",
+      "cours": "Cours 2",
+      "question": "Qui exerce les poursuites en matière pénale ?",
+      "options": [
+        "Le ministère public",
+        "La victime, maîtresse du procès",
+        "Le juge administratif",
+        "Le commissaire de justice"
+      ],
+      "bonne": 0,
+      "explication": "C'est le ministère public qui poursuit : la victime n'est pas maîtresse du procès pénal.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-188",
+      "cours": "Cours 2",
+      "question": "Victime d'un vol, Ana s'arrange avec l'auteur, qui la rembourse. Cet arrangement éteint-il forcément les poursuites pénales ?",
+      "options": [
+        "Oui : la victime décide seule de l'existence du procès pénal",
+        "Oui : un accord privé avec l'auteur éteint toujours l'action publique pénale",
+        "Non : le ministère public poursuit, nul ne transige sur l'action publique",
+        "Non : seul le tribunal de commerce peut homologuer cet accord"
+      ],
+      "bonne": 2,
+      "explication": "Nul ne transige sur l'action publique : c'est le ministère public qui poursuit, la victime n'est pas maîtresse du procès pénal.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-189",
+      "cours": "Cours 2",
+      "question": "Que prévoit l'article 121-2 du Code pénal ?",
+      "options": [
+        "La responsabilité civile pour faute",
+        "La responsabilité pénale des personnes morales",
+        "La classification tripartite des infractions",
+        "La présomption de solidarité commerciale"
+      ],
+      "bonne": 1,
+      "explication": "Art. 121-2 C. pén. : la personne morale (société) est pénalement responsable.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-195",
+      "cours": "Cours 2",
+      "question": "Charlotte, DRH, gère des licenciements et la sécurité au travail. Quelles branches mobilise-t-elle d'abord ?",
+      "options": [
+        "Le droit social et le droit pénal du travail",
+        "Le droit fiscal et le droit boursier",
+        "Le droit des sociétés et la responsabilité des dirigeants",
+        "Le droit de la consommation et de la concurrence"
+      ],
+      "bonne": 0,
+      "explication": "Fonction RH : droit social et pénal du travail.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-196",
+      "cours": "Cours 2",
+      "question": "Hugo, directeur commercial, rédige les conditions de vente destinées aux particuliers. Quelles branches mobilise-t-il ?",
+      "options": [
+        "Droit social, pénal du travail",
+        "Contrats, consommation, concurrence",
+        "Fiscal, comptable, boursier",
+        "Sociétés, responsabilité des dirigeants"
+      ],
+      "bonne": 1,
+      "explication": "Fonction commerciale : contrats, consommation, concurrence.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-197",
+      "cours": "Cours 2",
+      "question": "Léna, directrice financière, arrête les comptes et prépare les déclarations d'impôt. Quelles branches mobilise-t-elle ?",
+      "options": [
+        "Contrats, consommation, concurrence",
+        "Fiscal, comptable, boursier",
+        "Droit social, pénal du travail",
+        "Constitutionnel, administratif"
+      ],
+      "bonne": 1,
+      "explication": "Comptabilité et finance : droit fiscal, comptable, boursier.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-198",
+      "cours": "Cours 2",
+      "question": "Le directeur général de la société de Sofia doit rendre compte de sa gestion aux associés. Quelles branches mobilise-t-il ?",
+      "options": [
+        "Droit social et droit pénal du travail des salariés",
+        "Contrats, consommation et droit de la concurrence",
+        "Droit des sociétés, responsabilité des dirigeants",
+        "Droit fiscal, comptable et boursier"
+      ],
+      "bonne": 2,
+      "explication": "Direction générale : droit des sociétés et responsabilité des dirigeants.",
+      "tags": [
+        "Cours 2",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c2-199",
+      "cours": "Cours 2",
+      "question": "Quelles règles concernent toutes les fonctions de l'entreprise ?",
+      "options": [
+        "Le RGPD et la conformité",
+        "Le droit boursier et comptable",
+        "Le droit de la consommation",
+        "Le droit des sociétés"
+      ],
+      "bonne": 0,
+      "explication": "RGPD et conformité traversent toutes les fonctions : un gestionnaire travaille aux intersections.",
+      "tags": [
+        "Cours 2",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c2-206",
+      "cours": "Cours 2",
+      "question": "Sofia et la société qui exploite son restaurant sont-elles une seule et même personne ?",
+      "options": [
+        "Oui : la société n'est que le prolongement de son associée",
+        "Oui, tant que Sofia détient la majorité des parts",
+        "Non : la société est une personne morale distincte",
+        "Non : la société est une personne publique"
+      ],
+      "bonne": 2,
+      "explication": "La société est une personne morale distincte de ses associés.",
+      "tags": [
+        "Cours 2",
+        "Pièges"
+      ]
+    }
+  ]
+}

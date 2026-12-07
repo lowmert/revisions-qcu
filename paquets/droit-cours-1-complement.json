@@ -1,0 +1,1179 @@
+{
+  "format": "qcu-deck-v1",
+  "matiere": "Introduction au droit",
+  "cartes": [
+    {
+      "id": "droit-c1-101",
+      "cours": "Cours 1",
+      "question": "Le matin, Zoé valide sa carte dans le bus. Quel contrat a-t-elle conclu ?",
+      "options": [
+        "Un contrat de louage",
+        "Un contrat de transport",
+        "Un contrat de vente",
+        "Un contrat de travail"
+      ],
+      "bonne": 1,
+      "explication": "Valider sa carte dans le bus, c'est conclure un contrat de transport. Le contrat de louage correspond au bail de son studio.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-102",
+      "cours": "Cours 1",
+      "question": "Zoé loue un studio par un bail d'habitation. De quel type de contrat s'agit-il ?",
+      "options": [
+        "Un contrat de transport",
+        "Un contrat de louage",
+        "Un contrat de vente",
+        "Un contrat de travail"
+      ],
+      "bonne": 1,
+      "explication": "Le bail d'habitation est un contrat de louage : le bailleur met le logement à disposition contre un loyer.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-104",
+      "cours": "Cours 1",
+      "question": "En fin de journée, Zoé travaille comme serveuse dans le cadre d'un job étudiant. Quel contrat la lie à son employeur ?",
+      "options": [
+        "Un contrat de louage",
+        "Un contrat de travail",
+        "Un contrat de transport",
+        "Un contrat de vente"
+      ],
+      "bonne": 1,
+      "explication": "Le job étudiant repose sur un contrat de travail, qui relève du droit du travail.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-105",
+      "cours": "Cours 1",
+      "question": "Le soir, Zoé commande un livre en ligne puis change d'avis. De quel délai de rétractation dispose-t-elle ?",
+      "options": [
+        "14 jours",
+        "7 jours",
+        "30 jours",
+        "48 heures"
+      ],
+      "bonne": 0,
+      "explication": "La commande en ligne relève du droit de la consommation, qui ouvre au consommateur un délai de rétractation de 14 jours.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-107",
+      "cours": "Cours 1",
+      "question": "Dans les expressions « le droit français » ou « faire son droit », quel sens a le mot droit ?",
+      "options": [
+        "Les droits subjectifs : des prérogatives individuelles",
+        "La morale : des devoirs de conscience",
+        "Le droit objectif : un ensemble de règles",
+        "La jurisprudence : des décisions de justice"
+      ],
+      "bonne": 2,
+      "explication": "« Le droit français », « le droit du travail », « faire son droit » désignent le Droit, ensemble de règles : le droit objectif.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-108",
+      "cours": "Cours 1",
+      "question": "« J'ai le droit de garder le silence », affirme Bastien. Dans quel sens emploie-t-il le mot droit ?",
+      "options": [
+        "Au sens de droit objectif : un ensemble de règles générales et abstraites",
+        "Au sens de règle morale : un devoir de conscience",
+        "Au sens de règle supplétive : un réglage par défaut",
+        "Au sens de droit subjectif : une prérogative dont il se prévaut"
+      ],
+      "bonne": 3,
+      "explication": "« J'ai le droit de… » renvoie à une prérogative individuelle dont on se prévaut contre autrui : un droit subjectif.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-109",
+      "cours": "Cours 1",
+      "question": "Comment définit-on le droit objectif ?",
+      "options": [
+        "Les règles de conduite de la vie en société, dont le respect est assuré par l'autorité publique",
+        "Les prérogatives individuelles reconnues à une personne, qu'elle peut opposer à autrui",
+        "Les règles de conduite de la vie en société, dont le respect relève de la conscience de chacun",
+        "Les règles fixées par les parties à un contrat, dont le respect dépend de leur seule volonté"
+      ],
+      "bonne": 0,
+      "explication": "Le droit objectif est l'ensemble des règles de conduite qui gouvernent la vie en société et dont l'autorité publique assure le respect.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-111",
+      "cours": "Cours 1",
+      "question": "Quel effet le droit objectif peut-il avoir sur les comportements ?",
+      "options": [
+        "Il conseille, recommande ou suggère des comportements",
+        "Il juge, condamne ou gracie des comportements",
+        "Il décrit, mesure ou prévoit des comportements",
+        "Il prescrit, interdit ou permet des comportements"
+      ],
+      "bonne": 3,
+      "explication": "Le droit objectif est fait de règles de conduite : il prescrit, interdit ou permet.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-113",
+      "cours": "Cours 1",
+      "question": "Robinson vit seul sur son île, puis Vendredi arrive. Pourquoi le droit devient-il alors nécessaire ?",
+      "options": [
+        "Parce que le droit règle les rapports entre les hommes en société",
+        "Parce que le droit naît dès qu'une personne possède des biens",
+        "Parce que le droit règle d'abord la conduite intérieure de chacun",
+        "Parce que le droit n'existe qu'une fois un juge désigné"
+      ],
+      "bonne": 0,
+      "explication": "Ubi societas, ibi jus : seul, Robinson n'a pas besoin de droit ; tout change quand Vendredi arrive, car le droit règle les rapports en société.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-114",
+      "cours": "Cours 1",
+      "question": "Que prévoit l'article 1240 du Code civil ?",
+      "options": [
+        "Celui qui subit un dommage est indemnisé par l'État, même sans faute d'autrui",
+        "Les contrats légalement formés tiennent lieu de loi à ceux qui les ont faits",
+        "Le prix est payé au moment de la délivrance, sauf clause contraire",
+        "Celui qui cause par sa faute un dommage à autrui est obligé de le réparer"
+      ],
+      "bonne": 3,
+      "explication": "Art. 1240 : tout fait de l'homme qui cause à autrui un dommage oblige celui par la faute duquel il est arrivé à le réparer.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-115",
+      "cours": "Cours 1",
+      "question": "Dans l'article 1240 du Code civil, que montre la formule « tout fait quelconque de l'homme » ?",
+      "options": [
+        "Que la règle est supplétive : les parties peuvent l'écarter par contrat",
+        "Que la règle est générale : elle vise tout le monde sans nommer personne",
+        "Que la règle est morale : elle relève de la conscience de chacun",
+        "Que la règle est universelle : elle s'applique dans tous les pays"
+      ],
+      "bonne": 1,
+      "explication": "Aucun individu n'est nommé : tout le monde est visé. C'est la généralité de la règle de droit.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-116",
+      "cours": "Cours 1",
+      "question": "Comment l'article 1240 du Code civil est-il sanctionné si l'auteur du dommage ne répare pas ?",
+      "options": [
+        "Il encourt seulement la réprobation sociale",
+        "Il est tenu à un simple devoir de conscience",
+        "La victime peut se payer elle-même sur ses biens",
+        "Les tribunaux le contraindront à réparer"
+      ],
+      "bonne": 3,
+      "explication": "Celui qui ne répare pas spontanément y sera contraint par les tribunaux : la règle est garantie par l'autorité publique.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-117",
+      "cours": "Cours 1",
+      "question": "Comment définit-on les droits subjectifs ?",
+      "options": [
+        "Un ensemble de règles générales qui s'imposent à tous et sont garanties par l'autorité publique",
+        "Des prérogatives individuelles reconnues et protégées par le droit objectif, opposables à autrui",
+        "Des prérogatives que chacun se reconnaît en conscience, sans protection du droit objectif",
+        "Des devoirs moraux envers autrui, dont le respect n'est pas assuré par l'État"
+      ],
+      "bonne": 1,
+      "explication": "Les droits subjectifs sont des prérogatives individuelles, reconnues et protégées par le droit objectif, dont on se prévaut dans ses rapports avec autrui.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-118",
+      "cours": "Cours 1",
+      "question": "Comment se définissent les droits patrimoniaux ?",
+      "options": [
+        "Des droits évaluables en argent, qui forment le patrimoine",
+        "Des droits hors commerce, non évaluables en argent",
+        "Des droits attachés à la famille, comme l'autorité parentale",
+        "Des droits réservés aux propriétaires d'un immeuble"
+      ],
+      "bonne": 0,
+      "explication": "Les droits patrimoniaux sont évaluables en argent et forment le patrimoine : droit de propriété, droit de créance.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-119",
+      "cours": "Cours 1",
+      "question": "Quels sont en principe les caractères des droits extrapatrimoniaux ?",
+      "options": [
+        "Ils sont cessibles mais imprescriptibles",
+        "Ils sont incessibles mais prescriptibles",
+        "Ils sont cessibles et prescriptibles",
+        "Ils sont incessibles et imprescriptibles"
+      ],
+      "bonne": 3,
+      "explication": "Hors commerce, les droits extrapatrimoniaux ne se vendent pas (incessibles) et ne s'éteignent pas par le temps (imprescriptibles).",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-121",
+      "cours": "Cours 1",
+      "question": "Paul propose à son frère de lui vendre son autorité parentale sur son fils pour 5 000 €. Ce projet est-il valable ?",
+      "options": [
+        "Oui : l'autorité parentale est un droit patrimonial évaluable en argent",
+        "Non : l'autorité parentale est un droit extrapatrimonial, hors commerce",
+        "Oui, à condition que la vente soit constatée par un écrit",
+        "Non : seul un juge peut fixer le prix de l'autorité parentale"
+      ],
+      "bonne": 1,
+      "explication": "L'autorité parentale est un droit extrapatrimonial : hors commerce, non évaluable en argent et en principe incessible.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-123",
+      "cours": "Cours 1",
+      "question": "Qu'est-ce qu'un droit réel ?",
+      "options": [
+        "Un droit qui s'exerce contre une personne et n'est opposable qu'à elle",
+        "Un droit qui porte sur une chose mais n'est opposable qu'au vendeur",
+        "Un droit hors commerce qui n'est pas évaluable en argent",
+        "Un droit qui porte directement sur une chose et qui est opposable à tous"
+      ],
+      "bonne": 3,
+      "explication": "Le droit réel porte directement sur une chose et est opposable à tous. Exemple type : le droit de propriété.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-125",
+      "cours": "Cours 1",
+      "question": "Karim achète le scooter de Léa pour 800 €. Quel droit obtient-il sur le scooter ?",
+      "options": [
+        "Un droit personnel, une créance, opposable au seul vendeur",
+        "Un droit extrapatrimonial, hors commerce et incessible",
+        "Un droit réel, la propriété, opposable au seul vendeur",
+        "Un droit réel, la propriété, opposable à tous"
+      ],
+      "bonne": 3,
+      "explication": "Karim devient propriétaire : il a un droit réel sur le scooter, opposable à tous.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-126",
+      "cours": "Cours 1",
+      "question": "Dans la vente du scooter, quel droit Léa, la venderesse, a-t-elle contre Karim ?",
+      "options": [
+        "Une créance de 800 €, opposable au seul débiteur",
+        "Un droit réel sur le prix, opposable à tous les tiers",
+        "Un droit extrapatrimonial, non évaluable en argent",
+        "Une créance de 800 €, opposable à tous les tiers"
+      ],
+      "bonne": 0,
+      "explication": "Léa a une créance de 800 € contre Karim : un droit personnel, opposable au seul débiteur.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-127",
+      "cours": "Cours 1",
+      "question": "Léa a une créance de 800 € contre Karim. Peut-elle exiger le paiement du voisin de Karim ?",
+      "options": [
+        "Oui : un droit de créance est opposable à tous",
+        "Non : un droit personnel n'est opposable qu'au débiteur",
+        "Oui : le voisin répond de plein droit des dettes de Karim",
+        "Non : une créance n'est opposable à personne avant un jugement"
+      ],
+      "bonne": 1,
+      "explication": "La créance est un droit personnel : elle ne s'exerce que contre le débiteur, ici Karim. Piège classique : la confondre avec le droit réel, opposable à tous.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-130",
+      "cours": "Cours 1",
+      "question": "Que deviendrait une règle de droit objectif qui ne reconnaîtrait aucune prérogative individuelle ?",
+      "options": [
+        "Elle deviendrait une règle morale",
+        "Elle deviendrait supplétive",
+        "Elle resterait lettre morte",
+        "Elle perdrait sa généralité"
+      ],
+      "bonne": 2,
+      "explication": "Sans règle générale, pas de prérogative protégée ; sans prérogatives individuelles, la règle resterait lettre morte.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-131",
+      "cours": "Cours 1",
+      "question": "Lina, citoyenne majeure, peut voter parce que la loi accorde le vote à tous les citoyens majeurs. Qu'illustre ce cas ?",
+      "options": [
+        "Un droit objectif qui naît d'une prérogative individuelle",
+        "Une règle supplétive qui s'applique faute de clause contraire",
+        "Un droit subjectif qui naît d'une règle de droit objectif",
+        "Une obligation naturelle devenue obligation civile"
+      ],
+      "bonne": 2,
+      "explication": "La règle générale (tous les citoyens majeurs votent) fonde la prérogative de Lina (je peux voter) : le droit objectif crée le droit subjectif.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-132",
+      "cours": "Cours 1",
+      "question": "Dans la vente du scooter de Léa à Karim, quel rôle jouent les articles 1582 et suivants du Code civil ?",
+      "options": [
+        "Ils sont le droit objectif : le cadre général de la vente",
+        "Ils sont les droits subjectifs de Léa et de Karim dans cette vente",
+        "Ils sont une obligation naturelle que le juge ne peut pas imposer",
+        "Ils sont une règle morale sanctionnée par la seule réprobation"
+      ],
+      "bonne": 0,
+      "explication": "Les articles 1582 et s. posent le cadre général de la vente : c'est le droit objectif. Les droits de Léa et Karim en découlent.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-134",
+      "cours": "Cours 1",
+      "question": "Quelle réponse type apportent le droit pénal et le droit civil à la violation d'une règle ?",
+      "options": [
+        "Le pénal répare le dommage ; le civil punit par une peine",
+        "Les deux punissent : le pénal par la prison, le civil par l'amende",
+        "Le pénal punit par une peine ; le civil répare le dommage",
+        "Les deux réparent : seule la procédure diffère"
+      ],
+      "bonne": 2,
+      "explication": "Droit pénal → peine ; droit civil → réparation. Piège classique : inverser les deux logiques.",
+      "tags": [
+        "Cours 1",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c1-135",
+      "cours": "Cours 1",
+      "question": "Quels sont les quatre caractères de la règle de droit ?",
+      "options": [
+        "Générale, abstraite, permanente, conforme à la morale",
+        "Universelle, abstraite, obligatoire, sanctionnée par l'État",
+        "Générale, abstraite, supplétive, sanctionnée par l'opinion",
+        "Générale, abstraite, obligatoire, sanctionnée par l'État"
+      ],
+      "bonne": 3,
+      "explication": "La règle de droit est générale, abstraite (et permanente), obligatoire, et surtout sanctionnée par l'État.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-137",
+      "cours": "Cours 1",
+      "question": "La généralité suffit-elle à distinguer la règle de droit d'une règle morale ?",
+      "options": [
+        "Oui : une règle morale vise toujours des individus nommés",
+        "Non : une règle morale peut aussi être générale",
+        "Oui : seule la règle de droit vise des catégories",
+        "Non : c'est la permanence qui distingue la règle de droit"
+      ],
+      "bonne": 1,
+      "explication": "Trois caractères sont partagés avec d'autres normes ; le seul critère distinctif reste la sanction étatique.",
+      "tags": [
+        "Cours 1",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c1-138",
+      "cours": "Cours 1",
+      "question": "Que signifie qu'une règle de droit est générale et impersonnelle ?",
+      "options": [
+        "Elle s'applique à tous les êtres humains, sans aucune exception",
+        "Elle vise des catégories de personnes, jamais des individus nommés",
+        "Elle s'applique de son entrée en vigueur jusqu'à son abrogation",
+        "Elle est formulée comme une hypothèse, hors de tout cas particulier"
+      ],
+      "bonne": 1,
+      "explication": "La règle vise « le vendeur », « l'employeur », « quiconque », jamais un individu nommé.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-139",
+      "cours": "Cours 1",
+      "question": "Laquelle de ces formules a la forme d'une règle de droit ?",
+      "options": [
+        "« L'acheteur doit payer le prix »",
+        "« Karim doit payer 800 € à Léa »",
+        "« Karim doit payer Léa avant vendredi »",
+        "« Léa doit livrer son scooter à Karim »"
+      ],
+      "bonne": 0,
+      "explication": "La règle ne dit pas « Karim doit payer Léa » mais « l'acheteur doit payer le prix » : elle vise une catégorie.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-140",
+      "cours": "Cours 1",
+      "question": "Pourquoi la généralité de la règle de droit est-elle importante ?",
+      "options": [
+        "C'est une garantie contre l'arbitraire",
+        "Elle rend la règle universelle",
+        "Elle permet d'y déroger par contrat",
+        "Elle assure sa permanence dans le temps"
+      ],
+      "bonne": 0,
+      "explication": "En ne visant personne nommément, la règle protège contre l'arbitraire.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-143",
+      "cours": "Cours 1",
+      "question": "« Si un dommage est causé par la faute de quelqu'un, il doit être réparé. » Quel caractère de la règle de droit cette formulation illustre-t-elle ?",
+      "options": [
+        "Le caractère abstrait",
+        "Le caractère permanent",
+        "Le caractère impératif",
+        "Le caractère supplétif"
+      ],
+      "bonne": 0,
+      "explication": "La forme « si telle situation, alors telle conséquence » est la marque d'une règle abstraite.",
+      "tags": [
+        "Cours 1",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c1-144",
+      "cours": "Cours 1",
+      "question": "Que signifie qu'une règle de droit est permanente ?",
+      "options": [
+        "Elle s'applique pour toujours : une fois adoptée, elle ne peut être abrogée",
+        "Elle s'épuise dès qu'elle a été appliquée à un premier cas",
+        "Elle s'applique de son entrée en vigueur à son abrogation, sans s'épuiser",
+        "Elle s'applique tant que les parties ne l'ont pas écartée"
+      ],
+      "bonne": 2,
+      "explication": "Permanente : la règle vaut de son entrée en vigueur à son abrogation et survit à tous les cas qu'elle régit.",
+      "tags": [
+        "Cours 1",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c1-146",
+      "cours": "Cours 1",
+      "question": "Comment appelle-t-on les règles auxquelles il est impossible de déroger par contrat ?",
+      "options": [
+        "Les règles supplétives, dites d'ordre public",
+        "Les règles naturelles, dites de conscience",
+        "Les règles impératives, dites d'ordre public",
+        "Les règles impératives, dites d'usage"
+      ],
+      "bonne": 2,
+      "explication": "Les règles impératives, dites d'ordre public, ne peuvent pas être écartées par contrat.",
+      "tags": [
+        "Cours 1",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c1-147",
+      "cours": "Cours 1",
+      "question": "Qu'est-ce qu'une règle supplétive ?",
+      "options": [
+        "Une règle qui s'impose aux parties sans qu'elles puissent jamais l'écarter",
+        "Une règle qui supplée le silence des parties et peut être écartée par contrat",
+        "Une règle facultative que le juge applique seulement s'il le souhaite",
+        "Une règle morale qui complète le droit lorsque la loi est muette"
+      ],
+      "bonne": 1,
+      "explication": "La règle supplétive supplée le silence des parties ; une clause contraire peut l'écarter.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-150",
+      "cours": "Cours 1",
+      "question": "« Une règle supplétive n'est pas obligatoire. » Que penser de cette affirmation ?",
+      "options": [
+        "Elle est vraie : la règle n'est qu'un conseil adressé aux parties",
+        "Elle est vraie : seul le juge est tenu de l'appliquer",
+        "Elle est fausse : la règle s'impose tant qu'elle n'est pas écartée",
+        "Elle est fausse : la règle ne peut jamais être écartée"
+      ],
+      "bonne": 2,
+      "explication": "Une règle supplétive est obligatoire tant qu'elle n'est pas écartée. Si le contrat est muet, elle s'impose aux parties comme au juge.",
+      "tags": [
+        "Cours 1",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c1-152",
+      "cours": "Cours 1",
+      "question": "Le contrat est muet ; le juge peut-il écarter la règle supplétive parce qu'il la trouve inadaptée ?",
+      "options": [
+        "Non : elle s'impose au juge comme aux parties",
+        "Oui : une règle supplétive est facultative pour le juge",
+        "Oui : le juge choisit librement la règle la plus équitable",
+        "Non : seul le ministère public peut l'écarter"
+      ],
+      "bonne": 0,
+      "explication": "Si le contrat est muet, la règle supplétive s'impose au juge comme aux parties. Seule une clause contraire peut l'écarter.",
+      "tags": [
+        "Cours 1",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c1-154",
+      "cours": "Cours 1",
+      "question": "Nadia veut que le vendeur du canapé le lui livre chez elle. Que doit-elle faire ?",
+      "options": [
+        "Le prévoir par une clause, qui l'emportera sur la règle supplétive",
+        "Rien : la loi oblige déjà le vendeur à livrer chez l'acheteur",
+        "Saisir le juge : seule une décision écarte une règle supplétive",
+        "Y renoncer : l'article 1610 est impératif et ne peut être écarté"
+      ],
+      "bonne": 0,
+      "explication": "Il suffit d'écrire « le vendeur me livre chez moi » : la clause l'emporte sur la règle supplétive de l'art. 1610 C. civ.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-155",
+      "cours": "Cours 1",
+      "question": "Quelle image résume le mieux la règle supplétive ?",
+      "options": [
+        "Un simple conseil, suivi par les parties si elles le veulent",
+        "Un verrou, impossible à ouvrir même d'un commun accord",
+        "Un jugement, qui tranche un cas particulier puis s'épuise",
+        "Un réglage par défaut, obligatoire faute de réglage contraire"
+      ],
+      "bonne": 3,
+      "explication": "La règle supplétive est un réglage par défaut : elle s'applique tant que les parties n'ont rien prévu d'autre.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-156",
+      "cours": "Cours 1",
+      "question": "Une règle impérative peut-elle être écartée si les deux parties sont d'accord ?",
+      "options": [
+        "Oui : l'accord des deux parties suffit à écarter toute règle",
+        "Oui, à condition de le prévoir par une clause écrite",
+        "Non : on ne peut y déroger par contrat, même d'un commun accord",
+        "Non, sauf si l'une des parties est commerçante"
+      ],
+      "bonne": 2,
+      "explication": "Une règle impérative (d'ordre public) ne peut être écartée par contrat, même si les deux parties le veulent.",
+      "tags": [
+        "Cours 1",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c1-157",
+      "cours": "Cours 1",
+      "question": "Yanis, salarié, signe une clause par laquelle il renonce volontairement au salaire minimum. Cette clause est-elle valable ?",
+      "options": [
+        "Oui : la règle est supplétive et Yanis a donné son accord",
+        "Non : la règle est impérative, il ne peut y renoncer",
+        "Oui : la liberté contractuelle permet de renoncer à toute règle",
+        "Non : seul un juge peut valider une telle renonciation"
+      ],
+      "bonne": 1,
+      "explication": "Le salaire minimum est une règle impérative du droit du travail : la loi interdit d'y renoncer, même volontairement.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-158",
+      "cours": "Cours 1",
+      "question": "Une employeuse et son salarié conviennent par écrit de dépasser la durée maximale du travail. Cette clause est-elle valable ?",
+      "options": [
+        "Oui : la règle est supplétive, la clause l'emporte",
+        "Non : cette règle est impérative",
+        "Oui : l'écrit suffit à écarter la règle légale",
+        "Non : seul le salarié peut proposer une telle clause"
+      ],
+      "bonne": 1,
+      "explication": "La durée maximale du travail est d'ordre public : on ne peut y déroger par contrat, même d'un commun accord.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-159",
+      "cours": "Cours 1",
+      "question": "Mathis achète un téléphone ; le contrat de vente prévoit qu'il renonce à toute protection du droit de la consommation. Que vaut cette clause ?",
+      "options": [
+        "Elle est sans effet : la protection du consommateur est impérative",
+        "Elle est valable : le droit des contrats est supplétif",
+        "Elle est valable si Mathis l'a signée en pleine connaissance de cause",
+        "Elle est sans effet, sauf si le prix dépasse 1 500 €"
+      ],
+      "bonne": 0,
+      "explication": "La protection du consommateur est une règle impérative : la loi interdit d'y renoncer, même volontairement.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-160",
+      "cours": "Cours 1",
+      "question": "Quel principe fait du droit des contrats un domaine largement supplétif ?",
+      "options": [
+        "La garantie des vices cachés (art. 1641 C. civ.)",
+        "La responsabilité pour faute (art. 1240 C. civ.)",
+        "La liberté contractuelle (art. 1102 C. civ.)",
+        "La délivrance au lieu de la chose (art. 1610 C. civ.)"
+      ],
+      "bonne": 2,
+      "explication": "Grâce à la liberté contractuelle (art. 1102 C. civ.), les parties fixent elles-mêmes les règles du jeu ; la loi n'intervient qu'à défaut.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-162",
+      "cours": "Cours 1",
+      "question": "Quelle tension économique la distinction impératif / supplétif reflète-t-elle ?",
+      "options": [
+        "Intérêt général contre défense des intérêts privés des parties",
+        "Droit international contre droit national",
+        "Morale individuelle contre ordre public étatique",
+        "Liberté économique contre protection de la partie faible"
+      ],
+      "bonne": 3,
+      "explication": "La distinction structure la vie des affaires : arbitrage permanent entre liberté économique et protection de la partie faible.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-163",
+      "cours": "Cours 1",
+      "question": "Qu'est-ce qui caractérise la sanction de la règle de droit ?",
+      "options": [
+        "Elle repose sur la réprobation sociale du groupe auquel on appartient",
+        "Elle repose sur la contrainte publique, au besoin par la force",
+        "Elle repose sur le remords de celui qui a mal agi",
+        "Elle est prononcée par un ordre professionnel reconnu"
+      ],
+      "bonne": 1,
+      "explication": "Seule la règle de droit est garantie par la contrainte publique, au besoin par la force.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-165",
+      "cours": "Cours 1",
+      "question": "Quelles sont les trois fonctions de la sanction étatique ?",
+      "options": [
+        "Exécuter, réparer, pardonner",
+        "Conseiller, réparer, punir",
+        "Exécuter, réparer, punir",
+        "Exécuter, blâmer, punir"
+      ],
+      "bonne": 2,
+      "explication": "La sanction étatique peut exécuter (exécution forcée), réparer (dommages-intérêts, nullité) ou punir (amende, prison).",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-166",
+      "cours": "Cours 1",
+      "question": "Un locataire qui ne paie plus est expulsé par un commissaire de justice, avec le concours de la force publique. Quelle sanction est mise en œuvre ?",
+      "options": [
+        "Une réparation",
+        "Une punition",
+        "Une exécution forcée",
+        "Une sanction sociale"
+      ],
+      "bonne": 2,
+      "explication": "Saisie et expulsion par commissaire de justice, avec la force publique : c'est l'exécution forcée de l'obligation.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-167",
+      "cours": "Cours 1",
+      "question": "Le tribunal annule le contrat de Chloé et lui accorde des dommages-intérêts. Quel type de sanction est appliqué ?",
+      "options": [
+        "Une punition, qui dissuade et rétribue",
+        "Une exécution forcée de l'obligation",
+        "Une sanction sociale fondée sur la réprobation",
+        "Une réparation, qui remet les choses en l'état"
+      ],
+      "bonne": 3,
+      "explication": "Dommages-intérêts et nullité du contrat sont des sanctions réparatrices : elles remettent les choses en l'état.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-168",
+      "cours": "Cours 1",
+      "question": "Théo est condamné à une amende pénale pour une infraction. Quelle fonction remplit cette sanction ?",
+      "options": [
+        "Réparer : remettre les choses en l'état",
+        "Exécuter : obtenir l'exécution forcée",
+        "Punir : dissuader et rétribuer",
+        "Indemniser la victime du dommage subi"
+      ],
+      "bonne": 2,
+      "explication": "Amende, emprisonnement et sanctions administratives sont des sanctions punitives : elles dissuadent et rétribuent.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-170",
+      "cours": "Cours 1",
+      "question": "« La sanction de la règle de droit est toujours une punition. » Que penser de cette affirmation ?",
+      "options": [
+        "Elle est vraie : toute violation mène à une amende ou à la prison",
+        "Elle est fausse : la règle de droit n'est jamais sanctionnée",
+        "Elle est fausse : elle peut aussi exécuter ou réparer",
+        "Elle est vraie, sauf pour les règles supplétives"
+      ],
+      "bonne": 2,
+      "explication": "La sanction étatique peut exécuter, réparer ou punir. Piège classique : réduire la sanction à la punition.",
+      "tags": [
+        "Cours 1",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c1-173",
+      "cours": "Cours 1",
+      "question": "Qu'est-ce qu'une obligation naturelle ?",
+      "options": [
+        "Une obligation contractuelle dont le paiement peut être exigé",
+        "Un devoir religieux auquel la loi donne force obligatoire",
+        "Un devoir de conscience que le droit ne force pas à exécuter",
+        "Une règle impérative imposée par la nature des choses"
+      ],
+      "bonne": 2,
+      "explication": "L'obligation naturelle est un devoir de conscience (aider son frère, un ex-concubin) que le droit ne force pas à exécuter.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-174",
+      "cours": "Cours 1",
+      "question": "Élise refuse d'aider financièrement son frère dans le besoin. Son frère peut-il l'y contraindre en justice ?",
+      "options": [
+        "Non : c'est une obligation naturelle, non exigible en justice",
+        "Oui : l'aide entre frère et sœur est une règle d'ordre public",
+        "Oui : tout devoir moral est sanctionné par les tribunaux",
+        "Oui, à condition de prouver par écrit son état de besoin"
+      ],
+      "bonne": 0,
+      "explication": "Aider son frère dans le besoin sans y être tenu est une obligation naturelle : le droit ne force pas à payer.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-175",
+      "cours": "Cours 1",
+      "question": "Après leur séparation, Tom verse spontanément 300 € à son ex-concubine en difficulté, puis veut les récupérer. Le peut-il ?",
+      "options": [
+        "Oui : rien ne l'obligeait à payer, il peut donc tout réclamer",
+        "Oui : un versement sans contrat écrit est toujours restituable",
+        "Non : son ex-concubine pouvait l'y forcer en justice",
+        "Non : il a exécuté une obligation naturelle"
+      ],
+      "bonne": 3,
+      "explication": "Le droit ne force pas à exécuter l'obligation naturelle, mais interdit de réclamer ce qui a été versé spontanément.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-178",
+      "cours": "Cours 1",
+      "question": "Sami et Léo préparent ensemble un ticket de jeu gagnant. Sami, qui le détient, promet oralement 10 % des gains à Léo, puis refuse. Léo peut-il obtenir le paiement ?",
+      "options": [
+        "Non : une promesse orale de partage n'a aucune valeur juridique",
+        "Non : c'est une obligation naturelle, jamais exigible en justice",
+        "Oui : Léo a un droit réel sur la moitié du ticket",
+        "Oui : sa promesse a créé une obligation civile"
+      ],
+      "bonne": 3,
+      "explication": "C'est l'arrêt Frata (1995) : la promesse d'exécuter une obligation naturelle la rend juridiquement contraignante. Le gagnant a été forcé de payer.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-179",
+      "cours": "Cours 1",
+      "question": "Camille est mise à l'écart par son groupe d'amis et perd sa réputation après avoir trahi l'un d'eux. Qu'illustre cette situation ?",
+      "options": [
+        "Une sanction étatique, l'exclusion relevant de la force publique",
+        "Une sanction forte mais sociale, sans caractère étatique",
+        "Une obligation naturelle devenue obligation civile",
+        "Une sanction réparatrice qui remet les choses en l'état"
+      ],
+      "bonne": 1,
+      "explication": "Réputation perdue, exclusion d'un groupe : des sanctions fortes sans droit. Violer l'honneur ne mène ni à l'amende ni en prison.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-180",
+      "cours": "Cours 1",
+      "question": "Une norme très efficacement sanctionnée par la réprobation sociale devient-elle une règle de droit ?",
+      "options": [
+        "Non : l'efficacité ne suffit pas, il faut une sanction étatique",
+        "Oui : toute norme efficacement sanctionnée est du droit",
+        "Oui, dès lors qu'elle est générale et permanente",
+        "Non : seules les normes inefficaces relèvent de la morale ou des usages"
+      ],
+      "bonne": 0,
+      "explication": "La réprobation sociale peut être très efficace, mais elle n'est jamais étatique : seule la contrainte publique fait la règle de droit.",
+      "tags": [
+        "Cours 1",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c1-182",
+      "cours": "Cours 1",
+      "question": "Quelle est la source de la règle morale, comparée à celle de la règle de droit ?",
+      "options": [
+        "L'autorité publique ; la conscience individuelle ou collective pour le droit",
+        "La conscience individuelle ou collective ; l'autorité publique pour le droit",
+        "Le juge ; le Parlement pour le droit",
+        "La religion ; la coutume pour le droit"
+      ],
+      "bonne": 1,
+      "explication": "La règle de droit émane de l'autorité publique (État, UE) ; la règle morale, de la conscience individuelle ou collective.",
+      "tags": [
+        "Cours 1",
+        "Pièges"
+      ]
+    },
+    {
+      "id": "droit-c1-184",
+      "cours": "Cours 1",
+      "question": "Comment la règle morale est-elle sanctionnée ?",
+      "options": [
+        "Par une sanction étatique, extérieure et contraignante",
+        "Par une exécution forcée confiée à un commissaire de justice",
+        "Par une sanction disciplinaire d'un ordre professionnel",
+        "Par le remords ou par une réprobation sociale diffuse"
+      ],
+      "bonne": 3,
+      "explication": "La sanction morale est intérieure (remords) ou sociale diffuse (réprobation) ; la sanction du droit est étatique et extérieure.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-186",
+      "cours": "Cours 1",
+      "question": "Le meurtre est interdit par la morale (« tu ne tueras point ») et puni par la loi pénale. Quelle configuration droit / morale ?",
+      "options": [
+        "Un recoupement",
+        "Une divergence par indifférence",
+        "Une divergence par contradiction apparente",
+        "Une obligation naturelle"
+      ],
+      "bonne": 0,
+      "explication": "Le précepte moral et l'incrimination pénale coïncident : c'est un recoupement entre droit et morale.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-188",
+      "cours": "Cours 1",
+      "question": "Quelle configuration droit / morale illustre l'obligation de rouler à droite ?",
+      "options": [
+        "Une divergence par indifférence : aucun contenu moral",
+        "Un recoupement : la règle est à la fois morale et juridique",
+        "Une divergence par contradiction : le droit heurte la morale",
+        "Une obligation naturelle : le droit ne force pas à la respecter"
+      ],
+      "bonne": 0,
+      "explication": "Rouler à droite n'a aucun contenu moral : c'est une divergence par indifférence.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-190",
+      "cours": "Cours 1",
+      "question": "Paul doit 2 000 € à Anne, qui n'agit pas avant la fin du délai de prescription. Paul est libéré. Pourquoi le droit l'admet-il ?",
+      "options": [
+        "Parce que la dette de Paul était une obligation naturelle dès l'origine",
+        "Parce que le droit et la morale se recoupent sur ce point",
+        "Parce qu'Anne a renoncé à sa créance par un engagement d'honneur",
+        "Pour la sécurité juridique : les preuves se perdent avec le temps"
+      ],
+      "bonne": 3,
+      "explication": "Divergence par contradiction apparente : la prescription libère un débiteur qui doit pourtant, au nom d'une autre valeur, la sécurité juridique.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-191",
+      "cours": "Cours 1",
+      "question": "Quelle idée résume les divergences entre droit et morale ?",
+      "options": [
+        "Le droit suit toujours la justice morale, même contre la paix sociale",
+        "Le droit préfère parfois la paix sociale à la justice morale stricte",
+        "Le droit et la morale se confondent dès qu'une règle est générale",
+        "La morale l'emporte sur le droit dès qu'ils se contredisent"
+      ],
+      "bonne": 1,
+      "explication": "Prescription, obligation naturelle : le droit préfère parfois la paix sociale à la justice morale stricte. Les deux se recoupent sans se confondre.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-192",
+      "cours": "Cours 1",
+      "question": "« Là où le droit est, la morale n'est pas nécessairement ; là où la morale est, le droit n'a pas toujours été. » Qu'exprime cette formule ?",
+      "options": [
+        "Le droit n'est que de la morale sanctionnée",
+        "Droit et morale se recoupent sans se confondre",
+        "La morale l'emporte toujours sur le droit",
+        "Droit et morale n'ont aucun point commun"
+      ],
+      "bonne": 1,
+      "explication": "Droit et morale sont deux systèmes de normes qui se recoupent partiellement, sans jamais se confondre.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-193",
+      "cours": "Cours 1",
+      "question": "Que pose la loi du 9 décembre 1905 ?",
+      "options": [
+        "La République ne reconnaît aucun culte et garantit la liberté de culte",
+        "La République reconnaît un culte officiel et lui donne force juridique",
+        "La République donne force juridique aux commandements religieux",
+        "La République interdit l'exercice public des cultes"
+      ],
+      "bonne": 0,
+      "explication": "Loi de 1905 : la République ne reconnaît aucun culte ; le droit garantit la liberté de culte sans donner force juridique aux commandements religieux.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-194",
+      "cours": "Cours 1",
+      "question": "Le repos dominical est d'origine religieuse. Quel est aujourd'hui son statut ?",
+      "options": [
+        "Un commandement religieux ayant force de loi",
+        "Une règle de droit du travail, aménageable",
+        "Une simple règle de courtoisie, sans sanction",
+        "Une obligation naturelle, non exigible"
+      ],
+      "bonne": 1,
+      "explication": "Coïncidence historique de contenu : le repos dominical, d'origine religieuse, est devenu une règle de droit du travail aménageable.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-197",
+      "cours": "Cours 1",
+      "question": "Furieux du retard de loyer d'Inès, son bailleur veut changer lui-même les serrures pour l'expulser. Le peut-il ?",
+      "options": [
+        "Oui : le bail l'autorise à expulser lui-même la locataire",
+        "Non : nul ne se fait justice à soi-même, il doit saisir le juge",
+        "Oui : l'expulsion est une sanction privée laissée au bailleur",
+        "Non : un retard de loyer n'entraîne jamais de sanction"
+      ],
+      "bonne": 1,
+      "explication": "Le bailleur ne peut pas expulser lui-même : seul le juge, puis l'exécution forcée, peuvent contraindre Inès.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-200",
+      "cours": "Cours 1",
+      "question": "Que montre l'application par le juge des usages professionnels entre commerçants ?",
+      "options": [
+        "Que les commerçants échappent entièrement au droit commun",
+        "Que les usages ont toujours valeur de loi pour tous",
+        "Que la frontière entre normes sociales et droit est mobile",
+        "Que le juge peut transformer la morale en loi"
+      ],
+      "bonne": 2,
+      "explication": "Certains usages sont saisis par le droit : la frontière entre normes sociales et droit est mobile.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-203",
+      "cours": "Cours 1",
+      "question": "Qu'impose la loi Sapin II (2016) ?",
+      "options": [
+        "Une charte RSE facultative dans toutes les entreprises",
+        "Un code de déontologie pour les experts-comptables",
+        "Une certification ISO obligatoire pour toutes les grandes entreprises",
+        "Un code anticorruption obligatoire dans les grandes entreprises"
+      ],
+      "bonne": 3,
+      "explication": "Loi Sapin II (2016) : code anticorruption obligatoire dans les grandes entreprises. La loi commande une norme privée.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    },
+    {
+      "id": "droit-c1-205",
+      "cours": "Cours 1",
+      "question": "L'entreprise de Julie adopte une charte RSE et obtient une certification ISO. Comment qualifier ces normes ?",
+      "options": [
+        "Du droit souple : pas de sanction étatique directe",
+        "Du droit impératif : leur violation est punie d'une amende pénale",
+        "Des règles morales sans aucune conséquence économique",
+        "Des règles supplétives du Code civil, applicables sans clause"
+      ],
+      "bonne": 0,
+      "explication": "Chartes RSE et normes ISO relèvent du droit souple : réputation, notation et accès aux marchés en dépendent.",
+      "tags": [
+        "Cours 1",
+        "Cas pratiques"
+      ]
+    },
+    {
+      "id": "droit-c1-206",
+      "cours": "Cours 1",
+      "question": "Pourquoi la frontière du juridique est-elle un gradient plutôt qu'un mur ?",
+      "options": [
+        "Toute norme efficace finit par devenir du droit",
+        "La morale est elle aussi sanctionnée par l'État",
+        "Des normes non législatives produisent des effets réels",
+        "Le juge peut écarter la loi quand il l'estime injuste"
+      ],
+      "bonne": 2,
+      "explication": "Déontologie, codes de conduite, droit souple : la frontière du juridique est un gradient, pas un mur.",
+      "tags": [
+        "Cours 1",
+        "Notions"
+      ]
+    }
+  ]
+}
