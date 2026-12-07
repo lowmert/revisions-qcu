@@ -67,6 +67,22 @@ describe('validation des paquets JSON', () => {
     }
   });
 
+  // Garde-fou : un même id dans deux paquets ferait écraser une carte par une autre
+  // (la dernière importée remplacerait la première et récupérerait son historique).
+  it('aucun id n\'est utilisé dans deux paquets différents', () => {
+    const owner = new Map<string, string>();
+    const doublons: string[] = [];
+    for (const [path, raw] of Object.entries(shipped)) {
+      const file = path.replace('/paquets/', '');
+      for (const c of validateDeck(raw).cards) {
+        const first = owner.get(c.id);
+        if (first && first !== file) doublons.push(`${c.id} : dans ${first} et dans ${file}`);
+        else owner.set(c.id, file);
+      }
+    }
+    expect(doublons, 'Ids en double entre paquets : renumérote les nouvelles cartes').toEqual([]);
+  });
+
   it('le paquet de droit contient 184 cartes', () => {
     const droit = shipped['/paquets/droit-cours-1-a-4.json'];
     if (!droit) return; // paquet retiré du dépôt : rien à vérifier

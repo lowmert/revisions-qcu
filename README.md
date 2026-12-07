@@ -238,7 +238,8 @@ Toute modification d'un fichier sur GitHub republie l'app de la même façon. Te
 | Problème | Solution |
 |---|---|
 | La ligne de l'onglet **Actions** est rouge ✗ | Clique dessus pour voir l'étape en échec. Le plus souvent, GitHub Pages n'est pas activé avec la source **GitHub Actions** (étape 1.3). Active-le, puis clique sur **Re-run all jobs**. |
-| L'étape « Lancer les tests » échoue après l'ajout d'un paquet | Le paquet contient des erreurs, que le journal liste. Corrige le fichier, ou importe-le depuis l'app pour voir les erreurs en clair. |
+| L'étape « Lancer les tests » échoue après l'ajout d'un paquet | Le paquet contient des erreurs, que le journal liste. Corrige le fichier, ou importe-le depuis l'app pour voir les erreurs en clair. Rien n'est mis en ligne tant que l'erreur reste. |
+| Le journal indique « Ids en double entre paquets » | Le nouveau fichier reprend des `id` déjà utilisés dans un autre paquet : il écraserait ces cartes. Le journal liste chaque id et les deux fichiers. Renumérote les nouvelles cartes avec des id libres, puis renvoie le fichier. |
 | Aucune ligne dans l'onglet Actions | Le dossier `.github` n'a pas été envoyé : voir l'encadré de l'étape 1.4. |
 | Page « 404 » à l'adresse de l'app | Attends quelques minutes après le premier ✓. Vérifie l'adresse : elle se termine par le nom exact du dépôt, avec `/` à la fin. |
 | L'app ne se met pas à jour | Ferme-la complètement, rouvre-la avec du réseau et touche **Mettre à jour** quand le message apparaît. |
